@@ -1,9 +1,108 @@
 {
- "updated": "2026-12-01T11:18:38.712Z",
+ "updated": "2026-12-02T09:11:49.971Z",
  "category": "Khoa học công nghệ",
  "source": "https://channuoivietnam.com/portal-type-news/fca53d3b-2302-4166-abfb-c50364a14fa6",
  "count": 15,
  "items": [
+  {
+   "title": "Bệnh Newcastle (Newcastle Disease: ND)",
+   "link": "https://channuoivietnam.com/portal-news-detail/43070",
+   "date": "2026-12-02T16:05:43+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=data_old%2f2020%2f06%2fKH.-ND-1.jpg",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
+  {
+   "title": "Sữa của lợn mẹ có thể bảo vệ lợn con khỏi nhiễm ký sinh trùng",
+   "link": "https://channuoivietnam.com/portal-news-detail/5305",
+   "date": "2026-12-02T16:00:48+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=data_old%2f2017%2f09%2fKH.-Heo-con-theo-me.jpeg",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
+  {
+   "title": "Quét X quang để đảm bảo độ mềm của thịt",
+   "link": "https://channuoivietnam.com/portal-news-detail/17530",
+   "date": "2026-12-02T15:59:58+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=data_old%2f2016%2f10%2fKH.-thit-an-toan.jpeg",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
+  {
+   "title": "Các chất giải độc gan thận hiệu quả cho gia cầm: Cơ chế, cách dùng và lưu ý",
+   "link": "https://channuoivietnam.com/portal-news-detail/45379",
+   "date": "2026-12-02T15:59:29+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c45379edit.png&v=d6aef847-6c50-4814-8804-2e70d9610119",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
+  {
+   "title": "Đánh giá hiệu giá kháng thể kháng IBDV và năng suất của đàn gà thịt thương phẩm thực địa sau khi sử dụng vacxin Tabic mb và Ibdv-icx",
+   "link": "https://channuoivietnam.com/portal-news-detail/48429",
+   "date": "2026-12-02T15:59:16+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c48429edit.png&v=28b18ae9-542e-4a8f-8de7-bb0675a1acae",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
+  {
+   "title": "Phân biệt giới tính ở tằm",
+   "link": "https://channuoivietnam.com/portal-news-detail/0c05e4cf-49a5-4495-83bc-83ecd8fe0111",
+   "date": "2026-12-02T00:00:00+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5ceb4ad8c5-cbf1-4f80-976b-c987e2fb91a9.png&v=41ad7e3e-bea5-4343-a0f5-15e090021fe1",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
+  {
+   "title": "Xác định ngưỡng chịu mặn của cừu (Ovis aries) Phan Rang khi cho uống nước biển pha loãng",
+   "link": "https://channuoivietnam.com/portal-news-detail/0cc7ca8d-96ec-4c9a-a418-baad811d4fa2",
+   "date": "2026-12-02T00:00:00+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5cc2cfed6b-ae29-4a79-905b-c1b2ece63436.png&v=955baf93-ab8a-4522-9c40-f3c2dcdefad7",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
+  {
+   "title": "Ảnh hưởng của việc bổ sung Saccharomyces Cerevisiae đến năng suất, chất lượng sữa của dê lai Saanen",
+   "link": "https://channuoivietnam.com/portal-news-detail/3142afff-0df2-4541-b5f0-80680214b94d",
+   "date": "2026-12-02T00:00:00+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c779f23da-7aa0-4ab3-9a6d-46c3b3eb635c.png&v=b2262c2c-bc1a-4531-8d5a-83aa3b146d3e",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
+  {
+   "title": "Định danh và đánh giá đặc điểm di truyền của Taenia taeniaeformis ký sinh ở mèo",
+   "link": "https://channuoivietnam.com/portal-news-detail/c835dab3-f57a-4409-a40c-ee143a38f2c9",
+   "date": "2026-12-02T00:00:00+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5ce2bc80a1-4e09-40b2-9771-505770b3c454.png&v=b9fabd61-7cb4-493a-9df4-d164bfbb840e",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
+  {
+   "title": "Ảnh hưởng của sự bổ sung phụ phẩm khoai lang kết hợp khô dầu dừa lên tăng trọng, chất lượng thân thịt và tỷ lệ tiêu hóa dưỡng chất của thỏ lai",
+   "link": "https://channuoivietnam.com/portal-news-detail/ccc494f8-d922-4a5c-887d-2ca15cb3a017",
+   "date": "2026-12-02T00:00:00+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5cccc494f8-d922-4a5c-887d-2ca15cb3a017edit.png&v=c400844d-c8d9-4102-be2f-c8eb03c93548",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
+  {
+   "title": "Nghiên cứu bào chế bột cao khô rễ đinh lăng lá nhỏ (Polyscias fruticosa l.) bằng phương pháp sấy phun",
+   "link": "https://channuoivietnam.com/portal-news-detail/ecd375d4-e891-42e7-b1ad-98cd6c47d5c8",
+   "date": "2026-12-02T00:00:00+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5cecd375d4-e891-42e7-b1ad-98cd6c47d5c8edit.png&v=fc5fa164-16ae-4e2f-9f52-a26080c5db28",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
   {
    "title": "Đa hình gen CAST liên quan đến độ mềm thịt ở bò vàng nuôi tại các tỉnh miền Trung và Tây Nam Việt Nam",
    "link": "https://channuoivietnam.com/portal-news-detail/60641",
@@ -36,105 +135,6 @@
    "link": "https://channuoivietnam.com/portal-news-detail/35703",
    "date": "2026-12-01T15:59:05+07:00",
    "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c35703edit.png&v=6d401f00-668d-4dbf-a81a-77a6ce44261b",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Cách thức protein thức ăn được tiêu hoá, hấp thu và tham gia vào tổng hợp protein trong cơ thể vật nuôi",
-   "link": "https://channuoivietnam.com/portal-news-detail/44656",
-   "date": "2026-12-01T15:59:01+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c44656edit.png&v=dfa5ca54-05f9-4b58-8334-08cf90ae2fa3",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Bí mật chưa biết về gà",
-   "link": "https://channuoivietnam.com/portal-news-detail/46573",
-   "date": "2026-12-01T15:59:01+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=data_old%2f2020%2f08%2fKH.-Ga-trong-gay-sang.jpg",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Đặc điểm ngoại hình, khả năng sinh trưởng và năng suất thịt của gà Mnụ Hla Alê nuôi tại Đắk Lắk",
-   "link": "https://channuoivietnam.com/portal-news-detail/17e72632-2745-4396-9085-e3f272b7d8f0",
-   "date": "2026-12-01T00:00:00+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5cdcd7f4ce-25f9-4cff-93fb-88eb4a26e4ae.png&v=6be0b8a3-77c2-4014-879f-45441dc82073",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Thiết lập, tối ưu hoá và ứng dụng phản ứng multiplex PCR phát hiện đồng thời Trypanosoma evansi, Theileria spp. và Anaplasma spp. trên bò",
-   "link": "https://channuoivietnam.com/portal-news-detail/2db2a00d-173d-4196-9b40-d2fc6ac5d138",
-   "date": "2026-12-01T00:00:00+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c5ff5c370-7d7f-4461-b618-851193ccc0da.png&v=c7df3dad-c0d7-4fb1-bc1c-954bfb9c6092",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Biến dị gen ở tằm: Nghiên cứu đột biến và ứng dụng",
-   "link": "https://channuoivietnam.com/portal-news-detail/391157ee-4c92-4bf0-8e4a-486f70ad209c",
-   "date": "2026-12-01T00:00:00+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c256ff999-8cae-4873-b38c-d800400bb337.png&v=4cdce6b7-7809-4fc4-af9f-84daa4e16237",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Đa hình gen calpastatin (CAST) liên quan đến độ mềm thịt ở bò vàng nuôi tại các tỉnh miền Trung và Tây Nam Việt Nam",
-   "link": "https://channuoivietnam.com/portal-news-detail/585b0939-2e22-4a12-b0a8-772fe4104af3",
-   "date": "2026-12-01T00:00:00+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c0807b8ea-6943-4c89-b0aa-8dbf65baedc1.png&v=92b918fa-6e21-431e-83a3-43a6a8d27013",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Khả năng sinh trưởng của gà Mía dòng trống mang kiểu gen GG của gen GH ở thế hệ thứ nhất",
-   "link": "https://channuoivietnam.com/portal-news-detail/841c68e4-9260-40ce-9f00-64405e6c16bd",
-   "date": "2026-12-01T00:00:00+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5cbeab35cf-6e50-43ec-9a09-a7db2a29a0c0.png&v=8be36483-3dc4-4258-94a8-f80b32d4cb82",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Tối ưu hóa quá trình sấy sản phẩm thịt cừu sấy dẻo",
-   "link": "https://channuoivietnam.com/portal-news-detail/85f349c7-912b-4354-888f-e9af0c2654ae",
-   "date": "2026-12-01T00:00:00+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c490f7293-d994-46a9-a2fe-127952ac493a.png&v=bd10a9d7-3e76-418e-bca0-f64335268dcf",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Phân lập và tuyển chọn vi khuẩn có khả năng phân giải cellulose từ ruột giun đất",
-   "link": "https://channuoivietnam.com/portal-news-detail/de5b7de2-4cd8-45e3-b8b9-563b6efaed68",
-   "date": "2026-12-01T00:00:00+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5ce6dcd394-dd20-4738-a706-e985da75258d.png&v=05c2b9b7-b434-45e3-9d04-cc697e890e34",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Đa dạng di truyền gene D-loop ty thể ở một số giống vịt bản địa Việt Nam",
-   "link": "https://channuoivietnam.com/portal-news-detail/60633",
-   "date": "2026-11-30T17:34:04+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c60633edit.png&v=c513bed2-71d6-4fd4-bcf5-5ec6f77a8268",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Bệnh carré ở chó",
-   "link": "https://channuoivietnam.com/portal-news-detail/44410",
-   "date": "2026-11-30T16:00:26+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=data_old%2f2020%2f06%2fKH.-Carre-Cho-1.png",
    "source": "khcn",
    "label": "KH–CN · Chăn nuôi VN",
    "icon": "🔬"

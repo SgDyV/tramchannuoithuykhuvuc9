@@ -1,7 +1,70 @@
 {
- "updated": "2026-12-01T11:18:08.558Z",
- "count": 30,
+ "updated": "2026-12-02T09:11:33.585Z",
+ "count": 31,
  "items": [
+  {
+   "title": "Đại gia chăn nuôi Thái Lan thu gần 2,4 tỷ USD ở Việt Nam",
+   "link": "https://znews.vn/dai-gia-chan-nuoi-thai-lan-thu-gan-2-4-ty-usd-o-viet-nam-post1700616.html",
+   "date": "Wed, 02 Dec 2026 15:12:50 +0700",
+   "image": "https://photo.znews.vn/w660/Uploaded/rohuoct/2026_12_02/bts04417_1_1774860013895.jpg",
+   "source": "znews",
+   "label": "ZNews",
+   "icon": "📰"
+  },
+  {
+   "title": "Sản lượng thủy sản trong 11 tháng qua ước đạt hơn 9.725 nghìn tấn",
+   "link": "https://www.vietnamplus.vn/san-luong-thuy-san-trong-11-thang-qua-uoc-dat-hon-9725-nghin-tan-post1151845.vnp",
+   "date": "Wed, 02 Dec 2026 11:18:47 +07:00",
+   "image": "https://media.vietnamplus.vn/images/ai5KMJl3nDpNFxY3j7QdXn9NzMCsA21zc6TgHRKHwUKYLYPSkCPa6P3tueSgKJU6p09rG_5wsyA3cseXkCDO-g/vnp-lang-ca-vinh-tan-2.jpg.avif",
+   "source": "vietnamplus",
+   "label": "VietnamPlus (TTXVN)",
+   "icon": "📰"
+  },
+  {
+   "title": "Thúc đẩy quan hệ hợp tác Nam-Nam nông nghiệp giữa Việt Nam và châu Phi",
+   "link": "https://www.vietnamplus.vn/thuc-day-quan-he-hop-tac-nam-nam-nong-nghiep-giua-viet-nam-va-chau-phi-post1151833.vnp",
+   "date": "Wed, 02 Dec 2026 11:13:25 +07:00",
+   "image": "https://media.vietnamplus.vn/images/IQdJ9t68n_Fc4c6ldNrZ7eBl5k5j96Ft3LP8oDKlfkM23d6F7qyHKphd2Rct3vgE/ttxvn-nong-nghiep.jpg.avif",
+   "source": "vietnamplus",
+   "label": "VietnamPlus (TTXVN)",
+   "icon": "📰"
+  },
+  {
+   "title": "Nên ăn bao nhiêu quả trứng mỗi ngày?",
+   "link": "https://vnexpress.net/nen-an-bao-nhieu-qua-trung-moi-ngay-5151196.html",
+   "date": "Wed, 02 Dec 2026 10:47:44 +0700",
+   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/01/screenshot-at-1796135435-8516-1796135461.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=gT09TmiFxQ6AH8iCoK4Ayw",
+   "source": "vnexpress",
+   "label": "VnExpress",
+   "icon": "📰"
+  },
+  {
+   "title": "Thực phẩm giảm gi&aacute;, h&agrave;ng qu&aacute;n vẫn neo cao",
+   "link": "https://thanhnien.vn/thuc-pham-giam-gia-hang-quan-van-neo-cao-185261201200752745.htm",
+   "date": "Wed, 02 Dec 26 05:48:00 +0700",
+   "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/1/tnw-a1-17961303359541309314883-225-0-1505-2048-crop-179613034800574803557.jpg",
+   "source": "thanhnien",
+   "label": "Báo Thanh Niên",
+   "icon": "📰"
+  },
+  {
+   "title": "Hà Nội từ bỏ kích điện, giữ nguồn lợi thủy sản trên sông Hồng",
+   "link": "https://www.vietnamplus.vn/ha-noi-tu-bo-kich-dien-giu-nguon-loi-thuy-san-tren-song-hong-post1151742.vnp",
+   "date": "Tue, 01 Dec 2026 20:02:42 +07:00",
+   "image": "https://media.vietnamplus.vn/images/IQdJ9t68n_Fc4c6ldNrZ7fh562PSJ75AdX4olsrgFqrpGmoX4MF850GkGsoF7xgGp09rG_5wsyA3cseXkCDO-g/ttxvn_nguon-thuy-san.jpg.avif",
+   "source": "vietnamplus",
+   "label": "VietnamPlus (TTXVN)",
+   "icon": "📰"
+  },
+  {
+   "title": "Cúm mùa ở trẻ em: Dấu hiệu cảnh báo bệnh trở nặng",
+   "link": "https://dantri.com.vn/suc-khoe/cum-mua-o-tre-em-dau-hieu-canh-bao-benh-tro-nang-20261130153105234.htm",
+   "date": "Tue, 01 Dec 2026 17:53:48 +0700",
+   "image": "https://cdnphoto.dantri.com.vn/b2YgjrndsrD6j2UCN7kTxVLoEfQ=/2023/12/30/cumajpeg-crop-1703900404709.jpeg",
+   "source": "dantri",
+   "label": "Báo Dân Trí",
+   "icon": "📰"
+  },
   {
    "title": "Doanh nghiệp thủy sản tiết kiệm hàng trăm triệu đồng nhờ tối ưu chi phí giao dịch",
    "link": "https://dantri.com.vn/kinh-doanh/doanh-nghiep-thuy-san-tiet-kiem-hang-tram-trieu-dong-nho-toi-uu-chi-phi-giao-dich-20261201165548249.htm",
@@ -9,15 +72,6 @@
    "image": "https://cdnphoto.dantri.com.vn/-woKLfqxn1vMSubmXgGtVakunGY=/2026/12/01/xk-ts1640063220-1741495325300778671407-1-1796118675253.jpg",
    "source": "dantri",
    "label": "Báo Dân Trí",
-   "icon": "📰"
-  },
-  {
-   "title": "Từ \"cần câu\" vịt suối đến khát vọng thoát nghèo bền vững ở vùng cao Lai Đồng",
-   "link": "https://tienphong.vn/tu-can-cau-vit-suoi-den-khat-vong-thoat-ngheo-ben-vung-o-vung-cao-lai-dong-post1898826.tpo",
-   "date": "Tue, 01 Dec 2026 16:21:07 +07:00",
-   "image": "https://cdn.tienphong.vn/images/s6gT1YS1JSoky24pT-83_eTeZkjF0rUHz9pSJIXTt4MPvahQG4Mf2g375EAhpo1ygxQ1GDG24ZXZfR0v71y5q4pYkkwi7uQmGH255P0oUiJgnpRHI3A6OP_RymkaC7DiGFyvvowDKcFLc9LCHzeVecSi3X-bJwqeiYnq0AHHd_4/1796024887444-7463417928836036679-7463417928836036679-492d1fdeae9b8dc558bcb90e9d259d82.jpg.avif",
-   "source": "tienphong",
-   "label": "Báo Tiền Phong",
    "icon": "📰"
   },
   {
@@ -33,7 +87,7 @@
    "title": "4 cách kết hợp cơm với thực phẩm giàu protein",
    "link": "https://vnexpress.net/4-cach-ket-hop-com-voi-thuc-pham-giau-protein-5150792.html",
    "date": "Tue, 01 Dec 2026 15:00:00 +0700",
-   "image": "https://i1-suckhoe.vnecdn.net/2026/12/01/buoc-1796085892-5523-1796085897.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=-sCTSVTTMUdc7oZ5PNpMqg",
+   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/01/buoc-1796085892-5523-1796085897.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=-sCTSVTTMUdc7oZ5PNpMqg",
    "source": "vnexpress",
    "label": "VnExpress",
    "icon": "📰"
@@ -42,7 +96,7 @@
    "title": "El Nino sẽ đe dọa hơn 250.000 ha lúa, tôm, cây ăn trái ở miền Tây",
    "link": "https://vnexpress.net/el-nino-se-de-doa-hon-250-000-ha-lua-tom-cay-an-trai-o-mien-tay-5150977.html",
    "date": "Tue, 01 Dec 2026 14:26:59 +0700",
-   "image": "https://i1-vnexpress.vnecdn.net/2026/12/01/81a-1796104261-3375-1796104629.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=1Hq4GOU-jFcFMqEFyFF4Cg",
+   "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/01/81a-1796104261-3375-1796104629.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=1Hq4GOU-jFcFMqEFyFF4Cg",
    "source": "vnexpress",
    "label": "VnExpress",
    "icon": "📰"
@@ -51,7 +105,7 @@
    "title": "Tháo xoắn u buồng trứng cho thai phụ",
    "link": "https://vnexpress.net/thao-xoan-u-buong-trung-cho-thai-phu-5150778.html",
    "date": "Tue, 01 Dec 2026 12:00:00 +0700",
-   "image": "https://i1-suckhoe.vnecdn.net/2026/12/01/image001-1796084348-8887-1796084521.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=60h9-2PUSsRwUnIGoOTuWg",
+   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/01/image001-1796084348-8887-1796084521.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=60h9-2PUSsRwUnIGoOTuWg",
    "source": "vnexpress",
    "label": "VnExpress",
    "icon": "📰"
@@ -60,7 +114,7 @@
    "title": "Nhà khoa học quốc tế cùng Việt Nam giải bài toán đại dương, nông nghiệp",
    "link": "https://vnexpress.net/nha-khoa-hoc-quoc-te-cung-viet-nam-giai-bai-toan-dai-duong-nong-nghiep-5150854.html",
    "date": "Tue, 01 Dec 2026 10:08:09 +0700",
-   "image": "https://i1-vnexpress.vnecdn.net/2026/12/01/anhsetop-1796093968-4298-1796094456.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=LZuikChs1S88-uksxyPxIQ",
+   "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/01/anhsetop-1796093968-4298-1796094456.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=LZuikChs1S88-uksxyPxIQ",
    "source": "vnexpress",
    "label": "VnExpress",
    "icon": "📰"
@@ -72,15 +126,6 @@
    "image": "https://cdnphoto.dantri.com.vn/mKOtTQOiR4QeuO1IOTRvpKjpUyw=/2026/12/01/ca-nau-1796092875905.jpg",
    "source": "dantri",
    "label": "Báo Dân Trí",
-   "icon": "📰"
-  },
-  {
-   "title": "Có vaccine phòng ngừa ung thư máu không?",
-   "link": "https://vnexpress.net/co-vaccine-phong-ngua-ung-thu-mau-khong-5150648.html",
-   "date": "Tue, 01 Dec 2026 09:00:00 +0700",
-   "image": "https://i1-suckhoe.vnecdn.net/2026/11/30/ung-thu2-1796030270-1870-1796030317.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=pQ9-gPyFuZSdl6iPEKiRMQ",
-   "source": "vnexpress",
-   "label": "VnExpress",
    "icon": "📰"
   },
   {
@@ -99,42 +144,6 @@
    "image": "https://cdnphoto.dantri.com.vn/oUBBXPRbC_6o5hR-8pMiCktgUJg=/2026/11/30/benh-nhan-mac-cum-bien-chung-viem-phoi-dang-dieu-tri-tai-khoa-truyen-nhiem-benh-vien-da-khoa-vung-tay-nguyen-cropped-1796048237147.jpg",
    "source": "dantri",
    "label": "Báo Dân Trí",
-   "icon": "📰"
-  },
-  {
-   "title": "Ngành chế biến thủy sản Cà Mau cần hàng nghìn lao động",
-   "link": "https://www.vietnamplus.vn/nganh-che-bien-thuy-san-ca-mau-can-hang-nghin-lao-dong-post1151452.vnp",
-   "date": "Mon, 30 Nov 2026 22:30:00 +07:00",
-   "image": "https://media.vietnamplus.vn/images/lFuaSJ54A9Yx0v5wBTS36TwhlXgB7vDJqkTM2ld7oMg9di9tw6pC29QETbOjlYTkjU7Bjgv2s1qoPV-hZMEIQzekZKe53BRogVCul2jIv44XZIjCQT3_MXYKaS3y_0s5VD107RofP4l0Z_rXwxx_G-l4g7lCOYWKoXWFCsExHrg/gdnn-tin-thuhien-nganh-che-bien-thuy-san-ca-mau-can-hang-nghin-lao-dong-dang-phat-trong-thang-11-anh.png.avif",
-   "source": "vietnamplus",
-   "label": "VietnamPlus (TTXVN)",
-   "icon": "📰"
-  },
-  {
-   "title": "Tiêm một mũi vaccine tay chân miệng có giúp phòng bệnh?",
-   "link": "https://vnexpress.net/tiem-mot-mui-vaccine-tay-chan-mieng-co-giup-phong-benh-5150555.html",
-   "date": "Mon, 30 Nov 2026 14:30:00 +0700",
-   "image": "https://i1-suckhoe.vnecdn.net/2026/11/30/ban-sao-cua-ok-1796022050-2177-1796022113.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=wzdRYz-QUH4ZOS5Xi0fxQw",
-   "source": "vnexpress",
-   "label": "VnExpress",
-   "icon": "📰"
-  },
-  {
-   "title": "Yến s&agrave;o Kh&aacute;nh H&ograve;a kỷ niệm 20 năm th&agrave;nh lập Chi nh&aacute;nh H&agrave; Nội",
-   "link": "https://thanhnien.vn/yen-sao-khanh-hoa-ky-niem-20-nam-thanh-lap-chi-nhanh-ha-noi-185261130065506996.htm",
-   "date": "Mon, 30 Nov 26 08:58:00 +0700",
-   "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/11/29/tnw-yen-sao-khanh-hoa-20-nam-chi-nhanh-ha-noi-29112026-15-1795996000768220699108-107-0-1707-2560-crop-17959964449121006878729.jpg",
-   "source": "thanhnien",
-   "label": "Báo Thanh Niên",
-   "icon": "📰"
-  },
-  {
-   "title": "Điều gì xảy ra với cơ bắp khi ăn trứng thường xuyên?",
-   "link": "https://vnexpress.net/dieu-gi-xay-ra-voi-co-bap-khi-an-trung-thuong-xuyen-5150092.html",
-   "date": "Mon, 30 Nov 2026 00:05:00 +0700",
-   "image": "https://i1-suckhoe.vnecdn.net/2026/11/28/a-nh-ma-n-hi-nh-lu-c-179587699-1942-2669-1795877066.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=M26eZBX-0zYIXFw1OLEkLg",
-   "source": "vnexpress",
-   "label": "VnExpress",
    "icon": "📰"
   },
   {
