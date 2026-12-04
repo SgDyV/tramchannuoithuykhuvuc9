@@ -1,7 +1,43 @@
 {
- "updated": "2026-12-04T07:26:31.352Z",
- "count": 38,
+ "updated": "2026-12-04T16:11:30.575Z",
+ "count": 34,
  "items": [
+  {
+   "title": "Điều gì xảy ra khi bị dị ứng thực phẩm?",
+   "link": "https://znews.vn/dieu-gi-xay-ra-khi-bi-di-ung-thuc-pham-post1700789.html",
+   "date": "Fri, 04 Dec 2026 20:30:16 +0700",
+   "image": "https://photo.znews.vn/w660/Uploaded/yrfjpyesfly/2026_04_18/di_ung_thuc_pham_o_tre.jpg",
+   "source": "znews",
+   "label": "ZNews",
+   "icon": "📰"
+  },
+  {
+   "title": "Lào Cai có cơ hội đột phá từ nông nghiệp đa tầng, đa giá trị",
+   "link": "https://tienphong.vn/lao-cai-co-co-hoi-dot-pha-tu-nong-nghiep-da-tang-da-gia-tri-post1899930.tpo",
+   "date": "Fri, 04 Dec 2026 20:02:22 +07:00",
+   "image": "https://cdn.tienphong.vn/images/KCTeIbVb0PG0gWP1KDt6KXk3uzkbSZW4d12Vbk_FkiiZ8kDUCsnFT4tcs_p5PKBt/lao-cai.jpg.avif",
+   "source": "tienphong",
+   "label": "Báo Tiền Phong",
+   "icon": "📰"
+  },
+  {
+   "title": "Vụ dê giống giảm nghèo chết hàng loạt ở Thái Nguyên: Hai Sở lập đoàn kiểm tra",
+   "link": "https://tienphong.vn/vu-de-giong-giam-ngheo-chet-hang-loat-o-thai-nguyen-hai-so-lap-doan-kiem-tra-post1900174.tpo",
+   "date": "Fri, 04 Dec 2026 19:27:28 +07:00",
+   "image": "https://cdn.tienphong.vn/images/ySIuv1LhLO65mPrbXhOprgxCOjhJwujbeqLQZlIVFYTvw4cWLJT_DsUEeq5k6ofk/1000091397.jpg.avif",
+   "source": "tienphong",
+   "label": "Báo Tiền Phong",
+   "icon": "📰"
+  },
+  {
+   "title": "5 nhóm thực phẩm thực vật tốt cho tim nên ăn thường xuyên",
+   "link": "https://vnexpress.net/5-nhom-thuc-pham-thuc-vat-tot-cho-tim-nen-an-thuong-xuyen-5152160.html",
+   "date": "Fri, 04 Dec 2026 16:30:00 +0700",
+   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/04/rau-ca-i-1796347105-1441-1796347335.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=4Xu7ZZUYBW48CfQl7sNU3A",
+   "source": "vnexpress",
+   "label": "VnExpress",
+   "icon": "📰"
+  },
   {
    "title": "Không tiêm vaccine vì chó vẫn khỏe, bé gái không qua khỏi vì bệnh dại",
    "link": "https://znews.vn/khong-tiem-vaccine-vi-cho-van-khoe-be-gai-khong-qua-khoi-vi-benh-dai-post1700991.html",
@@ -84,30 +120,12 @@
    "icon": "📰"
   },
   {
-   "title": "Bảo đảm an toàn thực phẩm là trách nhiệm chính trị trước nhân dân",
-   "link": "https://tienphong.vn/bao-dam-an-toan-thuc-pham-la-trach-nhiem-chinh-tri-truoc-nhan-dan-post1899910.tpo",
-   "date": "Thu, 03 Dec 2026 20:51:10 +07:00",
-   "image": "https://cdn.tienphong.vn/images/pA4xt8jd7O87PE57E1CLJLiiFO3Y2vwrV2iYwDcS2HpJBwXPwMkBfk5U6v2z81RUpWC7_-T4FgzoLG4O5WQ-JWyWW_cQ1ialkjyN91d09OvZ8VsRbEHg6ILC-hVSAoJjWzdqkkS0C5GnBpgAtt3eDvDKfqlWBPGAG1kIQn5_AP4/vnapotaltongbithuchutichnuoclamviecveantoanthucphamvaquanlycacchatdochai9196645.jpg.avif",
-   "source": "tienphong",
-   "label": "Báo Tiền Phong",
-   "icon": "📰"
-  },
-  {
    "title": "Tổng Bí thư, Chủ tịch nước yêu cầu kiểm soát toàn bộ chuỗi cung ứng thực phẩm",
    "link": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-yeu-cau-kiem-soat-toan-bo-chuoi-cung-ung-thuc-pham-5152081.html",
    "date": "Thu, 03 Dec 2026 19:53:33 +0700",
    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/03/hinh-anh-1796302402-2567-1796302413.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=VkJ7L6yauucUqJaXcADo-A",
    "source": "vnexpress",
    "label": "VnExpress",
-   "icon": "📰"
-  },
-  {
-   "title": "Bộ Nông nghiệp và Môi trường chỉ đạo khẩn sau loạt bài 'Đánh bắt tận diệt' đăng trên Tiền Phong",
-   "link": "https://tienphong.vn/bo-nong-nghiep-va-moi-truong-chi-dao-khan-sau-loat-bai-danh-bat-tan-diet-dang-tren-tien-phong-post1899800.tpo",
-   "date": "Thu, 03 Dec 2026 18:55:01 +07:00",
-   "image": "https://cdn.tienphong.vn/images/Jq5Wn2NXVzMZ9HM2gErdWrXA3qZEjrB2zcHFfKNVqZKrG0Wy_NHsOJkon8p565YzycLP5gRqKATJvMyoyEWWaH834mXkiaMEhd7KBb45YrutHPPYcbxs9FVva-usbW8q/720.jpg.avif",
-   "source": "tienphong",
-   "label": "Báo Tiền Phong",
    "icon": "📰"
   },
   {
@@ -129,15 +147,6 @@
    "icon": "📰"
   },
   {
-   "title": "Nông nghiệp Bắc Ninh: Chăn nuôi tăng tốc, cây trồng thắng vụ",
-   "link": "https://tienphong.vn/nong-nghiep-bac-ninh-chan-nuoi-tang-toc-cay-trong-thang-vu-post1899774.tpo",
-   "date": "Thu, 03 Dec 2026 15:17:57 +07:00",
-   "image": "https://cdn.tienphong.vn/images/RNp65zNs098qZKWyBaZ90ji9eU3ILF2Fqs9KT8U6vYMqTT6GK4xjNcklpqNd5g91/tp_anh-7775.jpg.avif",
-   "source": "tienphong",
-   "label": "Báo Tiền Phong",
-   "icon": "📰"
-  },
-  {
    "title": "Chàng trai 28 tuổi thoát chết thần kỳ nhờ lọc máu qua gan lợn",
    "link": "https://vnexpress.net/chang-trai-28-tuoi-thoat-chet-than-ky-nho-loc-mau-qua-gan-lon-5151729.html",
    "date": "Thu, 03 Dec 2026 10:15:50 +0700",
@@ -156,48 +165,12 @@
    "icon": "📰"
   },
   {
-   "title": "Người nhóm máu B hợp và không hợp thực phẩm nào?",
-   "link": "https://znews.vn/nguoi-nhom-mau-b-hop-va-khong-hop-thuc-pham-nao-post1700368.html",
-   "date": "Wed, 02 Dec 2026 20:39:57 +0700",
-   "image": "https://photo.znews.vn/w660/Uploaded/uqvpkpic/2026_12_01/thit_ga.jpg",
-   "source": "znews",
-   "label": "ZNews",
-   "icon": "📰"
-  },
-  {
-   "title": "Đại gia chăn nuôi Thái Lan thu gần 2,4 tỷ USD ở Việt Nam",
-   "link": "https://znews.vn/dai-gia-chan-nuoi-thai-lan-thu-gan-2-4-ty-usd-o-viet-nam-post1700616.html",
-   "date": "Wed, 02 Dec 2026 15:12:50 +0700",
-   "image": "https://photo.znews.vn/w660/Uploaded/rohuoct/2026_12_02/bts04417_1_1774860013895.jpg",
-   "source": "znews",
-   "label": "ZNews",
-   "icon": "📰"
-  },
-  {
    "title": "Cúm mùa ở trẻ em: Dấu hiệu cảnh báo bệnh trở nặng",
    "link": "https://dantri.com.vn/suc-khoe/cum-mua-o-tre-em-dau-hieu-canh-bao-benh-tro-nang-20261130153105234.htm",
    "date": "Tue, 01 Dec 2026 17:53:48 +0700",
    "image": "https://cdnphoto.dantri.com.vn/b2YgjrndsrD6j2UCN7kTxVLoEfQ=/2023/12/30/cumajpeg-crop-1703900404709.jpeg",
    "source": "dantri",
    "label": "Báo Dân Trí",
-   "icon": "📰"
-  },
-  {
-   "title": "Tôm khô đất Cà Mau giá tới 2,2 triệu đồng/kg, nguồn cung giảm mạnh",
-   "link": "https://dantri.com.vn/kinh-doanh/tom-kho-dat-ca-mau-gia-toi-22-trieu-dongkg-nguon-cung-giam-manh-20261201153820263.htm",
-   "date": "Tue, 01 Dec 2026 16:01:23 +0700",
-   "image": "https://cdnphoto.dantri.com.vn/d0B4ieJcMugjEhrk4X5ML5MiiVw=/2026/12/01/3-1796114085179.jpg",
-   "source": "dantri",
-   "label": "Báo Dân Trí",
-   "icon": "📰"
-  },
-  {
-   "title": "El Nino sẽ đe dọa hơn 250.000 ha lúa, tôm, cây ăn trái ở miền Tây",
-   "link": "https://vnexpress.net/el-nino-se-de-doa-hon-250-000-ha-lua-tom-cay-an-trai-o-mien-tay-5150977.html",
-   "date": "Tue, 01 Dec 2026 14:26:59 +0700",
-   "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/01/81a-1796104261-3375-1796104629.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=1Hq4GOU-jFcFMqEFyFF4Cg",
-   "source": "vnexpress",
-   "label": "VnExpress",
    "icon": "📰"
   },
   {
@@ -241,15 +214,6 @@
    "link": "https://dantri.com.vn/suc-khoe/cum-mua-co-the-tro-nang-bac-si-canh-bao-nhung-dau-hieu-nguy-hiem-20261126153430876.htm",
    "date": "Fri, 27 Nov 2026 11:54:00 +0700",
    "image": "https://cdnphoto.dantri.com.vn/J_MMYtOzA2KPiD0o2VTRg657x28=/2026/11/26/cum-edited-1791860827794-1795681100490.jpg",
-   "source": "dantri",
-   "label": "Báo Dân Trí",
-   "icon": "📰"
-  },
-  {
-   "title": "Long Châu giới thiệu sáng kiến minh bạch hành trình vaccine đến giới chuyên môn",
-   "link": "https://dantri.com.vn/suc-khoe/long-chau-gioi-thieu-sang-kien-minh-bach-hanh-trinh-vaccine-den-gioi-chuyen-mon-20261126153604103.htm",
-   "date": "Thu, 26 Nov 2026 16:00:00 +0700",
-   "image": "https://cdnphoto.dantri.com.vn/fub7ZdIutmRAX1RlZlJdWXHN_io=/2026/11/26/anh-chup-man-hinh-2026-11-26-luc-15-cropped-1795682078267.jpg",
    "source": "dantri",
    "label": "Báo Dân Trí",
    "icon": "📰"
