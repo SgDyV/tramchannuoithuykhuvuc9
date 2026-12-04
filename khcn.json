@@ -1,9 +1,63 @@
 {
- "updated": "2026-12-03T11:49:17.924Z",
+ "updated": "2026-12-04T07:26:51.455Z",
  "category": "Khoa học công nghệ",
  "source": "https://channuoivietnam.com/portal-type-news/fca53d3b-2302-4166-abfb-c50364a14fa6",
  "count": 15,
  "items": [
+  {
+   "title": "Ảnh hưởng của điều kiện sinh thái đến hoạt tính sinh học của chè đại (Trichanthera gigantea)",
+   "link": "https://channuoivietnam.com/portal-news-detail/19d90852-3a8d-4353-a7dc-630f4bb3b310",
+   "date": "2026-12-04T00:00:00+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c04da991f-1221-4735-9816-75c7bace8601.png&v=b91f808d-bb27-4b01-9c5a-54fd9960edfd",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
+  {
+   "title": "Phân loại kén tơ tằm: Tiêu chí và ứng dụng",
+   "link": "https://channuoivietnam.com/portal-news-detail/1c8f8513-501e-4325-8828-e614150aa07d",
+   "date": "2026-12-04T00:00:00+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c177eb83a-ce5a-46bf-9401-c38bde69de27.png&v=a7b9a69f-5159-4991-827d-9b2abc17d990",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
+  {
+   "title": "Thiết kế phản ứng one-step multiplex (RT)- PCR trong chẩn đoán một số bệnh hô hấp do virus trên chó",
+   "link": "https://channuoivietnam.com/portal-news-detail/35a7b72e-278c-4bab-ae0d-5d658a3643ef",
+   "date": "2026-12-04T00:00:00+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c35a7b72e-278c-4bab-ae0d-5d658a3643efedit.png&v=a7571d69-bc69-4c3b-b60d-0e16575601be",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
+  {
+   "title": "Ảnh hưởng của sự bổ sung acid glutamic lên tăng trọng, chất lượng quầy thịt, tỷ lệ tiêu hóa dưỡng chất và hiệu quả kinh tế của thỏ Californian tăng trưởng",
+   "link": "https://channuoivietnam.com/portal-news-detail/9d2aec78-8eb0-4ec7-83f2-858b30e787ca",
+   "date": "2026-12-04T00:00:00+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5cd8ea62ff-4a74-4ae1-a3d0-230e4a7b59aa.png&v=e1184cec-6238-44af-8fae-baf6d9c8514e",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
+  {
+   "title": "Định danh và đánh giá đặc điểm di truyền của sán dây Taenia hydatigena dựa vào các đánh dấu ty thể cox1 và 12SrRNA",
+   "link": "https://channuoivietnam.com/portal-news-detail/bb27c7e8-ba83-43a4-a9f0-ea56b2fb1541",
+   "date": "2026-12-04T00:00:00+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c71f9682e-b9e3-49ec-9879-e9276435379b.png&v=1804f490-6658-4c8a-b92c-4c8e5165d87e",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
+  {
+   "title": "Nghiên cứu tạo và tinh sạch kháng thể đa dòng IgY từ lòng đỏ trứng",
+   "link": "https://channuoivietnam.com/portal-news-detail/ecdbecf6-bf9e-4f1a-b901-c11c8a5c9190",
+   "date": "2026-12-04T00:00:00+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c348cbc9e-2697-45d6-9b02-d9c1079acca8.png&v=c2bee341-3f7e-4b5f-815b-32968cffbc0f",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
   {
    "title": "Những khái niệm cốt lõi trong quá trình ấp nở gia cầm",
    "link": "https://channuoivietnam.com/portal-news-detail/60657",
@@ -81,60 +135,6 @@
    "link": "https://channuoivietnam.com/portal-news-detail/3ee9f66e-7969-4873-978f-19f1dd305406",
    "date": "2026-12-03T00:00:00+07:00",
    "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c119a21a9-4205-402a-ae5d-d7e6b442acd4.png&v=3a6470f0-7c19-4dbc-844a-205662e57003",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Ảnh hưởng của việc bổ sung bột bã nghệ sau tách chiết curcumin trong khẩu phần tới sức sản xuất thịt và độ vàng da của gà thịt JA-Dabaco",
-   "link": "https://channuoivietnam.com/portal-news-detail/41276951-aaaa-4719-acf1-8954aa9fe4fe",
-   "date": "2026-12-03T00:00:00+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c059b886b-abc6-4b21-b7db-15c95266cdc0.png&v=9ff1d051-d126-4c5b-9dd2-123e144fa672",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Khảo sát một số chỉ tiêu huyết học và triệu chứng ở chó nhiễm Babesia spp.",
-   "link": "https://channuoivietnam.com/portal-news-detail/4373a5b6-af20-44d8-9507-26418cc850d3",
-   "date": "2026-12-03T00:00:00+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c4373a5b6-af20-44d8-9507-26418cc850d3edit.png&v=2756ae83-0264-45f9-bb40-3b88de5216fb",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Kết quả bước đầu về thực trạng nuôi chim cảnh và khả năng kháng kháng sinh của các chủng E.coli phân lập từ mẫu phân chim",
-   "link": "https://channuoivietnam.com/portal-news-detail/c1ba6e23-136d-4789-b0f3-0f589e5148a7",
-   "date": "2026-12-03T00:00:00+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c12c18a83-1c21-4e3d-9fb4-13804fb18ac2.png&v=b808a049-c492-40c6-bc6c-f3b660bd01d1",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Khảo sát hoạt tính kháng oxy hóa, kháng viêm và kháng khuẩn của cây rau dệu (Alternanthera sessilis)",
-   "link": "https://channuoivietnam.com/portal-news-detail/f0e722b1-52bf-4e9c-a16a-555832a668c3",
-   "date": "2026-12-03T00:00:00+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c53b09ffd-c430-47f6-be15-0e042344c56d.png&v=6e033b6a-a259-421d-8e42-7fb9d2cc23fd",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Ảnh hưởng của việc loại bỏ zona pellucida đến hiệu quả tạo phôi lợn Ỉ nhân bản",
-   "link": "https://channuoivietnam.com/portal-news-detail/60649",
-   "date": "2026-12-02T17:30:35+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c60649edit.png&v=cdf6af7e-c36c-41ee-b709-0fdacf8433cd",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Cho lợn con ăn khẩu phần đơn giản với loại protein phù hợp",
-   "link": "https://channuoivietnam.com/portal-news-detail/55284",
-   "date": "2026-12-02T16:17:37+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=data_old%2f2022%2f07%2fcho-lon-con-an-khau-phan-don-gian-voi-protein-phu-hop-3575.jpeg",
    "source": "khcn",
    "label": "KH–CN · Chăn nuôi VN",
    "icon": "🔬"
