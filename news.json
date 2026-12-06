@@ -1,7 +1,34 @@
 {
- "updated": "2026-12-05T21:37:13.652Z",
- "count": 40,
+ "updated": "2026-12-06T02:50:40.379Z",
+ "count": 39,
  "items": [
+  {
+   "title": "Ngành tôm Việt Nam trước yêu cầu chuyển đổi để nâng sức cạnh tranh",
+   "link": "https://www.vietnamplus.vn/nganh-tom-viet-nam-truoc-yeu-cau-chuyen-doi-de-nang-suc-canh-tranh-post1152693.vnp",
+   "date": "Sun, 06 Dec 2026 09:00:10 +07:00",
+   "image": "https://media.vietnamplus.vn/images/1NRlHlv2ikBbd9jRTdcj2NAka62Z2KaaurASeL61ryJFgsSHxHWZW1ZUEmouRDS5bX9CpOFowAcm6ay1dCk8xQ/ttxvn-1206-nuoi-tom-cong-nghe-cao.jpg.avif",
+   "source": "vietnamplus",
+   "label": "VietnamPlus (TTXVN)",
+   "icon": "📰"
+  },
+  {
+   "title": "Hà Nội có ca đậu mùa khỉ: Điều cần biết về dịch bệnh xuất hiện ở nhiều nước",
+   "link": "https://dantri.com.vn/suc-khoe/ha-noi-co-ca-dau-mua-khi-dieu-can-biet-ve-dich-benh-xuat-hien-o-nhieu-nuoc-20261205144845777.htm",
+   "date": "Sun, 06 Dec 2026 07:19:01 +0700",
+   "image": "https://cdnphoto.dantri.com.vn/Wj8ziW-61Pmhcv_FHeiNx_OcPE4=/2026/12/05/images-13-1796455456518.jpg",
+   "source": "dantri",
+   "label": "Báo Dân Trí",
+   "icon": "📰"
+  },
+  {
+   "title": "Có nên dùng nước luộc thịt nấu canh, luộc rau?",
+   "link": "https://vnexpress.net/co-nen-dung-nuoc-luoc-thit-nau-canh-luoc-rau-5152171.html",
+   "date": "Sun, 06 Dec 2026 04:00:00 +0700",
+   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/04/anh-luoc-so-ban-dau-loai-bo-17-8348-3858-1796349425.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=zN8R1Vs02vs-0_8kQpcGFw",
+   "source": "vnexpress",
+   "label": "VnExpress",
+   "icon": "📰"
+  },
   {
    "title": "Những loại lá chiên cùng trứng vừa ngon lại bổ dưỡng",
    "link": "https://vnexpress.net/nhung-loai-la-chien-cung-trung-vua-ngon-lai-bo-duong-5152179.html",
@@ -138,15 +165,6 @@
    "icon": "📰"
   },
   {
-   "title": "5 nhóm thực phẩm thực vật tốt cho tim nên ăn thường xuyên",
-   "link": "https://vnexpress.net/5-nhom-thuc-pham-thuc-vat-tot-cho-tim-nen-an-thuong-xuyen-5152160.html",
-   "date": "Fri, 04 Dec 2026 16:30:00 +0700",
-   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/04/rau-ca-i-1796347105-1441-1796347335.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=4Xu7ZZUYBW48CfQl7sNU3A",
-   "source": "vnexpress",
-   "label": "VnExpress",
-   "icon": "📰"
-  },
-  {
    "title": "Không tiêm vaccine vì chó vẫn khỏe, bé gái không qua khỏi vì bệnh dại",
    "link": "https://znews.vn/khong-tiem-vaccine-vi-cho-van-khoe-be-gai-khong-qua-khoi-vi-benh-dai-post1700991.html",
    "date": "Fri, 04 Dec 2026 10:25:35 +0700",
@@ -165,37 +183,10 @@
    "icon": "📰"
   },
   {
-   "title": "Chuyên gia Mỹ chỉ cách luộc trứng giữ trọn dưỡng chất",
-   "link": "https://vnexpress.net/chuyen-gia-my-chi-cach-luoc-trung-giu-tron-duong-chat-5152005.html",
-   "date": "Fri, 04 Dec 2026 08:27:27 +0700",
-   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/03/photo-jpg-1796288125-6346-1796288234.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=3B2AoCXLDiXpHhj805puJw",
-   "source": "vnexpress",
-   "label": "VnExpress",
-   "icon": "📰"
-  },
-  {
    "title": "Gần 15.000 liều vaccine cúm miễn phí cho người cao tuổi",
    "link": "https://vnexpress.net/gan-15-000-lieu-vaccine-cum-mien-phi-cho-nguoi-cao-tuoi-5152142.html",
    "date": "Fri, 04 Dec 2026 08:00:00 +0700",
    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/04/1-chng-1796343494.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=hxCP0g8nqG98ERGaOC_O_g",
-   "source": "vnexpress",
-   "label": "VnExpress",
-   "icon": "📰"
-  },
-  {
-   "title": "Nhu cầu tăng cao, doanh nghiệp xuất khẩu nông sản tính đường kiểm dịch",
-   "link": "https://znews.vn/nhu-cau-tang-cao-doanh-nghiep-xuat-khau-nong-san-tinh-duong-kiem-dich-post1700818.html",
-   "date": "Fri, 04 Dec 2026 07:30:12 +0700",
-   "image": "https://photo.znews.vn/w660/Uploaded/yzfsm/2026_03_24/Doanh_nghiep_xuat_khau_can_tim_duong_mo_rong_thi_truong.jpg",
-   "source": "znews",
-   "label": "ZNews",
-   "icon": "📰"
-  },
-  {
-   "title": "Loại thực phẩm phủ mốc vàng nhưng giàu dưỡng chất, không gây hại",
-   "link": "https://vnexpress.net/loai-thuc-pham-phu-moc-vang-nhung-giau-duong-chat-khong-gay-hai-5151256.html",
-   "date": "Fri, 04 Dec 2026 05:00:00 +0700",
-   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/02/nghe-lam-tuong-nam-dan-1796176-3168-3136-1796176576.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=kN4M9ibiRQzy0irNHfI1hg",
    "source": "vnexpress",
    "label": "VnExpress",
    "icon": "📰"
