@@ -1,7 +1,25 @@
 {
- "updated": "2026-12-08T08:50:27.104Z",
- "count": 35,
+ "updated": "2026-12-08T20:58:50.101Z",
+ "count": 31,
  "items": [
+  {
+   "title": "Thấy dấu hiệu này trên vỏ trứng, tốt nhất nên bỏ",
+   "link": "https://znews.vn/thay-dau-hieu-nay-tren-vo-trung-tot-nhat-nen-bo-post1700404.html",
+   "date": "Tue, 08 Dec 2026 19:15:18 +0700",
+   "image": "https://photo.znews.vn/w660/Uploaded/yrfjpyesfly/2026_12_05/mua_trung.jpg",
+   "source": "znews",
+   "label": "ZNews",
+   "icon": "📰"
+  },
+  {
+   "title": "Chính thức khai tử dự án trại bò hơn 4.500 tỷ đồng ở Hà Tĩnh",
+   "link": "https://dantri.com.vn/kinh-doanh/chinh-thuc-khai-tu-du-an-trai-bo-hon-4500-ty-dong-o-ha-tinh-20261208144310984.htm",
+   "date": "Tue, 08 Dec 2026 16:55:11 +0700",
+   "image": "https://cdnphoto.dantri.com.vn/06NysUM26mXWt542A0fAgh6hqek=/2026/12/08/traiduong2-edited-edited-1796715544245.jpg",
+   "source": "dantri",
+   "label": "Báo Dân Trí",
+   "icon": "📰"
+  },
   {
    "title": "Chi tiết phương án sắp xếp Sở An toàn thực phẩm TPHCM",
    "link": "https://tienphong.vn/chi-tiet-phuong-an-sap-xep-so-an-toan-thuc-pham-tphcm-post1901104.tpo",
@@ -48,24 +66,6 @@
    "icon": "📰"
   },
   {
-   "title": "Vụ 'Đánh bắt tận diệt': Hội Thủy sản phối hợp với Cục Cảnh sát Môi trường vào cuộc",
-   "link": "https://tienphong.vn/vu-danh-bat-tan-diet-hoi-thuy-san-phoi-hop-voi-cuc-canh-sat-moi-truong-vao-cuoc-post1901021.tpo",
-   "date": "Tue, 08 Dec 2026 06:36:55 +07:00",
-   "image": "https://cdn.tienphong.vn/images/nsgp9dvlAamgUjJTw8t8VVntDzAjlEH1Vc4ogPjXwVjM96BxfVXuEKq7HjcDSDFHc_UjHqR5m135oRxUthF2Q0TIoGJU1J8BAeDTlNi7NgoVz2FO7IOAJ_EVZZtM5U5F6yP7g3Z0bzbYHItexJcRufjBzxfgi1HpY1lYpsGiTHo/1795533391733-7119902220198826151-7119902220198826151-f258719a519481bfda888f1fa82f4314.jpg.avif",
-   "source": "tienphong",
-   "label": "Báo Tiền Phong",
-   "icon": "📰"
-  },
-  {
-   "title": "Cần Thơ đặt mục tiêu tới 2028 hoàn thành số hóa toàn bộ 38.000 cơ sở nuôi tôm",
-   "link": "https://www.vietnamplus.vn/can-tho-dat-muc-tieu-toi-2028-hoan-thanh-so-hoa-toan-bo-38000-co-so-nuoi-tom-post1148302.vnp",
-   "date": "Mon, 07 Dec 2026 21:43:12 +07:00",
-   "image": "https://media.vietnamplus.vn/images/2Bp7XAns5lTd2E1LvH3sb93p4IlWubxeaqAcIGe73nySbX1rh20izOHGQQgRqHiK/ttxvn_tom-can-tho-2.jpg.avif",
-   "source": "vietnamplus",
-   "label": "VietnamPlus (TTXVN)",
-   "icon": "📰"
-  },
-  {
    "title": "7 thực phẩm quen thuộc khiến nước tiểu đục, ảnh hưởng chức năng thận",
    "link": "https://znews.vn/7-thuc-pham-quen-thuoc-khien-nuoc-tieu-duc-anh-huong-chuc-nang-than-post1700416.html",
    "date": "Mon, 07 Dec 2026 20:45:08 +0700",
@@ -84,39 +84,12 @@
    "icon": "📰"
   },
   {
-   "title": "Nhật Bản: Chủ chuỗi Don Quijote đẩy mạnh bán thực phẩm giá rẻ giữa lạm phát",
-   "link": "https://www.vietnamplus.vn/nhat-ban-chu-chuoi-don-quijote-day-manh-ban-thuc-pham-gia-re-giua-lam-phat-post1152992.vnp",
-   "date": "Mon, 07 Dec 2026 18:29:20 +07:00",
-   "image": "https://media.vietnamplus.vn/images/lFuaSJ54A9Yx0v5wBTS36RgwK8lm6MLdcZ6P2Akl5FGm9qkG8vkCGaiOwBo314HbAKAv1osw9TT49hgkfVzyXIc_bnQS3GSlMztyztDwLqvNtX_rkBrqho5W6KQCNWpz/ttxvn-kinh-te-nhat-ban-duy-tri-da-tang-truong-8959570.jpg.avif",
-   "source": "vietnamplus",
-   "label": "VietnamPlus (TTXVN)",
-   "icon": "📰"
-  },
-  {
    "title": "Sau lùm xùm thịt trâu giả bò, Việt Nam vẫn nhập hơn 177.000 tấn thịt Ấn Độ",
    "link": "https://dantri.com.vn/kinh-doanh/sau-lum-xum-thit-trau-gia-bo-viet-nam-van-nhap-hon-177000-tan-thit-an-do-20261207151301439.htm",
    "date": "Mon, 07 Dec 2026 15:41:14 +0700",
    "image": "https://cdnphoto.dantri.com.vn/hsdDtQUhNLOPbHKC5f3Myapvq7w=/2026/09/01/trau-dong-lanh-edited-1788224374037.jpg",
    "source": "dantri",
    "label": "Báo Dân Trí",
-   "icon": "📰"
-  },
-  {
-   "title": "5 thực phẩm tốt cho mắt khi lớn tuổi",
-   "link": "https://vnexpress.net/5-thuc-pham-tot-cho-mat-khi-lon-tuoi-5153144.html",
-   "date": "Mon, 07 Dec 2026 15:00:00 +0700",
-   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/07/hau-1796610918.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=0OpWRnoNNTvV1HyeCd0yhw",
-   "source": "vnexpress",
-   "label": "VnExpress",
-   "icon": "📰"
-  },
-  {
-   "title": "Việt Nam nhập hơn 177.000 tấn thịt từ Ấn Độ sau 10 tháng",
-   "link": "https://znews.vn/viet-nam-nhap-hon-177000-tan-thit-tu-an-do-sau-10-thang-post1701020.html",
-   "date": "Mon, 07 Dec 2026 12:09:05 +0700",
-   "image": "https://photo.znews.vn/w660/Uploaded/yzfsm/2026_10_07/thit_trau_nhap_khau_znews.jpg",
-   "source": "znews",
-   "label": "ZNews",
    "icon": "📰"
   },
   {
@@ -144,15 +117,6 @@
    "image": "https://vcdn1-suckhoe.vnecdn.net/2026/11/21/tra-su-a-a-nh-va-n-anh-jpeg-17-2197-4585-1795244770.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=YJrTuBlAEc28ashBvrl0aQ",
    "source": "vnexpress",
    "label": "VnExpress",
-   "icon": "📰"
-  },
-  {
-   "title": "Mắc cúm có nên xông hơi, cạo gió để nhanh khỏi bệnh?",
-   "link": "https://znews.vn/mac-cum-co-nen-xong-hoi-cao-gio-de-nhanh-khoi-benh-post1700212.html",
-   "date": "Sun, 06 Dec 2026 17:31:25 +0700",
-   "image": "https://photo.znews.vn/w660/Uploaded/yrfjpyesfly/2026_11_30/xong_hoi_4_1.jpg",
-   "source": "znews",
-   "label": "ZNews",
    "icon": "📰"
   },
   {
