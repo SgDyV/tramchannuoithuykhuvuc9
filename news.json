@@ -1,7 +1,52 @@
 {
- "updated": "2026-12-07T23:54:05.550Z",
+ "updated": "2026-12-08T08:50:27.104Z",
  "count": 35,
  "items": [
+  {
+   "title": "Chi tiết phương án sắp xếp Sở An toàn thực phẩm TPHCM",
+   "link": "https://tienphong.vn/chi-tiet-phuong-an-sap-xep-so-an-toan-thuc-pham-tphcm-post1901104.tpo",
+   "date": "Tue, 08 Dec 2026 11:25:02 +07:00",
+   "image": "https://cdn.tienphong.vn/images/OPp5s3M_Ea0rWUkRyT_4yU5DL9T0GsyR-DXJGhDx8WR6FiYM5jzcqOJC6kJE7YaB1epGvVl_lXRpWa73hczRuw/23d9813e469fc6c19f8e.jpg.avif",
+   "source": "tienphong",
+   "label": "Báo Tiền Phong",
+   "icon": "📰"
+  },
+  {
+   "title": "Nước luộc thịt để qua đêm có an toàn?",
+   "link": "https://vnexpress.net/nuoc-luoc-thit-de-qua-dem-co-an-toan-5153384.html",
+   "date": "Tue, 08 Dec 2026 11:11:14 +0700",
+   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/07/nuoc-luoc-thit-vnexpress-17966-8684-7767-1796634879.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=uf_CHgSmLcrQlgG4qifwkw",
+   "source": "vnexpress",
+   "label": "VnExpress",
+   "icon": "📰"
+  },
+  {
+   "title": "Bé gái phản vệ sau uống thuốc kháng virus trị cúm A",
+   "link": "https://vnexpress.net/be-gai-phan-ve-sau-uong-thuoc-khang-virus-tri-cum-a-5153508.html",
+   "date": "Tue, 08 Dec 2026 11:00:00 +0700",
+   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/08/image001-1796688549-9794-1796688627.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=fmaoyKF7_DAkGrUeptFI6A",
+   "source": "vnexpress",
+   "label": "VnExpress",
+   "icon": "📰"
+  },
+  {
+   "title": "Nhiễm trùng tiêu hóa do ngộ độc thực phẩm",
+   "link": "https://vnexpress.net/nhiem-trung-tieu-hoa-do-ngo-doc-thuc-pham-5153506.html",
+   "date": "Tue, 08 Dec 2026 08:00:00 +0700",
+   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/08/nhiem-trung-duong-tieu-hoa-sau-1921-7781-1796692978.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=9_o15MEjkVOQ60BQ1CP8nA",
+   "source": "vnexpress",
+   "label": "VnExpress",
+   "icon": "📰"
+  },
+  {
+   "title": "100% ca dại tử vong ở TPHCM bị chó cắn nhưng không tiêm vaccine kịp thời",
+   "link": "https://dantri.com.vn/suc-khoe/100-ca-dai-tu-vong-o-tphcm-bi-cho-can-nhung-khong-tiem-vaccine-kip-thoi-20261207165712523.htm",
+   "date": "Tue, 08 Dec 2026 07:36:24 +0700",
+   "image": "https://cdnphoto.dantri.com.vn/kPI0H2FYdrZtuqrxBVfeI3Yu5Jw=/2026/12/08/benh-dai-4-1796636997623-1796690080417.jpeg",
+   "source": "dantri",
+   "label": "Báo Dân Trí",
+   "icon": "📰"
+  },
   {
    "title": "Vụ 'Đánh bắt tận diệt': Hội Thủy sản phối hợp với Cục Cảnh sát Môi trường vào cuộc",
    "link": "https://tienphong.vn/vu-danh-bat-tan-diet-hoi-thuy-san-phoi-hop-voi-cuc-canh-sat-moi-truong-vao-cuoc-post1901021.tpo",
@@ -66,15 +111,6 @@
    "icon": "📰"
   },
   {
-   "title": "Xuất khẩu thủy sản hướng tới mốc 12,5 tỷ USD trong năm 2026",
-   "link": "https://www.vietnamplus.vn/xuat-khau-thuy-san-huong-toi-moc-125-ty-usd-trong-nam-2026-post1152893.vnp",
-   "date": "Mon, 07 Dec 2026 13:25:30 +07:00",
-   "image": "https://media.vietnamplus.vn/images/2Bp7XAns5lTd2E1LvH3sb6fFoVo82oBQ2hhn63EKdvElS2TZ8rDIaJK0t9BDuFR1zbV_65Aa6oaOVuikAjVqcw/ttxvn_ca-tra-xuat-khau.jpg.avif",
-   "source": "vietnamplus",
-   "label": "VietnamPlus (TTXVN)",
-   "icon": "📰"
-  },
-  {
    "title": "Việt Nam nhập hơn 177.000 tấn thịt từ Ấn Độ sau 10 tháng",
    "link": "https://znews.vn/viet-nam-nhap-hon-177000-tan-thit-tu-an-do-sau-10-thang-post1701020.html",
    "date": "Mon, 07 Dec 2026 12:09:05 +0700",
@@ -111,15 +147,6 @@
    "icon": "📰"
   },
   {
-   "title": "Hai vaccine giúp giảm nguy cơ ung thư do virus",
-   "link": "https://vnexpress.net/hai-vaccine-giup-giam-nguy-co-ung-thu-do-virus-5152775.html",
-   "date": "Sun, 06 Dec 2026 19:00:00 +0700",
-   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/05/medium-vecteezy-hand-adjusts-a-4933-8376-1796465815.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=-kXfzvvo1k5WtU6A3OtO8Q",
-   "source": "vnexpress",
-   "label": "VnExpress",
-   "icon": "📰"
-  },
-  {
    "title": "Mắc cúm có nên xông hơi, cạo gió để nhanh khỏi bệnh?",
    "link": "https://znews.vn/mac-cum-co-nen-xong-hoi-cao-gio-de-nhanh-khoi-benh-post1700212.html",
    "date": "Sun, 06 Dec 2026 17:31:25 +0700",
@@ -144,24 +171,6 @@
    "image": "https://cdnphoto.dantri.com.vn/Wj8ziW-61Pmhcv_FHeiNx_OcPE4=/2026/12/05/images-13-1796455456518.jpg",
    "source": "dantri",
    "label": "Báo Dân Trí",
-   "icon": "📰"
-  },
-  {
-   "title": "Có nên dùng nước luộc thịt nấu canh, luộc rau?",
-   "link": "https://vnexpress.net/co-nen-dung-nuoc-luoc-thit-nau-canh-luoc-rau-5152171.html",
-   "date": "Sun, 06 Dec 2026 04:00:00 +0700",
-   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/04/anh-luoc-so-ban-dau-loai-bo-17-8348-3858-1796349425.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=zN8R1Vs02vs-0_8kQpcGFw",
-   "source": "vnexpress",
-   "label": "VnExpress",
-   "icon": "📰"
-  },
-  {
-   "title": "Những loại lá chiên cùng trứng vừa ngon lại bổ dưỡng",
-   "link": "https://vnexpress.net/nhung-loai-la-chien-cung-trung-vua-ngon-lai-bo-duong-5152179.html",
-   "date": "Sun, 06 Dec 2026 00:02:00 +0700",
-   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/05/5550-1796350053-3750-1796431838.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=xoLuwpkNyarweLIfWpnbzw",
-   "source": "vnexpress",
-   "label": "VnExpress",
    "icon": "📰"
   },
   {
@@ -214,15 +223,6 @@
    "link": "https://dantri.com.vn/suc-khoe/nguoi-cao-tuoi-mac-cum-hau-qua-nhieu-hon-mot-dot-sot-20261130211905990.htm",
    "date": "Tue, 01 Dec 2026 08:00:00 +0700",
    "image": "https://cdnphoto.dantri.com.vn/oUBBXPRbC_6o5hR-8pMiCktgUJg=/2026/11/30/benh-nhan-mac-cum-bien-chung-viem-phoi-dang-dieu-tri-tai-khoa-truyen-nhiem-benh-vien-da-khoa-vung-tay-nguyen-cropped-1796048237147.jpg",
-   "source": "dantri",
-   "label": "Báo Dân Trí",
-   "icon": "📰"
-  },
-  {
-   "title": "Gia Lai ghi nhận 3 người tử vong do bệnh dại trong 10 ngày",
-   "link": "https://dantri.com.vn/suc-khoe/gia-lai-ghi-nhan-3-nguoi-tu-vong-do-benh-dai-trong-10-ngay-20261128132747315.htm",
-   "date": "Sat, 28 Nov 2026 14:51:48 +0700",
-   "image": "https://cdnphoto.dantri.com.vn/umifcyFCoDlPObtaI0gLQRM43jw=/2026/11/28/1794309213500727654841836116475572765484183611647550c73690548b698506dee3f46f97ba5ff-1795846481487.jpg",
    "source": "dantri",
    "label": "Báo Dân Trí",
    "icon": "📰"
