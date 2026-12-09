@@ -1,7 +1,52 @@
 {
- "updated": "2026-12-09T05:18:17.745Z",
+ "updated": "2026-12-09T19:11:19.003Z",
  "count": 30,
  "items": [
+  {
+   "title": "Lời khuyên cho người muốn giảm cân nhưng thích phở, bún bò",
+   "link": "https://znews.vn/loi-khuyen-cho-nguoi-muon-giam-can-nhung-thich-pho-bun-bo-post1701799.html",
+   "date": "Wed, 09 Dec 2026 20:30:56 +0700",
+   "image": "https://photo.znews.vn/w660/Uploaded/gtnvzv/2026_12_07/pho_2.jpg",
+   "source": "znews",
+   "label": "ZNews",
+   "icon": "📰"
+  },
+  {
+   "title": "Vietnam Airlines muốn sản xuất nhiên liệu bay xanh từ phụ phẩm nông nghiệp",
+   "link": "https://vnexpress.net/vietnam-airlines-muon-san-xuat-nhien-lieu-bay-xanh-tu-phu-pham-nong-nghiep-5154323.html",
+   "date": "Wed, 09 Dec 2026 17:00:00 +0700",
+   "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/09/3-toa-dam-viet-nam-vuon-ra-the-4370-3659-1796808351.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=w4n1YucOC62wJIgxXAHH9Q",
+   "source": "vnexpress",
+   "label": "VnExpress",
+   "icon": "📰"
+  },
+  {
+   "title": "Hai sở Du lịch, An toàn thực phẩm TP HCM dừng hoạt động",
+   "link": "https://vnexpress.net/hai-so-du-lich-an-toan-thuc-pham-tp-hcm-dung-hoat-dong-5153805.html",
+   "date": "Wed, 09 Dec 2026 15:20:28 +0700",
+   "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/09/IMG5426-1796804617-7073-1796804623.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=duwzc_OvN-piNKybpscgQQ",
+   "source": "vnexpress",
+   "label": "VnExpress",
+   "icon": "📰"
+  },
+  {
+   "title": "Vaccine phòng Rotavirus ra đời như thế nào?",
+   "link": "https://vnexpress.net/vaccine-phong-rotavirus-ra-doi-nhu-the-nao-5154081.html",
+   "date": "Wed, 09 Dec 2026 14:00:00 +0700",
+   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/09/image-1796791590-1142-1796794617.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=LRHEg17Zib9bXylwvu871A",
+   "source": "vnexpress",
+   "label": "VnExpress",
+   "icon": "📰"
+  },
+  {
+   "title": "Suy giãn tĩnh mạch buồng trứng",
+   "link": "https://vnexpress.net/suy-gian-tinh-mach-buong-trung-5153966.html",
+   "date": "Wed, 09 Dec 2026 14:00:00 +0700",
+   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/09/image001-1796775997-7254-1796776025.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=shlVqJQp0UGMomCJdiDyoQ",
+   "source": "vnexpress",
+   "label": "VnExpress",
+   "icon": "📰"
+  },
   {
    "title": "Hải Phòng cấm chăn nuôi ở 51 xã, phường",
    "link": "https://vnexpress.net/hai-phong-cam-chan-nuoi-o-51-xa-phuong-5154070.html",
@@ -9,24 +54,6 @@
    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/09/cdca7d6ebcba10b98f0f1-17967917-9046-5028-1796791746.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=8C5OjvjfuFsWeLTuaBvRhg",
    "source": "vnexpress",
    "label": "VnExpress",
-   "icon": "📰"
-  },
-  {
-   "title": "Lâm Đồng thúc đẩy sản xuất nông nghiệp xanh, thích ứng biến đổi khí hậu",
-   "link": "https://www.vietnamplus.vn/lam-dong-thuc-day-san-xuat-nong-nghiep-xanh-thich-ung-bien-doi-khi-hau-post1153395.vnp",
-   "date": "Wed, 09 Dec 2026 10:22:14 +07:00",
-   "image": "https://media.vietnamplus.vn/images/IQdJ9t68n_Fc4c6ldNrZ7bpzZS_ikQIA_4pavsp0Ap3PL7bJXhKHDKXYL6q3VE-Mdn6-zetjz1BzuJnLmiSjdQ/ttxvn_nong-nghiep-xanh-1471.jpg.avif",
-   "source": "vietnamplus",
-   "label": "VietnamPlus (TTXVN)",
-   "icon": "📰"
-  },
-  {
-   "title": "Đồng Nai hướng đến nền nông nghiệp giá trị kinh tế cao, thân thiện môi trường",
-   "link": "https://www.vietnamplus.vn/dong-nai-huong-den-nen-nong-nghiep-gia-tri-kinh-te-cao-than-thien-moi-truong-post1153365.vnp",
-   "date": "Wed, 09 Dec 2026 09:24:59 +07:00",
-   "image": "https://media.vietnamplus.vn/images/IQdJ9t68n_Fc4c6ldNrZ7TuKjhyb-m64xkEQNO7tkXbgA-Y_C65B5UYZzCtXfIv3zbV_65Aa6oaOVuikAjVqcw/ttxvn_dua-luoi-8828.jpg.avif",
-   "source": "vietnamplus",
-   "label": "VietnamPlus (TTXVN)",
    "icon": "📰"
   },
   {
@@ -93,39 +120,12 @@
    "icon": "📰"
   },
   {
-   "title": "Bé gái phản vệ sau uống thuốc kháng virus trị cúm A",
-   "link": "https://vnexpress.net/be-gai-phan-ve-sau-uong-thuoc-khang-virus-tri-cum-a-5153508.html",
-   "date": "Tue, 08 Dec 2026 11:00:00 +0700",
-   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/08/image001-1796688549-9794-1796688627.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=fmaoyKF7_DAkGrUeptFI6A",
-   "source": "vnexpress",
-   "label": "VnExpress",
-   "icon": "📰"
-  },
-  {
-   "title": "Nhiễm trùng tiêu hóa do ngộ độc thực phẩm",
-   "link": "https://vnexpress.net/nhiem-trung-tieu-hoa-do-ngo-doc-thuc-pham-5153506.html",
-   "date": "Tue, 08 Dec 2026 08:00:00 +0700",
-   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/08/nhiem-trung-duong-tieu-hoa-sau-1921-7781-1796692978.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=9_o15MEjkVOQ60BQ1CP8nA",
-   "source": "vnexpress",
-   "label": "VnExpress",
-   "icon": "📰"
-  },
-  {
    "title": "100% ca dại tử vong ở TPHCM bị chó cắn nhưng không tiêm vaccine kịp thời",
    "link": "https://dantri.com.vn/suc-khoe/100-ca-dai-tu-vong-o-tphcm-bi-cho-can-nhung-khong-tiem-vaccine-kip-thoi-20261207165712523.htm",
    "date": "Tue, 08 Dec 2026 07:36:24 +0700",
    "image": "https://cdnphoto.dantri.com.vn/kPI0H2FYdrZtuqrxBVfeI3Yu5Jw=/2026/12/08/benh-dai-4-1796636997623-1796690080417.jpeg",
    "source": "dantri",
    "label": "Báo Dân Trí",
-   "icon": "📰"
-  },
-  {
-   "title": "7 thực phẩm quen thuộc khiến nước tiểu đục, ảnh hưởng chức năng thận",
-   "link": "https://znews.vn/7-thuc-pham-quen-thuoc-khien-nuoc-tieu-duc-anh-huong-chuc-nang-than-post1700416.html",
-   "date": "Mon, 07 Dec 2026 20:45:08 +0700",
-   "image": "https://photo.znews.vn/w660/Uploaded/sgorvz/2026_12_01/thuc_pham_hai_than_1_1_1.jpg",
-   "source": "znews",
-   "label": "ZNews",
    "icon": "📰"
   },
   {
