@@ -1,7 +1,52 @@
 {
- "updated": "2026-12-09T19:11:19.003Z",
- "count": 30,
+ "updated": "2026-12-10T08:25:04.780Z",
+ "count": 31,
  "items": [
+  {
+   "title": "Chuyên gia khuyến cáo phòng cúm dịp cuối năm",
+   "link": "https://vnexpress.net/chuyen-gia-khuyen-cao-phong-cum-dip-cuoi-nam-5154642.html",
+   "date": "Thu, 10 Dec 2026 15:00:00 +0700",
+   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/10/medium-vecteezy-bustle-of-buyi-5346-8797-1796888663.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=H7EFZh3HcI0aB-lG0lg85w",
+   "source": "vnexpress",
+   "label": "VnExpress",
+   "icon": "📰"
+  },
+  {
+   "title": "Thực phẩm có thể âm thầm 'tạo' sỏi trong cơ thể",
+   "link": "https://znews.vn/thuc-pham-co-the-am-tham-tao-soi-trong-co-the-post1700395.html",
+   "date": "Thu, 10 Dec 2026 14:00:51 +0700",
+   "image": "https://photo.znews.vn/w660/Uploaded/sgorvz/2026_11_15/Thuc_pham_giau_oxalat.jpg",
+   "source": "znews",
+   "label": "ZNews",
+   "icon": "📰"
+  },
+  {
+   "title": "Số người ngộ độc thực phẩm tăng 182% trong 10 tháng đầu năm",
+   "link": "https://vnexpress.net/so-nguoi-ngo-doc-thuc-pham-tang-182-trong-10-thang-dau-nam-5154526.html",
+   "date": "Thu, 10 Dec 2026 10:34:45 +0700",
+   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/10/anh-chup-man-hinh-luc-17968728-7590-9295-1796872877.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=OUf56_tzfWlZHfOMXyEKUw",
+   "source": "vnexpress",
+   "label": "VnExpress",
+   "icon": "📰"
+  },
+  {
+   "title": "Người quáng gà nên ăn gì?",
+   "link": "https://vnexpress.net/nguoi-quang-ga-nen-an-gi-5154433.html",
+   "date": "Thu, 10 Dec 2026 08:30:00 +0700",
+   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/10/khoai-lang-jpeg-1796862807-4507-1796862838.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Jz4NWrE8cyszyZBqvhdyTQ",
+   "source": "vnexpress",
+   "label": "VnExpress",
+   "icon": "📰"
+  },
+  {
+   "title": "Chủ động ứng phó khi cúm vào mùa cao điểm và gia tăng tại nhiều quốc gia",
+   "link": "https://dantri.com.vn/suc-khoe/chu-dong-ung-pho-khi-cum-vao-mua-cao-diem-va-gia-tang-tai-nhieu-quoc-gia-20261209183859903.htm",
+   "date": "Thu, 10 Dec 2026 08:00:00 +0700",
+   "image": "https://cdnphoto.dantri.com.vn/CZWhD9eLJCY0rajZzaFD14lC0Mw=/2026/12/10/shutterstock2443214025-1796868294837.jpg",
+   "source": "dantri",
+   "label": "Báo Dân Trí",
+   "icon": "📰"
+  },
   {
    "title": "Lời khuyên cho người muốn giảm cân nhưng thích phở, bún bò",
    "link": "https://znews.vn/loi-khuyen-cho-nguoi-muon-giam-can-nhung-thich-pho-bun-bo-post1701799.html",
@@ -48,6 +93,15 @@
    "icon": "📰"
   },
   {
+   "title": "Thông tư số 49/2026/TT-BNNMT: những điểm mới trong kiểm soát giết mổ và kiểm tra vệ sinh thú y",
+   "link": "https://chicuccntyhcm.gov.vn/new/2026/12/09/Thong-tu-so-49-2026-TT-BNNMT-nhung-diem-moi-trong-kiem-soat-giet-mo-va-kiem-tra-ve-sinh-thu-y.aspx",
+   "date": "Wed, 09 Dec 2026 11:21:00 +0700",
+   "image": "https://chicuccntyhcm.gov.vn/image.axd?picture=2026%2f12%2fDiemMoiThongTu49.png",
+   "source": "chicuccntyhcm",
+   "label": "Chi cục CNTY HCM",
+   "icon": "🏥"
+  },
+  {
    "title": "Hải Phòng cấm chăn nuôi ở 51 xã, phường",
    "link": "https://vnexpress.net/hai-phong-cam-chan-nuoi-o-51-xa-phuong-5154070.html",
    "date": "Wed, 09 Dec 2026 11:18:09 +0700",
@@ -57,13 +111,13 @@
    "icon": "📰"
   },
   {
-   "title": "5 thực phẩm giàu kali nên bổ sung vào bữa sáng",
-   "link": "https://vnexpress.net/5-thuc-pham-giau-kali-nen-bo-sung-vao-bua-sang-5153980.html",
-   "date": "Wed, 09 Dec 2026 09:00:00 +0700",
-   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/09/khoai-ta-y-nghie-n-1796777691-1491-1796777759.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=Qpt_ba5rH6RDxW63FTbhNA",
-   "source": "vnexpress",
-   "label": "VnExpress",
-   "icon": "📰"
+   "title": "Tổ chức tập huấn kỹ năng đánh giá GMP",
+   "link": "https://chicuccntyhcm.gov.vn/new/2026/12/09/To-chuc-tap-huan-ky-nang-danh-gia-GMP.aspx",
+   "date": "Wed, 09 Dec 2026 11:01:00 +0700",
+   "image": "https://chicuccntyhcm.gov.vn/image.axd?picture=2026%2f12%2fTapHuanGMP1.jpg",
+   "source": "chicuccntyhcm",
+   "label": "Chi cục CNTY HCM",
+   "icon": "🏥"
   },
   {
    "title": "4 bước nhận biết thịt tẩm hóa chất 'đội lốt' bò tươi",
@@ -84,15 +138,6 @@
    "icon": "📰"
   },
   {
-   "title": "'Khai tử' dự án chăn nuôi bò hơn 4.500 tỷ đồng ở Hà Tĩnh",
-   "link": "https://tienphong.vn/khai-tu-du-an-chan-nuoi-bo-hon-4500-ty-dong-o-ha-tinh-post1901305.tpo",
-   "date": "Wed, 09 Dec 2026 05:30:12 +07:00",
-   "image": "https://cdn.tienphong.vn/images/OXp6W7uCaM9Zc5Wf5f7wlh4A3UnPplREvTvnPzf2muOpDTCMRVmqDi-TJlSz-7pHxRr5iVgjRIqODX0JMVaucg/ban-sao-traiduong1-edited.jpg.avif",
-   "source": "tienphong",
-   "label": "Báo Tiền Phong",
-   "icon": "📰"
-  },
-  {
    "title": "Thấy dấu hiệu này trên vỏ trứng, tốt nhất nên bỏ",
    "link": "https://znews.vn/thay-dau-hieu-nay-tren-vo-trung-tot-nhat-nen-bo-post1700404.html",
    "date": "Tue, 08 Dec 2026 19:15:18 +0700",
@@ -108,15 +153,6 @@
    "image": "https://cdnphoto.dantri.com.vn/06NysUM26mXWt542A0fAgh6hqek=/2026/12/08/traiduong2-edited-edited-1796715544245.jpg",
    "source": "dantri",
    "label": "Báo Dân Trí",
-   "icon": "📰"
-  },
-  {
-   "title": "Nước luộc thịt để qua đêm có an toàn?",
-   "link": "https://vnexpress.net/nuoc-luoc-thit-de-qua-dem-co-an-toan-5153384.html",
-   "date": "Tue, 08 Dec 2026 11:11:14 +0700",
-   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/07/nuoc-luoc-thit-vnexpress-17966-8684-7767-1796634879.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=uf_CHgSmLcrQlgG4qifwkw",
-   "source": "vnexpress",
-   "label": "VnExpress",
    "icon": "📰"
   },
   {
@@ -174,15 +210,6 @@
    "icon": "📰"
   },
   {
-   "title": "Cúm mùa ở trẻ em: Dấu hiệu cảnh báo bệnh trở nặng",
-   "link": "https://dantri.com.vn/suc-khoe/cum-mua-o-tre-em-dau-hieu-canh-bao-benh-tro-nang-20261130153105234.htm",
-   "date": "Tue, 01 Dec 2026 17:53:48 +0700",
-   "image": "https://cdnphoto.dantri.com.vn/b2YgjrndsrD6j2UCN7kTxVLoEfQ=/2023/12/30/cumajpeg-crop-1703900404709.jpeg",
-   "source": "dantri",
-   "label": "Báo Dân Trí",
-   "icon": "📰"
-  },
-  {
    "title": "Hai lò mổ gia cầm trái phép ở TP.HCM ẩn sâu trong rừng cây, mỗi ngày xuất ra 1 tấn thịt gà",
    "link": "https://chicuccntyhcm.gov.vn/new/2026/11/07/Hai-lo-mo-gia-cam-trai-phep-o-TPHCM-an-sau-trong-rung-cay-moi-ngay-xuat-ra-1-tan-thit-ga.aspx",
    "date": "Sat, 07 Nov 2026 09:01:00 +0700",
@@ -228,45 +255,27 @@
    "icon": "🏥"
   },
   {
-   "title": "Phát hiện, xử lý 1,3 tấn gia cầm không giấy chứng nhận kiểm dịch động vật",
-   "link": "https://chicuccntyhcm.gov.vn/new/2026/10/30/Phat-hien-xu-ly-13-tan-gia-cam-khong-giay-chung-nhan-kiem-dich-dong-vat.aspx",
-   "date": "Fri, 30 Oct 2026 07:46:00 +0700",
-   "image": "https://chicuccntyhcm.gov.vn/image.axd?picture=2026%2f11%2fKTCN_Hinh1_30.10.26.jpg",
-   "source": "chicuccntyhcm",
-   "label": "Chi cục CNTY HCM",
-   "icon": "🏥"
-  },
-  {
-   "title": "Phát hiện 1,3 tấn gia cầm không giấy kiểm dịch từ Đồng Nai về TP.HCM",
-   "link": "https://chicuccntyhcm.gov.vn/new/2026/10/29/phat-hien-1-3-tan-gia-cam-khong-giay-kiem-dich-tu-dong-nai-ve-tphcm.aspx",
-   "date": "Thu, 29 Oct 2026 14:54:00 +0700",
-   "image": "https://chicuccntyhcm.gov.vn/image.axd?picture=2026%2f10%2fgiacamkhongkiemdich.png",
-   "source": "chicuccntyhcm",
-   "label": "Chi cục CNTY HCM",
-   "icon": "🏥"
-  },
-  {
-   "title": "TP.HCM ưu tiên tối đa cho phát triển chăn nuôi xanh, bền vững",
-   "link": "https://chicuccntyhcm.gov.vn/new/2026/10/25/TPHCM-uu-tien-toi-da-cho-phat-trien-chan-nuoi-xanh-ben-vung.aspx",
-   "date": "Sun, 25 Oct 2026 21:21:00 +0700",
-   "image": "https://chicuccntyhcm.gov.vn/image.axd?picture=2026%2f10%2fPhatTrienChanNuoiXanhBenVung2.png",
-   "source": "chicuccntyhcm",
-   "label": "Chi cục CNTY HCM",
-   "icon": "🏥"
-  },
-  {
-   "title": "Thông báo quy định về biện pháp SPS của Thành viên Tổ chức Thương mại Thế giới (WTO) (từ ngày 01/11/2026 - ngày 15/11/2026)",
-   "link": "https://chicuccntyhcm.gov.vn/new/2026/11/26/Thong-bao-quy-dinh-ve-bien-phap-SPS-cua-Thanh-vien-To-chuc-Thuong-mai-The-gioi-(WTO)-(tu-ngay-01-11-2026-ngay-15-11-2026).aspx",
-   "date": "Thu, 26 Nov 2026 14:00:00 +0700",
+   "title": "Thông báo quy định về biện pháp SPS của Thành viên Tổ chức Thương mại Thế giới (WTO) (từ ngày 16/11/2026 - ngày 30/11/2026)",
+   "link": "https://chicuccntyhcm.gov.vn/new/2026/12/09/Thong-bao-quy-dinh-ve-bien-phap-SPS-cua-Thanh-vien-To-chuc-Thuong-mai-The-gioi-(WTO)-(tu-ngay-16-11-2026-ngay-30-11-2026).aspx",
+   "date": "Wed, 09 Dec 2026 11:20:00 +0700",
    "image": "",
    "source": "chicuccntyhcm",
    "label": "Chi cục CNTY HCM",
    "icon": "🏥"
   },
   {
-   "title": "Talkshow “Bảo vệ người chăn nuôi trước áp lực thị trường và thực phẩm nhập khẩu”",
-   "link": "https://chicuccntyhcm.gov.vn/new/2026/10/23/Talkshow-Bao-ve-nguoi-chan-nuoi-truoc-ap-luc-thi-truong-va-thuc-pham-nhap-khau.aspx",
-   "date": "Fri, 23 Oct 2026 07:56:00 +0700",
+   "title": "Danh mục thủ tục hành chính thuộc thẩm quyền giải quyết của Chi cục Chăn nuôi và Thú y",
+   "link": "https://chicuccntyhcm.gov.vn/new/2026/12/04/Danh-muc-thu-tuc-hanh-thuoc-tham-quyen-giai-quyet-cua-Chi-cuc-Chan-nuoi-va-Thu-y.aspx",
+   "date": "Fri, 04 Dec 2026 08:40:00 +0700",
+   "image": "",
+   "source": "chicuccntyhcm",
+   "label": "Chi cục CNTY HCM",
+   "icon": "🏥"
+  },
+  {
+   "title": "Công chức, viên chức, người lao động Chi cục Chăn nuôi và Thú y Thành phố Hồ Chí Minh hưởng ứng ngày văn hóa Việt Nam",
+   "link": "https://chicuccntyhcm.gov.vn/new/2026/12/04/Cong-chuc-vien-chuc-nguoi-lao-dong-Chi-cuc-Chan-nuoi-va-Thu-y-Thanh-pho-Ho-Chi-Minh-huong-ung-ngay-van-hoa-Viet-Nam.aspx",
+   "date": "Fri, 04 Dec 2026 08:23:00 +0700",
    "image": "",
    "source": "chicuccntyhcm",
    "label": "Chi cục CNTY HCM",
