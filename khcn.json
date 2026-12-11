@@ -1,9 +1,126 @@
 {
- "updated": "2026-12-11T01:44:54.547Z",
+ "updated": "2026-12-11T17:16:57.872Z",
  "category": "Khoa học công nghệ",
  "source": "https://channuoivietnam.com/portal-type-news/fca53d3b-2302-4166-abfb-c50364a14fa6",
  "count": 15,
  "items": [
+  {
+   "title": "Nghiên cứu tập tính hoạt động của loài Don (Atherurus macrourus linnaeus, 1758) trong điều kiện nuôi nhốt",
+   "link": "https://channuoivietnam.com/portal-news-detail/23aa1c49-ac59-43e6-a928-399202b7d3cd",
+   "date": "2026-12-12T00:00:00+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c9169e153-f6c3-43ac-8770-c0715cfb85f7.png&v=f33804e3-a92e-44de-8f59-fb68075c4b97",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
+  {
+   "title": "Ảnh hưởng đa hình gen prolactin trên exon 5 đến một số chỉ tiêu sinh sản ở nhóm vịt lai BT thế hệ 1",
+   "link": "https://channuoivietnam.com/portal-news-detail/33209b40-5356-4f79-a206-600295e1cd69",
+   "date": "2026-12-12T00:00:00+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c6a2b9447-dd39-46b7-9c2a-ecbb70a7e0ad.png&v=8f0ab7af-52b1-438f-afc8-b39806524dab",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
+  {
+   "title": "Hiệu quả của các chế phẩm từ cây bồ công anh mũi mác (Lactuca indica L) tới khả năng tăng trọng của gà thịt",
+   "link": "https://channuoivietnam.com/portal-news-detail/654c6fef-d654-4d97-988b-d4e73950c520",
+   "date": "2026-12-12T00:00:00+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c654c6fef-d654-4d97-988b-d4e73950c520edit.png&v=37fd3e38-67b9-4aad-92d9-9bd237fae6a8",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
+  {
+   "title": "Khả năng gây độc của cỏ sữa lá nhỏ (Euphorbia Thymifolia L.) trên mô hình ruồi giấm",
+   "link": "https://channuoivietnam.com/portal-news-detail/b1850c59-4210-4731-aa5c-8d0c90ddb9ef",
+   "date": "2026-12-12T00:00:00+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c0dcd7f8a-20f6-49aa-8bf1-8b403797adb1.png&v=e91f30c6-f98c-4d21-bba6-e8265a3220d3",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
+  {
+   "title": "Khảo sát sự lưu hành và tình trạng bảo hộ sau tiêm phòng vaccine viêm da nổi cục trên đàn bò",
+   "link": "https://channuoivietnam.com/portal-news-detail/d883a810-986c-492f-ba40-96c31a6b2c3c",
+   "date": "2026-12-12T00:00:00+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5cd4f8c7f5-d592-4339-81fc-d7b2fd229203.png&v=dbfe0d8e-9c53-4996-bd8d-7af6098a7996",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
+  {
+   "title": "Khả năng diệt trứng sán lá gan Fasciola gigantica trong phân bò bằng phương pháp ủ hiếu khí và bể biogas",
+   "link": "https://channuoivietnam.com/portal-news-detail/e561a6e9-f92e-45fb-8184-3ee6c20d360a",
+   "date": "2026-12-12T00:00:00+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c3287c6e6-430c-45c0-bcf3-7910b2619e77.png&v=7241e79b-d0f9-4be9-9daf-c330c3f4b8b7",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
+  {
+   "title": "Nghiên cứu ứng dụng garbage enzyme từ vỏ khóm để giảm thiểu hóa chất trong quá trình tiền xử lý vỏ tôm thẻ chân trắng tách chiết chitosan",
+   "link": "https://channuoivietnam.com/portal-news-detail/f5e4d918-97d8-4db0-85b9-0b79e3d3ac00",
+   "date": "2026-12-12T00:00:00+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c2ef837e8-40b2-4de2-b470-f17878377d00.png&v=9b9e2b89-b583-40ce-a460-74001ac23f39",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
+  {
+   "title": "Tìm hiểu về tác hại của glycinin và β-conglycinin trong khô dầu đậu nành",
+   "link": "https://channuoivietnam.com/portal-news-detail/60742",
+   "date": "2026-12-11T17:00:35+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=data_old%2f2023%2f09%2ftim-hieu-ve-tac-hai-cua-glycinin-va-conglycinin-trong-kho-dau-dau-nanh-3674.jpg",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
+  {
+   "title": "Sảy thai trên heo",
+   "link": "https://channuoivietnam.com/portal-news-detail/42469",
+   "date": "2026-12-11T16:08:35+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=data_old%2f2020%2f04%2fKH.-Say-thai-heo.png",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
+  {
+   "title": "Ảnh hưởng của kiểu chuồng đến một số chỉ tiêu đánh giá chất lượng phúc lợi của lợn cái hậu bị và nái mang thai",
+   "link": "https://channuoivietnam.com/portal-news-detail/55170",
+   "date": "2026-12-11T16:05:39+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=data_old%2f2022%2f07%2fUnknown-10.jpeg",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
+  {
+   "title": "Xác định mức protein thích hợp trong khẩu phần nuôi lợn Mẹo thương phẩm",
+   "link": "https://channuoivietnam.com/portal-news-detail/46910",
+   "date": "2026-12-11T15:59:24+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c46910edit.png&v=086a2a38-dbb7-4c9c-8006-858b0b08f237",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
+  {
+   "title": "Chứng nhiễm toan dạ cỏ cận cấp tính (SARA) ở bò sữa",
+   "link": "https://channuoivietnam.com/portal-news-detail/46087",
+   "date": "2026-12-11T15:59:14+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=data_old%2f2020%2f07%2fKH.-Bo-sua1-1.jpg",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
+  {
+   "title": "Ứng dụng công nghệ sinh học trong dinh dưỡng bò thịt",
+   "link": "https://channuoivietnam.com/portal-news-detail/35725",
+   "date": "2026-12-11T15:59:01+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=data_old%2f2018%2f09%2fKH.-Bo-thit-1.jpg",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
   {
    "title": "Nghiên cứu thành phần thức ăn và khẩu phần ăn của Don (Atherurus macrourus linnaeus, 1758) trong điều kiện nuôi nhốt",
    "link": "https://channuoivietnam.com/portal-news-detail/0ee0afd7-eee1-42f5-8f10-a3328358f4c3",
@@ -18,123 +135,6 @@
    "link": "https://channuoivietnam.com/portal-news-detail/5be2e096-5d8c-4a13-9452-21e9e25f88ac",
    "date": "2026-12-11T00:00:00+07:00",
    "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c1cdda920-8fed-40f4-bda3-efb3ede444b5.png&v=c7d7b8ef-981c-4cf9-92fe-5f33ee35bd2d",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Sử dụng cây cỏ sữa lá nhỏ Euphorbia Thymifolia Burm (L.) để phòng và trị bệnh tiêu chảy do E.coli trên lợn con",
-   "link": "https://channuoivietnam.com/portal-news-detail/7bb56f2d-17d8-4d87-bb2d-77c02a7308d7",
-   "date": "2026-12-11T00:00:00+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c2ee8369f-5657-43a1-ba58-0ece93f46dbf.png&v=67a578af-b6de-413f-a35d-0625976d246e",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Tái sử dụng dinh dưỡng từ nước thải biogas trong nông nghiệp theo hướng kinh tế tuần hoàn: Tổng quan và bằng chứng thực nghiệm tại Đồng bằng sông Cửu Long",
-   "link": "https://channuoivietnam.com/portal-news-detail/9aff4f86-1f26-4dab-ba5b-e643a6d44bb6",
-   "date": "2026-12-11T00:00:00+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c81bf3254-cba5-4918-bef2-a7c13a970b30.png&v=16ab907b-2161-4144-ae48-6d71a2716d9f",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Tình hình nhiễm E.coli sinh beta-lactamase phổ rộng trên gà bệnh",
-   "link": "https://channuoivietnam.com/portal-news-detail/bb77128b-03e6-4a36-bece-1d6a1750d46c",
-   "date": "2026-12-11T00:00:00+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5cccb18be0-a187-4201-89f6-7892456dd27c.png&v=8575e3da-bc49-42dd-9a3a-43396c64eddb",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Nghiên cứu sản xuất hydroxyapatite từ xương bò",
-   "link": "https://channuoivietnam.com/portal-news-detail/cdb93dc2-4c30-4ea8-94df-4fb77073be92",
-   "date": "2026-12-11T00:00:00+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5ccdb93dc2-4c30-4ea8-94df-4fb77073be92edit.png&v=6d4e4bfa-a72f-4802-b621-0528662bdd1a",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Khả năng sản xuất và chất lượng thịt vịt Sín Chéng ở hai phương thức nuôi",
-   "link": "https://channuoivietnam.com/portal-news-detail/d26672a4-eeaa-4118-ac16-9ed6a96cdd57",
-   "date": "2026-12-11T00:00:00+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c3f353a62-56bb-4932-a93b-adc0ed7c31c5.png&v=2e401141-b960-44f1-b71b-bc68aec52b81",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Việc chuyển hoá đồng và thúc đẩy tăng trưởng ở lợn liệu có mối quan hệ với nhau?",
-   "link": "https://channuoivietnam.com/portal-news-detail/60739",
-   "date": "2026-12-10T17:10:46+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c60739edit.png&v=813468c1-4488-4294-8e99-f19bad05ce5d",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Kiểm soát stress nhiệt - Đáp ứng của gà đẻ với các điều kiện khí hậu nóng",
-   "link": "https://channuoivietnam.com/portal-news-detail/44835",
-   "date": "2026-12-10T16:07:58+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=data_old%2f2020%2f07%2fKH.-Ga-de.jpg",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Tham số di truyền và khuynh hướng di truyền tính trạng khối lượng, dài thân và vòng ngực của dòng vịt V22",
-   "link": "https://channuoivietnam.com/portal-news-detail/43264",
-   "date": "2026-12-10T16:06:32+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=data_old%2f2020%2f06%2fKH.-CV22.png",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Những lưu ý quan trọng về khô dầu đậu nành",
-   "link": "https://channuoivietnam.com/portal-news-detail/55125",
-   "date": "2026-12-10T16:05:27+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=data_old%2f2022%2f07%2fScreen-Shot-2022-07-16-at-09.20.14.png",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Giải mã di truyền của ký sinh trùng trên người và động vật",
-   "link": "https://channuoivietnam.com/portal-news-detail/14381",
-   "date": "2026-12-10T16:00:44+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=data_old%2f2017%2f04%2fKH.-ky-sinh-trung.jpeg",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Tách dòng và biểu hiện gene mã hóa enzyme xylanase từ nấm mốc Aspergillus niger C1 vào E. coli BL21",
-   "link": "https://channuoivietnam.com/portal-news-detail/46903",
-   "date": "2026-12-10T15:59:24+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=data_old%2f2020%2f11%2fKH.-Nam-moc.jpg",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Ứng dụng kháng thể Igy tinh chế từ lòng đỏ trứng gà để phòng và trị bệnh Newcastle trên gà",
-   "link": "https://channuoivietnam.com/portal-news-detail/0d4f6f66-849e-47f2-89da-ab64cb5ff55d",
-   "date": "2026-12-10T00:00:00+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c2cb1e663-654b-43d6-9ffd-73322b4a1e29.png&v=a040746e-148b-4fca-aff8-cc303c55e8ae",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Nâng cao nhiệt trị sinh khối từ phụ phẩm nông nghiệp bằng phương pháp nhiệt phân nhẹ: Giải pháp công nghệ bền vững hướng tới mục tiêu net zero",
-   "link": "https://channuoivietnam.com/portal-news-detail/28823ee2-4544-4af2-bb49-a81aa84e3088",
-   "date": "2026-12-10T00:00:00+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c4e2a2aee-ff18-43a5-a632-89439c22d5d7.png&v=f3694a92-ad32-487c-9acf-2f00a88c93b0",
    "source": "khcn",
    "label": "KH–CN · Chăn nuôi VN",
    "icon": "🔬"

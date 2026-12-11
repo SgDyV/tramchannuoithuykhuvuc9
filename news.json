@@ -1,14 +1,95 @@
 {
- "updated": "2026-12-11T01:44:16.904Z",
- "count": 34,
+ "updated": "2026-12-11T17:16:26.598Z",
+ "count": 27,
  "items": [
   {
-   "title": "Điều gì xảy ra với đường huyết khi bạn ăn trứng mỗi ngày?",
-   "link": "https://vnexpress.net/dieu-gi-xay-ra-voi-duong-huyet-khi-ban-an-trung-moi-ngay-5154580.html",
-   "date": "Fri, 11 Dec 2026 07:11:00 +0700",
-   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/10/wm1-wm1-screenshot-at-1796877829-1584-1796877878.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=3MC_wawj78BG_8kUdwtC-A",
-   "source": "vnexpress",
-   "label": "VnExpress",
+   "title": "Traphaco sử dụng phụ gia thực phẩm sản xuất 1.347 lô thuốc",
+   "link": "https://tienphong.vn/traphaco-su-dung-phu-gia-thuc-pham-san-xuat-1347-lo-thuoc-post1902278.tpo",
+   "date": "Fri, 11 Dec 2026 21:36:46 +07:00",
+   "image": "https://cdn.tienphong.vn/images/XYPHPamtHrVWsZhhSs1ah3noOuHER0jw8lRJTfL8ovYpyJHdQsyNDKl1ysKdbgDo/traphaco.jpg.avif",
+   "source": "tienphong",
+   "label": "Báo Tiền Phong",
+   "icon": "📰"
+  },
+  {
+   "title": "Cụm trang trại bò sữa tập trung công nghệ cao khép kín của TH true MILK giữ vững kỷ lục lớn nhất thế giới",
+   "link": "https://tienphong.vn/cum-trang-trai-bo-sua-tap-trung-cong-nghe-cao-khep-kin-cua-th-true-milk-giu-vung-ky-luc-lon-nhat-the-gioi-post1902233.tpo",
+   "date": "Fri, 11 Dec 2026 18:35:36 +07:00",
+   "image": "https://cdn.tienphong.vn/images/RNp65zNs098qZKWyBaZ90tNc4QSuzRuOirGCFJ-5EcQmVb67uYKRm4TifI9NODks/word-ivl0ro-4107.jpg.avif",
+   "source": "tienphong",
+   "label": "Báo Tiền Phong",
+   "icon": "📰"
+  },
+  {
+   "title": "Đội ngũ thế hệ 2K làm quà Tết năm Mùi: Hành trình của một chiếc đùi dê hun khói",
+   "link": "https://tienphong.vn/doi-ngu-the-he-2k-lam-qua-tet-nam-mui-hanh-trinh-cua-mot-chiec-dui-de-hun-khoi-post1902212.tpo",
+   "date": "Fri, 11 Dec 2026 17:15:23 +07:00",
+   "image": "https://cdn.tienphong.vn/images/RNp65zNs098qZKWyBaZ90qeFMu9JphO1vFA9mzjLQhslAFh_ZRJT3vdRzKVVHm8G/word-snga4p-5231.jpg.avif",
+   "source": "tienphong",
+   "label": "Báo Tiền Phong",
+   "icon": "📰"
+  },
+  {
+   "title": "Thứ trưởng Bộ Nông nghiệp thông tin các điểm mới của Luật Đất đai (sửa đổi)",
+   "link": "https://tienphong.vn/thu-truong-bo-nong-nghiep-thong-tin-cac-diem-moi-cua-luat-dat-dai-sua-doi-post1902195.tpo",
+   "date": "Fri, 11 Dec 2026 17:08:16 +07:00",
+   "image": "https://cdn.tienphong.vn/images/pA4xt8jd7O87PE57E1CLJHeuuarbi4FG-xNzVfbl_J5AlQjPOu_HnI50Y1kuqoDzwi64Hk1FeEvX-6W0yW6SkQ/tienphong-1112letrongyen.jpg.avif",
+   "source": "tienphong",
+   "label": "Báo Tiền Phong",
+   "icon": "📰"
+  },
+  {
+   "title": "Đột kích cơ sở chế biến thực phẩm tại Đồng Nai, phát hiện 4 tấn thịt, nội tạng ngâm hóa chất",
+   "link": "https://tienphong.vn/dot-kich-co-so-che-bien-thuc-pham-tai-dong-nai-phat-hien-4-tan-thit-noi-tang-ngam-hoa-chat-post1902182.tpo",
+   "date": "Fri, 11 Dec 2026 16:07:36 +07:00",
+   "image": "https://cdn.tienphong.vn/images/leCA4OT2qM2MZ0hXzCNIbMqtFMZYTajQgFmQPxpWlqU-KiEDoz2nSAw3ZorpKpeu/1000043435.jpg.avif",
+   "source": "tienphong",
+   "label": "Báo Tiền Phong",
+   "icon": "📰"
+  },
+  {
+   "title": "Nông dân chưa kịp mừng, giá heo lại giảm, có nơi xuống dưới 50.000 đồng/kg",
+   "link": "https://dantri.com.vn/kinh-doanh/nong-dan-chua-kip-mung-gia-heo-lai-giam-co-noi-xuong-duoi-50000-dongkg-20261211125442654.htm",
+   "date": "Fri, 11 Dec 2026 14:21:46 +0700",
+   "image": "https://cdnphoto.dantri.com.vn/EWJ7SpWBcGxv5DHxDhbBk2ljjFo=/2026/01/10/thit-heo-cropped-1768002719606.jpg",
+   "source": "dantri",
+   "label": "Báo Dân Trí",
+   "icon": "📰"
+  },
+  {
+   "title": "Truy xuất nguồn gốc – cơ sở quan trọng để người tiêu dùng lựa chọn thịt bò an toàn",
+   "link": "https://tienphong.vn/truy-xuat-nguon-goc-co-so-quan-trong-de-nguoi-tieu-dung-lua-chon-thit-bo-an-toan-post1902142.tpo",
+   "date": "Fri, 11 Dec 2026 14:00:00 +07:00",
+   "image": "https://cdn.tienphong.vn/images/RNp65zNs098qZKWyBaZ90slyLZpewfGheZ7mRGbeNcpGr05TTBsWaBVqbaDWKL9q8Mp-qVYE8YAbWQhCfn8A_g/hinh-thumb-500x300.png.avif",
+   "source": "tienphong",
+   "label": "Báo Tiền Phong",
+   "icon": "📰"
+  },
+  {
+   "title": "Chuồng trại đổ nát tại dự án nuôi bò 4.500 tỷ đồng ở Hà Tĩnh",
+   "link": "https://tienphong.vn/chuong-trai-do-nat-tai-du-an-nuoi-bo-4500-ty-dong-o-ha-tinh-post1901938.tpo",
+   "date": "Fri, 11 Dec 2026 11:25:29 +07:00",
+   "image": "https://cdn.tienphong.vn/images/OXp6W7uCaM9Zc5Wf5f7wlkDl7FHjk8a6HdFN-iONugruFDDdMayEhEtc5qFFlP0V/tp-uhsssol.jpg.avif",
+   "source": "tienphong",
+   "label": "Báo Tiền Phong",
+   "icon": "📰"
+  },
+  {
+   "title": "Dù có thể phòng ngừa, cả nước vẫn ghi nhận 60 người tử vong do bệnh dại",
+   "link": "https://dantri.com.vn/suc-khoe/du-co-the-phong-ngua-ca-nuoc-van-ghi-nhan-60-nguoi-tu-vong-do-benh-dai-20261208202251838.htm",
+   "date": "Fri, 11 Dec 2026 11:06:07 +0700",
+   "image": "https://cdnphoto.dantri.com.vn/ZC12VexiYbjSBZjqNZu3mKImBBg=/2023/11/03/benhdai-crop-1698996963658.jpeg",
+   "source": "dantri",
+   "label": "Báo Dân Trí",
+   "icon": "📰"
+  },
+  {
+   "title": "Mua thực phẩm tươi ngon với ưu đãi giảm đến 40% tại WinMart",
+   "link": "https://znews.vn/mua-thuc-pham-tuoi-ngon-voi-uu-dai-giam-den-40-tai-winmart-post1702531.html",
+   "date": "Fri, 11 Dec 2026 11:00:56 +0700",
+   "image": "https://photo.znews.vn/w660/Uploaded/wyhktpu/2026_12_10/Thuc_pham_duoc_kiem_tra_chat_luong_nghiem_ngat_tai_he_thong_WinMart_WinMart_.jpg",
+   "source": "znews",
+   "label": "ZNews",
    "icon": "📰"
   },
   {
@@ -18,24 +99,6 @@
    "image": "https://cdnphoto.dantri.com.vn/xXujbscaykw-nfBjOMkpZFd5ZhE=/2026/12/10/trung-3-cropped-1796919692712.jpg",
    "source": "dantri",
    "label": "Báo Dân Trí",
-   "icon": "📰"
-  },
-  {
-   "title": "Những thực phẩm giúp xương chắc khỏe",
-   "link": "https://vnexpress.net/nhung-thuc-pham-giup-xuong-chac-khoe-5154265.html",
-   "date": "Fri, 11 Dec 2026 02:00:00 +0700",
-   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/09/dau-den-1796803386.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=o0pTfupSUPyk9G6Fxs-lXg",
-   "source": "vnexpress",
-   "label": "VnExpress",
-   "icon": "📰"
-  },
-  {
-   "title": "Trâu xổng chuồng lao vào trường học",
-   "link": "https://vnexpress.net/trau-xong-chuong-lao-vao-truong-hoc-5154803.html",
-   "date": "Thu, 10 Dec 2026 20:55:29 +0700",
-   "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/10/trau-1796909991-6845-1796910012.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=4G2VrSU_tsDmyt83IZqCtA",
-   "source": "vnexpress",
-   "label": "VnExpress",
    "icon": "📰"
   },
   {
@@ -57,57 +120,12 @@
    "icon": "📰"
   },
   {
-   "title": "Nuôi trưởng thành trứng non giúp người phụ nữ có con",
-   "link": "https://vnexpress.net/nuoi-truong-thanh-trung-non-giup-nguoi-phu-nu-co-con-5154633.html",
-   "date": "Thu, 10 Dec 2026 19:00:00 +0700",
-   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/10/anh-1796887267-2008-1796887673.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=SX4QKyci5z8unVWVaF8Xyw",
-   "source": "vnexpress",
-   "label": "VnExpress",
-   "icon": "📰"
-  },
-  {
-   "title": "Cần Thơ: Gỡ vướng mắc, tăng hiệu quả chuyển đổi số trong nông nghiệp",
-   "link": "https://www.vietnamplus.vn/can-tho-go-vuong-mac-tang-hieu-qua-chuyen-doi-so-trong-nong-nghiep-post1153793.vnp",
-   "date": "Thu, 10 Dec 2026 16:30:09 +07:00",
-   "image": "https://media.vietnamplus.vn/images/2Bp7XAns5lTd2E1LvH3sb8TxwagVnsIMVcb7kcFXEW1dBF_jkoCT4DnH0vAxmfKy/ttxvn_lua-can-tho.jpg.avif",
-   "source": "vietnamplus",
-   "label": "VietnamPlus (TTXVN)",
-   "icon": "📰"
-  },
-  {
-   "title": "Chuyên gia khuyến cáo phòng cúm dịp cuối năm",
-   "link": "https://vnexpress.net/chuyen-gia-khuyen-cao-phong-cum-dip-cuoi-nam-5154642.html",
-   "date": "Thu, 10 Dec 2026 15:00:00 +0700",
-   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/10/medium-vecteezy-bustle-of-buyi-5346-8797-1796888663.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=H7EFZh3HcI0aB-lG0lg85w",
-   "source": "vnexpress",
-   "label": "VnExpress",
-   "icon": "📰"
-  },
-  {
    "title": "Thực phẩm có thể âm thầm 'tạo' sỏi trong cơ thể",
    "link": "https://znews.vn/thuc-pham-co-the-am-tham-tao-soi-trong-co-the-post1700395.html",
    "date": "Thu, 10 Dec 2026 14:00:51 +0700",
    "image": "https://photo.znews.vn/w660/Uploaded/sgorvz/2026_11_15/Thuc_pham_giau_oxalat.jpg",
    "source": "znews",
    "label": "ZNews",
-   "icon": "📰"
-  },
-  {
-   "title": "Số người ngộ độc thực phẩm tăng 182% trong 10 tháng đầu năm",
-   "link": "https://vnexpress.net/so-nguoi-ngo-doc-thuc-pham-tang-182-trong-10-thang-dau-nam-5154526.html",
-   "date": "Thu, 10 Dec 2026 10:34:45 +0700",
-   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/10/anh-chup-man-hinh-luc-17968728-7590-9295-1796872877.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=OUf56_tzfWlZHfOMXyEKUw",
-   "source": "vnexpress",
-   "label": "VnExpress",
-   "icon": "📰"
-  },
-  {
-   "title": "Người quáng gà nên ăn gì?",
-   "link": "https://vnexpress.net/nguoi-quang-ga-nen-an-gi-5154433.html",
-   "date": "Thu, 10 Dec 2026 08:30:00 +0700",
-   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/10/khoai-lang-jpeg-1796862807-4507-1796862838.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Jz4NWrE8cyszyZBqvhdyTQ",
-   "source": "vnexpress",
-   "label": "VnExpress",
    "icon": "📰"
   },
   {
@@ -120,33 +138,6 @@
    "icon": "📰"
   },
   {
-   "title": "Lời khuyên cho người muốn giảm cân nhưng thích phở, bún bò",
-   "link": "https://znews.vn/loi-khuyen-cho-nguoi-muon-giam-can-nhung-thich-pho-bun-bo-post1701799.html",
-   "date": "Wed, 09 Dec 2026 20:30:56 +0700",
-   "image": "https://photo.znews.vn/w660/Uploaded/gtnvzv/2026_12_07/pho_2.jpg",
-   "source": "znews",
-   "label": "ZNews",
-   "icon": "📰"
-  },
-  {
-   "title": "Vietnam Airlines muốn sản xuất nhiên liệu bay xanh từ phụ phẩm nông nghiệp",
-   "link": "https://vnexpress.net/vietnam-airlines-muon-san-xuat-nhien-lieu-bay-xanh-tu-phu-pham-nong-nghiep-5154323.html",
-   "date": "Wed, 09 Dec 2026 17:00:00 +0700",
-   "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/09/3-toa-dam-viet-nam-vuon-ra-the-4370-3659-1796808351.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=w4n1YucOC62wJIgxXAHH9Q",
-   "source": "vnexpress",
-   "label": "VnExpress",
-   "icon": "📰"
-  },
-  {
-   "title": "Hai sở Du lịch, An toàn thực phẩm TP HCM dừng hoạt động",
-   "link": "https://vnexpress.net/hai-so-du-lich-an-toan-thuc-pham-tp-hcm-dung-hoat-dong-5153805.html",
-   "date": "Wed, 09 Dec 2026 15:20:28 +0700",
-   "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/09/IMG5426-1796804617-7073-1796804623.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=duwzc_OvN-piNKybpscgQQ",
-   "source": "vnexpress",
-   "label": "VnExpress",
-   "icon": "📰"
-  },
-  {
    "title": "Thông tư số 49/2026/TT-BNNMT: những điểm mới trong kiểm soát giết mổ và kiểm tra vệ sinh thú y",
    "link": "https://chicuccntyhcm.gov.vn/new/2026/12/09/Thong-tu-so-49-2026-TT-BNNMT-nhung-diem-moi-trong-kiem-soat-giet-mo-va-kiem-tra-ve-sinh-thu-y.aspx",
    "date": "Wed, 09 Dec 2026 11:21:00 +0700",
@@ -156,15 +147,6 @@
    "icon": "🏥"
   },
   {
-   "title": "Hải Phòng cấm chăn nuôi ở 51 xã, phường",
-   "link": "https://vnexpress.net/hai-phong-cam-chan-nuoi-o-51-xa-phuong-5154070.html",
-   "date": "Wed, 09 Dec 2026 11:18:09 +0700",
-   "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/09/cdca7d6ebcba10b98f0f1-17967917-9046-5028-1796791746.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=8C5OjvjfuFsWeLTuaBvRhg",
-   "source": "vnexpress",
-   "label": "VnExpress",
-   "icon": "📰"
-  },
-  {
    "title": "Tổ chức tập huấn kỹ năng đánh giá GMP",
    "link": "https://chicuccntyhcm.gov.vn/new/2026/12/09/To-chuc-tap-huan-ky-nang-danh-gia-GMP.aspx",
    "date": "Wed, 09 Dec 2026 11:01:00 +0700",
@@ -172,33 +154,6 @@
    "source": "chicuccntyhcm",
    "label": "Chi cục CNTY HCM",
    "icon": "🏥"
-  },
-  {
-   "title": "4 bước nhận biết thịt tẩm hóa chất 'đội lốt' bò tươi",
-   "link": "https://vnexpress.net/4-buoc-nhan-biet-thit-tam-hoa-chat-doi-lot-bo-tuoi-5153740.html",
-   "date": "Wed, 09 Dec 2026 07:08:20 +0700",
-   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/08/screenshot-at-1796713824-7512-1796714015.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=C56P2ZkKbqnkk49w0CiCwg",
-   "source": "vnexpress",
-   "label": "VnExpress",
-   "icon": "📰"
-  },
-  {
-   "title": "Giá thịt nhập khẩu từ Ấn Độ, Đức, Brazil ngày càng rẻ",
-   "link": "https://dantri.com.vn/kinh-doanh/gia-thit-nhap-khau-tu-an-do-duc-brazil-ngay-cang-re-20261208213525390.htm",
-   "date": "Wed, 09 Dec 2026 05:44:06 +0700",
-   "image": "https://cdnphoto.dantri.com.vn/HU2XUFzGqNEJMWkFw8LN4l9QiRw=/2026/12/08/img1789-cropped-1796740023866.jpg",
-   "source": "dantri",
-   "label": "Báo Dân Trí",
-   "icon": "📰"
-  },
-  {
-   "title": "Chính thức khai tử dự án trại bò hơn 4.500 tỷ đồng ở Hà Tĩnh",
-   "link": "https://dantri.com.vn/kinh-doanh/chinh-thuc-khai-tu-du-an-trai-bo-hon-4500-ty-dong-o-ha-tinh-20261208144310984.htm",
-   "date": "Tue, 08 Dec 2026 16:55:11 +0700",
-   "image": "https://cdnphoto.dantri.com.vn/06NysUM26mXWt542A0fAgh6hqek=/2026/12/08/traiduong2-edited-edited-1796715544245.jpg",
-   "source": "dantri",
-   "label": "Báo Dân Trí",
-   "icon": "📰"
   },
   {
    "title": "100% ca dại tử vong ở TPHCM bị chó cắn nhưng không tiêm vaccine kịp thời",
@@ -214,15 +169,6 @@
    "link": "https://dantri.com.vn/suc-khoe/ha-noi-co-ca-dau-mua-khi-dieu-can-biet-ve-dich-benh-xuat-hien-o-nhieu-nuoc-20261205144845777.htm",
    "date": "Sun, 06 Dec 2026 07:19:01 +0700",
    "image": "https://cdnphoto.dantri.com.vn/Wj8ziW-61Pmhcv_FHeiNx_OcPE4=/2026/12/05/images-13-1796455456518.jpg",
-   "source": "dantri",
-   "label": "Báo Dân Trí",
-   "icon": "📰"
-  },
-  {
-   "title": "TPHCM siết kiểm soát thực phẩm mùa lễ hội, quản lý chặt kinh doanh online",
-   "link": "https://dantri.com.vn/suc-khoe/tphcm-siet-kiem-soat-thuc-pham-mua-le-hoi-quan-ly-chat-kinh-doanh-online-20261203140631092.htm",
-   "date": "Thu, 03 Dec 2026 20:55:24 +0700",
-   "image": "https://cdnphoto.dantri.com.vn/Xyv-dBCcFTlQf7q-SRJH_W7uwMo=/2026/12/03/pho-vit-cropped-1796281149686.jpg",
    "source": "dantri",
    "label": "Báo Dân Trí",
    "icon": "📰"
@@ -271,15 +217,6 @@
    "source": "chicuccntyhcm",
    "label": "Chi cục CNTY HCM",
    "icon": "🏥"
-  },
-  {
-   "title": "Đồng Tháp có tân Giám đốc Sở Nông nghiệp và Môi trường",
-   "link": "https://tienphong.vn/dong-thap-co-tan-giam-doc-so-nong-nghiep-va-moi-truong-post1901875.tpo",
-   "date": "Thu, 10 Dec 2026 15:29:14 +07:00",
-   "image": "",
-   "source": "tienphong",
-   "label": "Báo Tiền Phong",
-   "icon": "📰"
   },
   {
    "title": "Thông báo quy định về biện pháp SPS của Thành viên Tổ chức Thương mại Thế giới (WTO) (từ ngày 16/11/2026 - ngày 30/11/2026)",
