@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T08:25:06.746Z",
+ "updated": "2026-12-11T01:44:21.528Z",
  "date": "07/12/2026",
  "source": "chicuccntyhcm.gov.vn",
  "count": 17,
@@ -9,98 +9,98 @@
    "name": "Heo hơi",
    "value": "57.000 đ/kg",
    "num": 57000,
-   "trend": "up"
+   "trend": "same"
   },
   {
    "group": "company",
    "name": "Heo mảnh",
    "value": "70.000 đ/kg",
    "num": 70000,
-   "trend": "up"
+   "trend": "same"
   },
   {
    "group": "company",
    "name": "Gà lông màu",
    "value": "41.000 đ/kg",
    "num": 41000,
-   "trend": "up"
+   "trend": "same"
   },
   {
    "group": "company",
    "name": "Gà lông trắng",
    "value": "35.000 đ/kg",
    "num": 35000,
-   "trend": "down"
+   "trend": "same"
   },
   {
    "group": "company",
    "name": "Gà đẻ",
    "value": "40.000 đ/kg",
    "num": 40000,
-   "trend": "down"
+   "trend": "same"
   },
   {
    "group": "company",
    "name": "Vịt thịt",
    "value": "38.000 đ/kg",
    "num": 38000,
-   "trend": "up"
+   "trend": "same"
   },
   {
    "group": "farm",
    "name": "Heo hơi",
    "value": "54.000 - 55.000 đ/kg",
    "num": 54000,
-   "trend": "up"
+   "trend": "same"
   },
   {
    "group": "farm",
    "name": "Gà lông màu",
    "value": "37.000 đ/kg",
    "num": 37000,
-   "trend": "up"
+   "trend": "same"
   },
   {
    "group": "farm",
    "name": "Gà lông trắng",
    "value": "33.000 đ/kg",
    "num": 33000,
-   "trend": "down"
+   "trend": "same"
   },
   {
    "group": "farm",
    "name": "Vịt thịt",
    "value": "36.000 đ/kg",
    "num": 36000,
-   "trend": "up"
+   "trend": "same"
   },
   {
    "group": "farm",
    "name": "Vịt giống",
    "value": "17.000-18.000 đ/kg",
    "num": 17000,
-   "trend": "up"
+   "trend": "same"
   },
   {
    "group": "egg",
    "name": "Trứng gà",
    "value": "1.900 đ/quả",
    "num": 1900,
-   "trend": "up"
+   "trend": "same"
   },
   {
    "group": "egg",
    "name": "Trứng vịt",
    "value": "2.100 đ/quả",
    "num": 2100,
-   "trend": "down"
+   "trend": "same"
   },
   {
    "group": "egg",
    "name": "Trứng cút",
    "value": "460 đ/quả",
    "num": 460,
-   "trend": "up"
+   "trend": "same"
   },
   {
    "group": "slaughter",
@@ -114,14 +114,14 @@
    "name": "Gà lông trắng",
    "value": "46.000 đ/kg",
    "num": 46000,
-   "trend": "down"
+   "trend": "same"
   },
   {
    "group": "slaughter",
    "name": "Gà đẻ",
    "value": "73.000 đ/kg",
    "num": 73000,
-   "trend": "down"
+   "trend": "same"
   }
  ]
 }
