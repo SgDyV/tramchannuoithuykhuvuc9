@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-14T04:46:16.076Z",
- "count": 36,
+ "updated": "2026-12-14T21:47:04.292Z",
+ "count": 37,
  "items": [
+  {
+   "title": "Doanh nghiệp Thái Lan muốn nhập khẩu gà giống của Việt Nam",
+   "link": "https://dantri.com.vn/kinh-doanh/doanh-nghiep-thai-lan-muon-nhap-khau-ga-giong-cua-viet-nam-20261214210822615.htm",
+   "date": "Mon, 14 Dec 2026 21:28:53 +0700",
+   "image": "https://cdnphoto.dantri.com.vn/FdSl0Fb3j8UemVruEW0IzvAeozs=/2026/12/14/ga-giong-cropped-1797257242069.jpg",
+   "source": "dantri",
+   "label": "Báo Dân Trí",
+   "icon": "📰"
+  },
+  {
+   "title": "Lợi ích của vaccine cúm với người bệnh tim",
+   "link": "https://vnexpress.net/loi-ich-cua-vaccine-cum-voi-nguoi-benh-tim-5156062.html",
+   "date": "Mon, 14 Dec 2026 19:00:00 +0700",
+   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/14/medium-vecteezy-close-up-docto-6320-8373-1797241198.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=D4vCS1JObEUsi_5Zrog01g",
+   "source": "vnexpress",
+   "label": "VnExpress",
+   "icon": "📰"
+  },
+  {
+   "title": "Hàn Quốc cảnh báo nguy cơ giá thực phẩm tăng mạnh do hiện tượng El Niño",
+   "link": "https://www.vietnamplus.vn/han-quoc-canh-bao-nguy-co-gia-thuc-pham-tang-manh-do-hien-tuong-el-nino-post1154569.vnp",
+   "date": "Mon, 14 Dec 2026 18:35:20 +07:00",
+   "image": "https://media.vietnamplus.vn/images/0f-btEj60lGt0BFs9lOY11TOym-Us01Qi8HmiCGneFDSM4YNYf0mfkVXmMsjNF0QpZnGVEw3J_pLdea7lLLTsR5AUzWhZDmZ1mHx21Op9aXEZvXHUAjM5NM5Dwq0x_ZNWBzWlpOnnFQywbeSXe9BMA/ttxvn-viet-nam-tham-gia-hoi-cho-hang-dau-the-gioi-ve-thuc-pham-huu-co-biofach-2026.jpg.avif",
+   "source": "vietnamplus",
+   "label": "VietnamPlus (TTXVN)",
+   "icon": "📰"
+  },
+  {
+   "title": "Khỉ đuôi lợn tấn công bé trai 4 tuổi",
+   "link": "https://vnexpress.net/khi-duoi-lon-tan-cong-be-trai-4-tuoi-5156096.html",
+   "date": "Mon, 14 Dec 2026 17:46:06 +0700",
+   "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/14/khi-duoi-lon-1797243702-3753-1797243752.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=5OFZXiK4eXRaMo73wlBXQg",
+   "source": "vnexpress",
+   "label": "VnExpress",
+   "icon": "📰"
+  },
+  {
+   "title": "Nước luộc thịt màu đục, nổi váng bọt có đáng lo?",
+   "link": "https://vnexpress.net/nuoc-luoc-thit-mau-duc-noi-vang-bot-co-dang-lo-5155763.html",
+   "date": "Mon, 14 Dec 2026 14:00:00 +0700",
+   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/14/anh-luoc-so-ban-dau-loai-bo-17-5302-5846-1797212995.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=WQbEtlFhSa4YmI8LiDXtzA",
+   "source": "vnexpress",
+   "label": "VnExpress",
+   "icon": "📰"
+  },
+  {
+   "title": "Dịch cúm mùa bùng phát mạnh tại Nhật Bản, Hàn Quốc",
+   "link": "https://vnexpress.net/dich-cum-mua-bung-phat-manh-tai-nhat-ban-han-quoc-5155915.html",
+   "date": "Mon, 14 Dec 2026 13:00:00 +0700",
+   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/14/3-1797222785-8607-1797222863.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=zBmRfH9M9GPfu15J-61SCA",
+   "source": "vnexpress",
+   "label": "VnExpress",
+   "icon": "📰"
+  },
+  {
+   "title": "‘Vần công' thu hoạch tôm càng xanh",
+   "link": "https://tienphong.vn/van-cong-thu-hoach-tom-cang-xanh-post1902763.tpo",
+   "date": "Mon, 14 Dec 2026 12:10:26 +07:00",
+   "image": "https://cdn.tienphong.vn/images/cUfL7fgrU5Sn6arHJuaIjIkN5TYjzQ6j3fed9tW7WaU/1.jpg.avif",
+   "source": "tienphong",
+   "label": "Báo Tiền Phong",
+   "icon": "📰"
+  },
+  {
+   "title": "Tưởng béo bụng hóa u buồng trứng nặng hơn 4 kg",
+   "link": "https://vnexpress.net/tuong-beo-bung-hoa-u-buong-trung-nang-hon-4-kg-5155735.html",
+   "date": "Mon, 14 Dec 2026 12:00:00 +0700",
+   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/14/2aoborjmrhftjr0oaonjv19euxyfkg-6724-3434-1797212730.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=bYphQYilMl6rr0ibc78IGA",
+   "source": "vnexpress",
+   "label": "VnExpress",
+   "icon": "📰"
+  },
+  {
+   "title": "VNVC hợp tác Moderna về tiếp cận công nghệ sản xuất vaccine mRNA",
+   "link": "https://vnexpress.net/vnvc-hop-tac-moderna-ve-tiep-can-cong-nghe-san-xuat-vaccine-mrna-5155878.html",
+   "date": "Mon, 14 Dec 2026 11:30:00 +0700",
+   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/14/thumb-vnvc-ky-hop-tac-voi-mode-6265-9355-1797222129.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=phKb0O0nPkG5141D4WjvCg",
+   "source": "vnexpress",
+   "label": "VnExpress",
+   "icon": "📰"
+  },
   {
    "title": "Quảng Ninh: Thu hút đầu tư chế biến sâu, tăng giá trị kinh tế thủy sản Vân Đồn",
    "link": "https://www.vietnamplus.vn/quang-ninh-thu-hut-dau-tu-che-bien-sau-tang-gia-tri-kinh-te-thuy-san-van-don-post1154434.vnp",
@@ -84,15 +165,6 @@
    "icon": "📰"
   },
   {
-   "title": "Người đàn ông ở Thanh Hóa bán vàng để mua con bò có 5 chân",
-   "link": "https://tienphong.vn/nguoi-dan-ong-o-thanh-hoa-ban-vang-de-mua-con-bo-co-5-chan-post1902580.tpo",
-   "date": "Sun, 13 Dec 2026 12:14:38 +07:00",
-   "image": "https://cdn.tienphong.vn/images/nJo0ky-Hz6Ps363LGLSGagqeVvV-twZlLjTtXHv9jsvwWCWT4u2NxCWeGqqA4uibpna_YrDmcXF1bqDThDscRopDZ9MuruT6XgynpdXo3UPUT-RFAuaiAL-vZLipC317HDClSodaS6nyjtM3gKdvZWrAY_xBpqgkogCKqJ42-1o/1796872385213-3872241405835350678-g1408585036874581158-a02b70fec195a71668ff81477086601c.jpg.avif",
-   "source": "tienphong",
-   "label": "Báo Tiền Phong",
-   "icon": "📰"
-  },
-  {
    "title": "Traphaco dùng phụ gia thực phẩm trong thuốc, Cục Quản lý Dược nói gì?",
    "link": "https://znews.vn/traphaco-dung-phu-gia-thuc-pham-trong-thuoc-cuc-quan-ly-duoc-noi-gi-post1703066.html",
    "date": "Sun, 13 Dec 2026 08:55:45 +0700",
@@ -111,24 +183,6 @@
    "icon": "📰"
   },
   {
-   "title": "Giữ nguồn nước, xanh hóa sản xuất nông nghiệp trước thách thức El Nino",
-   "link": "https://tienphong.vn/giu-nguon-nuoc-xanh-hoa-san-xuat-nong-nghiep-truoc-thach-thuc-el-nino-post1902115.tpo",
-   "date": "Sun, 13 Dec 2026 07:05:34 +07:00",
-   "image": "https://cdn.tienphong.vn/images/Vrokkf-iMy08-6hk6ZwvVVOksEQ-L-6QM2ZZ_FczNBIq2obaez4uhvMo9TMSvVZB5RMXVp53xkShB_yVO8p3C3PyE6g_1jYAF94jHAgHjkU/5eafef41-796d-4dc7-bc17-b517f15c5f41-9106.jpg.avif",
-   "source": "tienphong",
-   "label": "Báo Tiền Phong",
-   "icon": "📰"
-  },
-  {
-   "title": "Ăn thực phẩm bẩn, nhiễm độc hại gan thế nào",
-   "link": "https://vnexpress.net/an-thuc-pham-ban-nhiem-doc-hai-gan-the-nao-5155265.html",
-   "date": "Sun, 13 Dec 2026 07:00:00 +0700",
-   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/12/ba-c-si-be-nh-vie-n-da-khoa-ta-4493-5728-1797035060.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=zz13bwYmyAPoCb6zNGgTRA",
-   "source": "vnexpress",
-   "label": "VnExpress",
-   "icon": "📰"
-  },
-  {
    "title": "Long Khoa Học luộc tôm, nấu mì kiểm chứng bình nước nóng Livotec",
    "link": "https://dantri.com.vn/suc-khoe/long-khoa-hoc-luoc-tom-nau-mi-kiem-chung-binh-nuoc-nong-livotec-20261212152034880.htm",
    "date": "Sat, 12 Dec 2026 20:00:00 +0700",
@@ -138,48 +192,12 @@
    "icon": "📰"
   },
   {
-   "title": "Nghiên cứu vaccine zona ngừa nhồi máu cơ tim, đột quỵ",
-   "link": "https://vnexpress.net/nghien-cuu-vaccine-zona-ngua-nhoi-mau-co-tim-dot-quy-5154911.html",
-   "date": "Sat, 12 Dec 2026 15:00:00 +0700",
-   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/11/screenshot-at-1796954656-6566-1796956358.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=oEDuAkfZxP4g3_pUkAeYuA",
-   "source": "vnexpress",
-   "label": "VnExpress",
-   "icon": "📰"
-  },
-  {
-   "title": "3 nhóm thực phẩm bác sĩ tiêu hóa khuyên hạn chế để ngừa ung thư",
-   "link": "https://vnexpress.net/3-nhom-thuc-pham-bac-si-tieu-hoa-khuyen-han-che-de-ngua-ung-thu-5154626.html",
-   "date": "Sat, 12 Dec 2026 13:00:00 +0700",
-   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/10/screenshot-at-1796886651-7271-1796886720.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=PP2kOuAO-TY5owhKxroseg",
-   "source": "vnexpress",
-   "label": "VnExpress",
-   "icon": "📰"
-  },
-  {
    "title": "Vaccine ngừa bệnh zona được thử nghiệm để kiểm tra khả năng giảm đột quỵ",
    "link": "https://dantri.com.vn/suc-khoe/vaccine-ngua-benh-zona-duoc-thu-nghiem-de-kiem-tra-kha-nang-giam-dot-quy-20261212011618174.htm",
    "date": "Sat, 12 Dec 2026 07:08:24 +0700",
    "image": "https://cdnphoto.dantri.com.vn/QHQ23LQaT-BHlArKdRQBqbvmS0k=/2026/12/12/thu-nghiem-vaccine-zona-1797012441349.png",
    "source": "dantri",
    "label": "Báo Dân Trí",
-   "icon": "📰"
-  },
-  {
-   "title": "Cụm trang trại bò sữa tập trung công nghệ cao khép kín của TH true MILK giữ vững kỷ lục lớn nhất thế giới",
-   "link": "https://tienphong.vn/cum-trang-trai-bo-sua-tap-trung-cong-nghe-cao-khep-kin-cua-th-true-milk-giu-vung-ky-luc-lon-nhat-the-gioi-post1902233.tpo",
-   "date": "Fri, 11 Dec 2026 18:35:36 +07:00",
-   "image": "https://cdn.tienphong.vn/images/RNp65zNs098qZKWyBaZ90tNc4QSuzRuOirGCFJ-5EcQmVb67uYKRm4TifI9NODks/word-ivl0ro-4107.jpg.avif",
-   "source": "tienphong",
-   "label": "Báo Tiền Phong",
-   "icon": "📰"
-  },
-  {
-   "title": "Đội ngũ thế hệ 2K làm quà Tết năm Mùi: Hành trình của một chiếc đùi dê hun khói",
-   "link": "https://tienphong.vn/doi-ngu-the-he-2k-lam-qua-tet-nam-mui-hanh-trinh-cua-mot-chiec-dui-de-hun-khoi-post1902212.tpo",
-   "date": "Fri, 11 Dec 2026 17:15:23 +07:00",
-   "image": "https://cdn.tienphong.vn/images/RNp65zNs098qZKWyBaZ90qeFMu9JphO1vFA9mzjLQhslAFh_ZRJT3vdRzKVVHm8G/word-snga4p-5231.jpg.avif",
-   "source": "tienphong",
-   "label": "Báo Tiền Phong",
    "icon": "📰"
   },
   {
@@ -196,15 +214,6 @@
    "link": "https://dantri.com.vn/suc-khoe/du-co-the-phong-ngua-ca-nuoc-van-ghi-nhan-60-nguoi-tu-vong-do-benh-dai-20261208202251838.htm",
    "date": "Fri, 11 Dec 2026 11:06:07 +0700",
    "image": "https://cdnphoto.dantri.com.vn/ZC12VexiYbjSBZjqNZu3mKImBBg=/2023/11/03/benhdai-crop-1698996963658.jpeg",
-   "source": "dantri",
-   "label": "Báo Dân Trí",
-   "icon": "📰"
-  },
-  {
-   "title": "Năm 2027, Việt Nam dự kiến cấp hạn ngạch nhập khẩu gần 1 triệu quả trứng gia cầm",
-   "link": "https://dantri.com.vn/kinh-doanh/nam-2027-viet-nam-du-kien-cap-han-ngach-nhap-khau-gan-1-trieu-qua-trung-gia-cam-20261210232259099.htm",
-   "date": "Fri, 11 Dec 2026 06:42:50 +0700",
-   "image": "https://cdnphoto.dantri.com.vn/xXujbscaykw-nfBjOMkpZFd5ZhE=/2026/12/10/trung-3-cropped-1796919692712.jpg",
    "source": "dantri",
    "label": "Báo Dân Trí",
    "icon": "📰"

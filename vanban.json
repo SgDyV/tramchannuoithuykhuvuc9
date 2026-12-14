@@ -1,9 +1,17 @@
 {
- "updated": "2026-12-14T04:46:34.804Z",
+ "updated": "2026-12-14T21:47:40.637Z",
  "category": "Văn bản chung",
  "source": "https://channuoivietnam.com/portal-file/35a7576b-70e1-4fcd-844d-142049f7b9bc",
  "count": 12,
  "items": [
+  {
+   "code": "177/2026/TT-BTC",
+   "title": "Sửa đổi, bổ sung một số điều của một số Thông tư và bãi bỏ một số Thông tư của Bộ trưởng Bộ Tài chính quy định về phí, lệ phí.",
+   "date": "2026-12-10T00:00:00+07:00",
+   "link": "https://channuoivietnam.com/portal-file/35a7576b-70e1-4fcd-844d-142049f7b9bc",
+   "pdf": "https://channuoivietnam.com/sys_file.ctr/downloadFile?id=bbace542-11ef-435d-8d10-1e3517c220e8&file_name=TT177.pdf",
+   "file": "TT177.pdf"
+  },
   {
    "code": "120/2026/VBHN-TL-BNNMT",
    "title": "Hướng dẫn thực hiện Quyết định số 01/2012/QĐ-TTg ngày 09/01/2012 của Thủ tướng Chính phủ về một số chính sách hỗ trợ việc áp dụng Quy trình thực hành sản xuất nông nghiệp tốt trong nông nghiệp, lâm nghiệp và thủy sản.",
@@ -91,14 +99,6 @@
    "link": "https://channuoivietnam.com/portal-file/35a7576b-70e1-4fcd-844d-142049f7b9bc",
    "pdf": "https://channuoivietnam.com/sys_file.ctr/downloadFile?id=04be90a4-eeac-46b8-829c-73eb239b36d3&file_name=TT97.pdf",
    "file": "TT97.pdf"
-  },
-  {
-   "code": "384/2026/NĐ-CP",
-   "title": "Quy định xác định xuất xứ Việt Nam đối với hàng hóa sản xuất và lưu thông trong nước.",
-   "date": "2026-10-09T00:00:00+07:00",
-   "link": "https://channuoivietnam.com/portal-file/35a7576b-70e1-4fcd-844d-142049f7b9bc",
-   "pdf": "https://channuoivietnam.com/sys_file.ctr/downloadFile?id=09c4dfd9-7a5e-4ac1-bcdc-881a95e81d66&file_name=N%C4%90384.pdf",
-   "file": "NĐ384.pdf"
   }
  ]
 }
