@@ -1,7 +1,115 @@
 {
- "updated": "2026-12-14T21:47:04.292Z",
- "count": 37,
+ "updated": "2026-12-15T15:49:22.696Z",
+ "count": 35,
  "items": [
+  {
+   "title": "Xuất khẩu lập kỷ lục, vì sao ngành thủy sản tính giảm tổng sản lượng?",
+   "link": "https://tienphong.vn/xuat-khau-lap-ky-luc-vi-sao-nganh-thuy-san-tinh-giam-tong-san-luong-post1903312.tpo",
+   "date": "Tue, 15 Dec 2026 20:03:19 +07:00",
+   "image": "https://cdn.tienphong.vn/images/KCTeIbVb0PG0gWP1KDt6KXiXe3RgMLQehVOc5K_bp-D5k-qm0i02Q7eGUf6WTlWw/ca-ngu-2599.jpg.avif",
+   "source": "tienphong",
+   "label": "Báo Tiền Phong",
+   "icon": "📰"
+  },
+  {
+   "title": "TPHCM phát triển chăn nuôi gắn với an toàn dịch bệnh",
+   "link": "https://chicuccntyhcm.gov.vn/new/2026/12/15/TPHCM-phat-trien-chan-nuoi-gan-voi-an-toan-dich-benh.aspx",
+   "date": "Tue, 15 Dec 2026 18:06:00 +0700",
+   "image": "https://chicuccntyhcm.gov.vn/image.axd?picture=2026%2f12%2fPhatTrienGanVoiAnToanDichBenh1.jpg",
+   "source": "chicuccntyhcm",
+   "label": "Chi cục CNTY HCM",
+   "icon": "🏥"
+  },
+  {
+   "title": "TP.HCM mở rộng vùng chăn nuôi an toàn, chủ động nguồn cung thực phẩm",
+   "link": "https://chicuccntyhcm.gov.vn/new/2026/12/15/TPHCM-mo-rong-vung-chan-nuoi-an-toan-chu-dong-nguon-cung-thuc-pham.aspx",
+   "date": "Tue, 15 Dec 2026 17:45:00 +0700",
+   "image": "https://chicuccntyhcm.gov.vn/image.axd?picture=2026%2f12%2fTongKetHoiNghiPCD1.jpg",
+   "source": "chicuccntyhcm",
+   "label": "Chi cục CNTY HCM",
+   "icon": "🏥"
+  },
+  {
+   "title": "Thực phẩm mẹ nên hạn chế khi cho con bú",
+   "link": "https://znews.vn/thuc-pham-me-nen-han-che-khi-cho-con-bu-post1703573.html",
+   "date": "Tue, 15 Dec 2026 17:20:03 +0700",
+   "image": "https://photo.znews.vn/w660/Uploaded/dagttz/2022_11_04/bu_sua_me_1.jpg",
+   "source": "znews",
+   "label": "ZNews",
+   "icon": "📰"
+  },
+  {
+   "title": "Cá heo nặng hơn 200 kg trôi dạt vào bờ biển Phan Thiết",
+   "link": "https://vnexpress.net/ca-heo-nang-hon-200-kg-troi-dat-vao-bo-bien-phan-thiet-5156468.html",
+   "date": "Tue, 15 Dec 2026 17:19:46 +0700",
+   "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/15/ca-heo-bien-phan-thiet-1797327-7750-4045-1797329400.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=uBYwCjsEwu774WxP9kH_iw",
+   "source": "vnexpress",
+   "label": "VnExpress",
+   "icon": "📰"
+  },
+  {
+   "title": "Xã vùng cao Lào Cai mở hướng thoát nghèo từ việc nuôi đàn gà đen thả đồi",
+   "link": "https://tienphong.vn/xa-vung-cao-lao-cai-mo-huong-thoat-ngheo-tu-viec-nuoi-dan-ga-den-tha-doi-post1903077.tpo",
+   "date": "Tue, 15 Dec 2026 16:35:23 +07:00",
+   "image": "https://cdn.tienphong.vn/images/PsfG3AKp__A0U5QK_H6Z-x34wquHLCUCT7aq-CEGChd1V5D4ciVM9hTStLA-eoBa/volao-1.jpg.avif",
+   "source": "tienphong",
+   "label": "Báo Tiền Phong",
+   "icon": "📰"
+  },
+  {
+   "title": "Nguyên nhân khiến mụn trứng cá tái phát",
+   "link": "https://vnexpress.net/nguyen-nhan-khien-mun-trung-ca-tai-phat-5156338.html",
+   "date": "Tue, 15 Dec 2026 15:00:00 +0700",
+   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/15/1793672207567bec7bc6b0e981231c-8794-9167-1797318636.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=8bYKi5_WibtQ8vDKo80Z0w",
+   "source": "vnexpress",
+   "label": "VnExpress",
+   "icon": "📰"
+  },
+  {
+   "title": "Trứng gà ta và trứng gà công nghiệp, loại nào cần rửa trước khi cất?",
+   "link": "https://znews.vn/trung-ga-ta-va-trung-ga-cong-nghiep-loai-nao-can-rua-truoc-khi-cat-post1703567.html",
+   "date": "Tue, 15 Dec 2026 14:24:40 +0700",
+   "image": "https://photo.znews.vn/w660/Uploaded/sgorvz/2026_12_15/Rua_trung.jpg",
+   "source": "znews",
+   "label": "ZNews",
+   "icon": "📰"
+  },
+  {
+   "title": "'Thánh ăn' bó tay trước thử thách ăn cả con gà quay trong 30 giây",
+   "link": "https://vnexpress.net/thanh-an-bo-tay-truoc-thu-thach-an-ca-con-ga-quay-trong-30-giay-5156246.html",
+   "date": "Tue, 15 Dec 2026 10:37:08 +0700",
+   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/15/20261213003003-1797304216-3610-1797304828.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=vPS1BWLYNTE72sh7vlag1A",
+   "source": "vnexpress",
+   "label": "VnExpress",
+   "icon": "📰"
+  },
+  {
+   "title": "Viêm cơ tim cấp do cúm A",
+   "link": "https://vnexpress.net/viem-co-tim-cap-do-cum-a-5156107.html",
+   "date": "Tue, 15 Dec 2026 09:00:00 +0700",
+   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/14/o-ng-vie-n-1797246094-8470-1797246359.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=7bBoUlfREzvu-7Kka5Li0A",
+   "source": "vnexpress",
+   "label": "VnExpress",
+   "icon": "📰"
+  },
+  {
+   "title": "WinMart giảm s&acirc;u gi&aacute; thực phẩm tươi sống vừa l&ecirc;n kệ, người ti&ecirc;u d&ugrave;ng th&ecirc;m c&aacute;ch tiết kiệm cuối năm",
+   "link": "https://thanhnien.vn/winmart-giam-sau-gia-thuc-pham-tuoi-song-vua-len-ke-nguoi-tieu-dung-them-cach-tiet-kiem-cuoi-nam-185261215080649097.htm",
+   "date": "Tue, 15 Dec 26 08:00:00 +0700",
+   "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/15/1-17972964525521611885844-0-256-1440-2560-crop-17972966687711120416759.jpg",
+   "source": "thanhnien",
+   "label": "Báo Thanh Niên",
+   "icon": "📰"
+  },
+  {
+   "title": "Loạt resort hoang tàn dọc biển Kê Gà",
+   "link": "https://vnexpress.net/loat-resort-hoang-tan-doc-bien-ke-ga-5155746.html",
+   "date": "Tue, 15 Dec 2026 06:00:00 +0700",
+   "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/15/Ke-Ga-1797307343.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=PlPaaojutHGhDaJzOMoG-A",
+   "source": "vnexpress",
+   "label": "VnExpress",
+   "icon": "📰"
+  },
   {
    "title": "Doanh nghiệp Thái Lan muốn nhập khẩu gà giống của Việt Nam",
    "link": "https://dantri.com.vn/kinh-doanh/doanh-nghiep-thai-lan-muon-nhap-khau-ga-giong-cua-viet-nam-20261214210822615.htm",
@@ -18,15 +126,6 @@
    "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/14/medium-vecteezy-close-up-docto-6320-8373-1797241198.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=D4vCS1JObEUsi_5Zrog01g",
    "source": "vnexpress",
    "label": "VnExpress",
-   "icon": "📰"
-  },
-  {
-   "title": "Hàn Quốc cảnh báo nguy cơ giá thực phẩm tăng mạnh do hiện tượng El Niño",
-   "link": "https://www.vietnamplus.vn/han-quoc-canh-bao-nguy-co-gia-thuc-pham-tang-manh-do-hien-tuong-el-nino-post1154569.vnp",
-   "date": "Mon, 14 Dec 2026 18:35:20 +07:00",
-   "image": "https://media.vietnamplus.vn/images/0f-btEj60lGt0BFs9lOY11TOym-Us01Qi8HmiCGneFDSM4YNYf0mfkVXmMsjNF0QpZnGVEw3J_pLdea7lLLTsR5AUzWhZDmZ1mHx21Op9aXEZvXHUAjM5NM5Dwq0x_ZNWBzWlpOnnFQywbeSXe9BMA/ttxvn-viet-nam-tham-gia-hoi-cho-hang-dau-the-gioi-ve-thuc-pham-huu-co-biofach-2026.jpg.avif",
-   "source": "vietnamplus",
-   "label": "VietnamPlus (TTXVN)",
    "icon": "📰"
   },
   {
@@ -57,42 +156,6 @@
    "icon": "📰"
   },
   {
-   "title": "‘Vần công' thu hoạch tôm càng xanh",
-   "link": "https://tienphong.vn/van-cong-thu-hoach-tom-cang-xanh-post1902763.tpo",
-   "date": "Mon, 14 Dec 2026 12:10:26 +07:00",
-   "image": "https://cdn.tienphong.vn/images/cUfL7fgrU5Sn6arHJuaIjIkN5TYjzQ6j3fed9tW7WaU/1.jpg.avif",
-   "source": "tienphong",
-   "label": "Báo Tiền Phong",
-   "icon": "📰"
-  },
-  {
-   "title": "Tưởng béo bụng hóa u buồng trứng nặng hơn 4 kg",
-   "link": "https://vnexpress.net/tuong-beo-bung-hoa-u-buong-trung-nang-hon-4-kg-5155735.html",
-   "date": "Mon, 14 Dec 2026 12:00:00 +0700",
-   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/14/2aoborjmrhftjr0oaonjv19euxyfkg-6724-3434-1797212730.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=bYphQYilMl6rr0ibc78IGA",
-   "source": "vnexpress",
-   "label": "VnExpress",
-   "icon": "📰"
-  },
-  {
-   "title": "VNVC hợp tác Moderna về tiếp cận công nghệ sản xuất vaccine mRNA",
-   "link": "https://vnexpress.net/vnvc-hop-tac-moderna-ve-tiep-can-cong-nghe-san-xuat-vaccine-mrna-5155878.html",
-   "date": "Mon, 14 Dec 2026 11:30:00 +0700",
-   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/14/thumb-vnvc-ky-hop-tac-voi-mode-6265-9355-1797222129.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=phKb0O0nPkG5141D4WjvCg",
-   "source": "vnexpress",
-   "label": "VnExpress",
-   "icon": "📰"
-  },
-  {
-   "title": "Quảng Ninh: Thu hút đầu tư chế biến sâu, tăng giá trị kinh tế thủy sản Vân Đồn",
-   "link": "https://www.vietnamplus.vn/quang-ninh-thu-hut-dau-tu-che-bien-sau-tang-gia-tri-kinh-te-thuy-san-van-don-post1154434.vnp",
-   "date": "Mon, 14 Dec 2026 10:15:35 +07:00",
-   "image": "https://media.vietnamplus.vn/images/1NRlHlv2ikBbd9jRTdcj2KyvtybsJ0B_mXkx1Of2p04OHQRCOYdn---FT7as48OeBTICKL7XbFyPTSh7aR4yoQ/ttxvn-1106-dac-khu-van-don.jpg.avif",
-   "source": "vietnamplus",
-   "label": "VietnamPlus (TTXVN)",
-   "icon": "📰"
-  },
-  {
    "title": "Cúm mùa không chỉ gây bệnh đường hô hấp, có thể biến chứng ở tim và não",
    "link": "https://dantri.com.vn/suc-khoe/cum-mua-khong-chi-gay-benh-duong-ho-hap-co-the-bien-chung-o-tim-va-nao-20261212225805941.htm",
    "date": "Mon, 14 Dec 2026 05:30:00 +0700",
@@ -120,15 +183,6 @@
    "icon": "📰"
   },
   {
-   "title": "Mùa lạnh dễ gây đột quỵ, có vaccine phòng không?",
-   "link": "https://vnexpress.net/mua-lanh-de-gay-dot-quy-co-vaccine-phong-khong-5155658.html",
-   "date": "Sun, 13 Dec 2026 19:00:00 +0700",
-   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/13/IMG8924-1797156962-2026-1797156977.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=na5PMlg3ImAIKMHlyizG3g",
-   "source": "vnexpress",
-   "label": "VnExpress",
-   "icon": "📰"
-  },
-  {
    "title": "Người phụ nữ suy hô hấp, viêm phổi sau 2 ngày có triệu chứng cúm A",
    "link": "https://dantri.com.vn/suc-khoe/nguoi-phu-nu-suy-ho-hap-viem-phoi-sau-2-ngay-co-trieu-chung-cum-a-20261213083654600.htm",
    "date": "Sun, 13 Dec 2026 18:00:00 +0700",
@@ -138,39 +192,12 @@
    "icon": "📰"
   },
   {
-   "title": "Cách ăn trứng tốt nhất",
-   "link": "https://znews.vn/cach-an-trung-tot-nhat-post1703139.html",
-   "date": "Sun, 13 Dec 2026 17:01:55 +0700",
-   "image": "https://photo.znews.vn/w660/Uploaded/gtnvzv/2026_12_13/trung_1.jpg",
-   "source": "znews",
-   "label": "ZNews",
-   "icon": "📰"
-  },
-  {
-   "title": "Phở bò ngon đến mấy cũng đừng bỏ qua lưu ý này",
-   "link": "https://znews.vn/pho-bo-ngon-den-may-cung-dung-bo-qua-luu-y-nay-post1703105.html",
-   "date": "Sun, 13 Dec 2026 13:50:30 +0700",
-   "image": "https://photo.znews.vn/w660/Uploaded/gtnvzv/2026_12_13/pho_thin_Anh_1.jpg",
-   "source": "znews",
-   "label": "ZNews",
-   "icon": "📰"
-  },
-  {
    "title": "Cục Quản l&yacute; dược th&ocirc;ng tin về l&ocirc; thuốc c&oacute; 'phụ gia thực phẩm' của Traphaco",
    "link": "https://thanhnien.vn/cuc-quan-ly-duoc-thong-tin-ve-lo-thuoc-co-phu-gia-thuc-pham-cua-traphaco-185261213083209815.htm",
    "date": "Sun, 13 Dec 26 12:19:00 +0700",
    "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/13/tra-pha-co-chat-luong-thuoc-1797124889039959584678-201-0-719-828-crop-17971248981151879315243.jpg",
    "source": "thanhnien",
    "label": "Báo Thanh Niên",
-   "icon": "📰"
-  },
-  {
-   "title": "Traphaco dùng phụ gia thực phẩm trong thuốc, Cục Quản lý Dược nói gì?",
-   "link": "https://znews.vn/traphaco-dung-phu-gia-thuc-pham-trong-thuoc-cuc-quan-ly-duoc-noi-gi-post1703066.html",
-   "date": "Sun, 13 Dec 2026 08:55:45 +0700",
-   "image": "https://photo.znews.vn/w660/Uploaded/gtnvzv/2026_12_13/traphaco.jpg",
-   "source": "znews",
-   "label": "ZNews",
    "icon": "📰"
   },
   {
@@ -201,30 +228,12 @@
    "icon": "📰"
   },
   {
-   "title": "Nông dân chưa kịp mừng, giá heo lại giảm, có nơi xuống dưới 50.000 đồng/kg",
-   "link": "https://dantri.com.vn/kinh-doanh/nong-dan-chua-kip-mung-gia-heo-lai-giam-co-noi-xuong-duoi-50000-dongkg-20261211125442654.htm",
-   "date": "Fri, 11 Dec 2026 14:21:46 +0700",
-   "image": "https://cdnphoto.dantri.com.vn/EWJ7SpWBcGxv5DHxDhbBk2ljjFo=/2026/01/10/thit-heo-cropped-1768002719606.jpg",
-   "source": "dantri",
-   "label": "Báo Dân Trí",
-   "icon": "📰"
-  },
-  {
    "title": "Dù có thể phòng ngừa, cả nước vẫn ghi nhận 60 người tử vong do bệnh dại",
    "link": "https://dantri.com.vn/suc-khoe/du-co-the-phong-ngua-ca-nuoc-van-ghi-nhan-60-nguoi-tu-vong-do-benh-dai-20261208202251838.htm",
    "date": "Fri, 11 Dec 2026 11:06:07 +0700",
    "image": "https://cdnphoto.dantri.com.vn/ZC12VexiYbjSBZjqNZu3mKImBBg=/2023/11/03/benhdai-crop-1698996963658.jpeg",
    "source": "dantri",
    "label": "Báo Dân Trí",
-   "icon": "📰"
-  },
-  {
-   "title": "Trâu xổng chuồng lao vào trường học",
-   "link": "https://vnexpress.net/trau-xong-chuong-lao-vao-truong-hoc-5154803.html",
-   "date": "Thu, 10 Dec 2026 20:55:29 +0700",
-   "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/10/trau-1796909991-6845-1796910012.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=4G2VrSU_tsDmyt83IZqCtA",
-   "source": "vnexpress",
-   "label": "VnExpress",
    "icon": "📰"
   },
   {
@@ -255,15 +264,6 @@
    "icon": "🏥"
   },
   {
-   "title": "100% ca dại tử vong ở TPHCM bị chó cắn nhưng không tiêm vaccine kịp thời",
-   "link": "https://dantri.com.vn/suc-khoe/100-ca-dai-tu-vong-o-tphcm-bi-cho-can-nhung-khong-tiem-vaccine-kip-thoi-20261207165712523.htm",
-   "date": "Tue, 08 Dec 2026 07:36:24 +0700",
-   "image": "https://cdnphoto.dantri.com.vn/kPI0H2FYdrZtuqrxBVfeI3Yu5Jw=/2026/12/08/benh-dai-4-1796636997623-1796690080417.jpeg",
-   "source": "dantri",
-   "label": "Báo Dân Trí",
-   "icon": "📰"
-  },
-  {
    "title": "Hai lò mổ gia cầm trái phép ở TP.HCM ẩn sâu trong rừng cây, mỗi ngày xuất ra 1 tấn thịt gà",
    "link": "https://chicuccntyhcm.gov.vn/new/2026/11/07/Hai-lo-mo-gia-cam-trai-phep-o-TPHCM-an-sau-trong-rung-cay-moi-ngay-xuat-ra-1-tan-thit-ga.aspx",
    "date": "Sat, 07 Nov 2026 09:01:00 +0700",
@@ -286,24 +286,6 @@
    "link": "https://chicuccntyhcm.gov.vn/new/2026/11/05/Den-nam-2030-co-so-giet-mo-dong-vat-khong-dap-ung-yeu-cau-ve-moi-truong-thu-y-va-an-toan-thuc-pham-phai-dung-hoat-dong.aspx",
    "date": "Thu, 05 Nov 2026 07:58:00 +0700",
    "image": "https://chicuccntyhcm.gov.vn/image.axd?picture=2026%2f11%2fCSGMKhongDatDungGMNam2030.png",
-   "source": "chicuccntyhcm",
-   "label": "Chi cục CNTY HCM",
-   "icon": "🏥"
-  },
-  {
-   "title": "Chăn nuôi gặp khó ngay trước mùa tết",
-   "link": "https://chicuccntyhcm.gov.vn/new/2026/11/04/Chan-nuoi-gap-kho-ngay-truoc-mua-tet.aspx",
-   "date": "Wed, 04 Nov 2026 15:30:00 +0700",
-   "image": "https://chicuccntyhcm.gov.vn/image.axd?picture=2026%2f11%2fChanNuoiGapKhoKhan.png",
-   "source": "chicuccntyhcm",
-   "label": "Chi cục CNTY HCM",
-   "icon": "🏥"
-  },
-  {
-   "title": "Tiêu hủy gần 1 tấn thịt không đảm bảo yêu cầu Vệ sinh thú y",
-   "link": "https://chicuccntyhcm.gov.vn/new/2026/10/30/Tieu-huy-gan-1-tan-thit-khong-dam-bao-yeu-cau-Ve-sinh-thu-y.aspx",
-   "date": "Fri, 30 Oct 2026 16:00:00 +0700",
-   "image": "https://chicuccntyhcm.gov.vn/image.axd?picture=2026%2f11%2fKDDV_Hinh1_12.11.26.jpg",
    "source": "chicuccntyhcm",
    "label": "Chi cục CNTY HCM",
    "icon": "🏥"
