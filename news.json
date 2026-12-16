@@ -1,7 +1,52 @@
 {
- "updated": "2026-12-16T07:32:45.463Z",
- "count": 41,
+ "updated": "2026-12-16T18:29:24.359Z",
+ "count": 43,
  "items": [
+  {
+   "title": "Đau bụng sau kỳ kinh nguyệt: Cảnh giác u buồng trứng nhầm viêm ruột thừa",
+   "link": "https://dantri.com.vn/suc-khoe/dau-bung-sau-ky-kinh-nguyet-canh-giac-u-buong-trung-nham-viem-ruot-thua-20261216120450485.htm",
+   "date": "Wed, 16 Dec 2026 20:30:00 +0700",
+   "image": "https://cdnphoto.dantri.com.vn/fBYSqxU3YPBwIbPPTXr_AfsBInQ=/2026/12/16/screen-shot-2026-12-16-at-120106-pm-1797397314133.png",
+   "source": "dantri",
+   "label": "Báo Dân Trí",
+   "icon": "📰"
+  },
+  {
+   "title": "Thủ tướng Lê Minh Hưng: Ngành Nông nghiệp và Môi trường đóng vai trò quan trọng đối với tăng trưởng nhanh và bền vững",
+   "link": "https://www.vietnamplus.vn/thu-tuong-le-minh-hung-nganh-nong-nghiep-va-moi-truong-dong-vai-tro-quan-trong-doi-voi-tang-truong-nhanh-va-ben-vung-post1155021.vnp",
+   "date": "Wed, 16 Dec 2026 19:21:55 +07:00",
+   "image": "https://media.vietnamplus.vn/images/b95yHB_NxrPTOEbQKu5OFVGka4oSc-p41hcnxW6XHUm4g5hDedqJatYWH7EZ2AmdHbcQTlyG_-0zW1pPCgtp3EOcpkxIWA17SM_W1VGvSXmVT9FF3gXPfp1iOHRuaEralj-RcjtCtduiaI7ckEcw8H9w57aEZiAfailFF5kE4Vc/ttxvn_thu-tuong-le-minh-hung-du-hoi-nghi-trien-khai-nhiem-vu-nganh-nong-nghiep-va-moi-truong-12.jpg.avif",
+   "source": "vietnamplus",
+   "label": "VietnamPlus (TTXVN)",
+   "icon": "📰"
+  },
+  {
+   "title": "Thủ tướng giao kim ngạch xuất khẩu nông, lâm, thủy sản đạt 78-80 tỷ USD",
+   "link": "https://tienphong.vn/thu-tuong-giao-kim-ngach-xuat-khau-nong-lam-thuy-san-dat-78-80-ty-usd-post1903614.tpo",
+   "date": "Wed, 16 Dec 2026 18:12:26 +07:00",
+   "image": "https://cdn.tienphong.vn/images/rTfztJ2DNcpP8hPEVC5GQCAQ2qehx_Wty26MCAqYE0Dl9uBge9In2EdfK3D9pHStkcOVqqlJPlza80nK09ShXg/thu-tuong-phat-bieu.jpg.avif",
+   "source": "tienphong",
+   "label": "Báo Tiền Phong",
+   "icon": "📰"
+  },
+  {
+   "title": "38 ngày can thiệp ECMO cứu sống bé trai viêm phổi do cúm A",
+   "link": "https://vnexpress.net/38-ngay-can-thiep-ecmo-cuu-song-be-trai-viem-phoi-do-cum-a-5156665.html",
+   "date": "Wed, 16 Dec 2026 15:58:40 +0700",
+   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/16/cu-m-a-1797393232-8366-1797393369.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=LhphjogxAzJ_Jrbt8n6zqA",
+   "source": "vnexpress",
+   "label": "VnExpress",
+   "icon": "📰"
+  },
+  {
+   "title": "Sàn thịt heo TPHCM đạt gần 32.000 giao dịch, tiếp tục thí điểm đến 2027",
+   "link": "https://dantri.com.vn/kinh-doanh/san-thit-heo-tphcm-dat-gan-32000-giao-dich-tiep-tuc-thi-diem-den-2027-20261216143902704.htm",
+   "date": "Wed, 16 Dec 2026 14:52:12 +0700",
+   "image": "https://cdnphoto.dantri.com.vn/BPcSMhZ7iRC7xMskdL8dmXBEoFc=/2026/12/16/2aoborjrd3404gu7ddkbnyn53yuf0mqy4vjdtio4-cropped-1797406500236.jpg",
+   "source": "dantri",
+   "label": "Báo Dân Trí",
+   "icon": "📰"
+  },
   {
    "title": "Cà Mau đặt mục tiêu xuất khẩu nông, thủy sản gần 4 tỷ USD",
    "link": "https://www.vietnamplus.vn/ca-mau-dat-muc-tieu-xuat-khau-nong-thuy-san-gan-4-ty-usd-post1154940.vnp",
@@ -39,8 +84,8 @@
    "icon": "📰"
   },
   {
-   "title": "Làm thịt vịt giao cho khách, phát hiện vàng trong mề hai con vịt",
-   "link": "https://tienphong.vn/lam-thit-vit-giao-cho-khach-phat-hien-vang-trong-me-hai-con-vit-post1903501.tpo",
+   "title": "Làm thịt vịt giao cho khách, phát hiện nhiều vàng ở trong mề",
+   "link": "https://tienphong.vn/lam-thit-vit-giao-cho-khach-phat-hien-nhieu-vang-o-trong-me-post1903501.tpo",
    "date": "Wed, 16 Dec 2026 11:25:16 +07:00",
    "image": "https://cdn.tienphong.vn/images/npgw0Za0K-Pnx2HPar60WTtl4hUiAhNAxWVxS_GWum1p9lR1K-IVkx44Ti-1nCzRg4JAt2qF297sWtEa3WjYn93Kyju26Qy1PLXTgeKTx-U/2aoborjqn4b1weyodsnfeiqmfumthochjfhfpnli-4293.jpg.avif",
    "source": "tienphong",
@@ -123,7 +168,7 @@
    "title": "Cá heo nặng hơn 200 kg trôi dạt vào bờ biển Phan Thiết",
    "link": "https://vnexpress.net/ca-heo-nang-hon-200-kg-troi-dat-vao-bo-bien-phan-thiet-5156468.html",
    "date": "Tue, 15 Dec 2026 17:19:46 +0700",
-   "image": "https://i1-vnexpress.vnecdn.net/2026/12/15/ca-heo-bien-phan-thiet-1797327-7750-4045-1797329400.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=uBYwCjsEwu774WxP9kH_iw",
+   "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/15/ca-heo-bien-phan-thiet-1797327-7750-4045-1797329400.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=uBYwCjsEwu774WxP9kH_iw",
    "source": "vnexpress",
    "label": "VnExpress",
    "icon": "📰"
@@ -135,15 +180,6 @@
    "image": "https://cdn.tienphong.vn/images/PsfG3AKp__A0U5QK_H6Z-x34wquHLCUCT7aq-CEGChd1V5D4ciVM9hTStLA-eoBa/volao-1.jpg.avif",
    "source": "tienphong",
    "label": "Báo Tiền Phong",
-   "icon": "📰"
-  },
-  {
-   "title": "Nguyên nhân khiến mụn trứng cá tái phát",
-   "link": "https://vnexpress.net/nguyen-nhan-khien-mun-trung-ca-tai-phat-5156338.html",
-   "date": "Tue, 15 Dec 2026 15:00:00 +0700",
-   "image": "https://i1-suckhoe.vnecdn.net/2026/12/15/1793672207567bec7bc6b0e981231c-8794-9167-1797318636.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=8bYKi5_WibtQ8vDKo80Z0w",
-   "source": "vnexpress",
-   "label": "VnExpress",
    "icon": "📰"
   },
   {
@@ -159,16 +195,7 @@
    "title": "'Thánh ăn' bó tay trước thử thách ăn cả con gà quay trong 30 giây",
    "link": "https://vnexpress.net/thanh-an-bo-tay-truoc-thu-thach-an-ca-con-ga-quay-trong-30-giay-5156246.html",
    "date": "Tue, 15 Dec 2026 10:37:08 +0700",
-   "image": "https://i1-suckhoe.vnecdn.net/2026/12/15/20261213003003-1797304216-3610-1797304828.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=vPS1BWLYNTE72sh7vlag1A",
-   "source": "vnexpress",
-   "label": "VnExpress",
-   "icon": "📰"
-  },
-  {
-   "title": "Viêm cơ tim cấp do cúm A",
-   "link": "https://vnexpress.net/viem-co-tim-cap-do-cum-a-5156107.html",
-   "date": "Tue, 15 Dec 2026 09:00:00 +0700",
-   "image": "https://i1-suckhoe.vnecdn.net/2026/12/14/o-ng-vie-n-1797246094-8470-1797246359.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=7bBoUlfREzvu-7Kka5Li0A",
+   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/15/20261213003003-1797304216-3610-1797304828.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=vPS1BWLYNTE72sh7vlag1A",
    "source": "vnexpress",
    "label": "VnExpress",
    "icon": "📰"
@@ -186,7 +213,7 @@
    "title": "Loạt resort hoang tàn dọc biển Kê Gà",
    "link": "https://vnexpress.net/loat-resort-hoang-tan-doc-bien-ke-ga-5155746.html",
    "date": "Tue, 15 Dec 2026 06:00:00 +0700",
-   "image": "https://i1-vnexpress.vnecdn.net/2026/12/15/Ke-Ga-1797307343.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=PlPaaojutHGhDaJzOMoG-A",
+   "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/15/Ke-Ga-1797307343.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=PlPaaojutHGhDaJzOMoG-A",
    "source": "vnexpress",
    "label": "VnExpress",
    "icon": "📰"
@@ -204,7 +231,7 @@
    "title": "Khỉ đuôi lợn tấn công bé trai 4 tuổi",
    "link": "https://vnexpress.net/khi-duoi-lon-tan-cong-be-trai-4-tuoi-5156096.html",
    "date": "Mon, 14 Dec 2026 17:46:06 +0700",
-   "image": "https://i1-vnexpress.vnecdn.net/2026/12/14/khi-duoi-lon-1797243702-3753-1797243752.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=5OFZXiK4eXRaMo73wlBXQg",
+   "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/14/khi-duoi-lon-1797243702-3753-1797243752.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=5OFZXiK4eXRaMo73wlBXQg",
    "source": "vnexpress",
    "label": "VnExpress",
    "icon": "📰"
@@ -286,15 +313,6 @@
    "link": "https://dantri.com.vn/suc-khoe/du-co-the-phong-ngua-ca-nuoc-van-ghi-nhan-60-nguoi-tu-vong-do-benh-dai-20261208202251838.htm",
    "date": "Fri, 11 Dec 2026 11:06:07 +0700",
    "image": "https://cdnphoto.dantri.com.vn/ZC12VexiYbjSBZjqNZu3mKImBBg=/2023/11/03/benhdai-crop-1698996963658.jpeg",
-   "source": "dantri",
-   "label": "Báo Dân Trí",
-   "icon": "📰"
-  },
-  {
-   "title": "Chủ động ứng phó khi cúm vào mùa cao điểm và gia tăng tại nhiều quốc gia",
-   "link": "https://dantri.com.vn/suc-khoe/chu-dong-ung-pho-khi-cum-vao-mua-cao-diem-va-gia-tang-tai-nhieu-quoc-gia-20261209183859903.htm",
-   "date": "Thu, 10 Dec 2026 08:00:00 +0700",
-   "image": "https://cdnphoto.dantri.com.vn/CZWhD9eLJCY0rajZzaFD14lC0Mw=/2026/12/10/shutterstock2443214025-1796868294837.jpg",
    "source": "dantri",
    "label": "Báo Dân Trí",
    "icon": "📰"
