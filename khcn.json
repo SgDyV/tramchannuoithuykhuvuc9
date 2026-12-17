@@ -1,9 +1,63 @@
 {
- "updated": "2026-12-17T13:33:59.437Z",
+ "updated": "2026-12-17T18:44:22.136Z",
  "category": "Khoa học công nghệ",
  "source": "https://channuoivietnam.com/portal-type-news/fca53d3b-2302-4166-abfb-c50364a14fa6",
  "count": 15,
  "items": [
+  {
+   "title": "Thành phần hóa học và hoạt tính kháng Escherichia coli phân lập từ gà bệnh của tinh dầu lá trầu không",
+   "link": "https://channuoivietnam.com/portal-news-detail/28676fc2-af26-4869-bb51-2f9b7bb51b88",
+   "date": "2026-12-18T00:00:00+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c9f287c4f-b7aa-4136-8a64-095bc8d17ade.png&v=8fd7b459-8d6a-406b-a6b2-61989948c46e",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
+  {
+   "title": "Nghiên cứu tác dụng ức chế invitro của cao khô dịch chiết dược liệu trên vi khuẩn Staphylococcus aureus, Streptococcus spp. và E.Coli phân lập từ dịch viêm tử cung chó và thử nghiệm điều trị",
+   "link": "https://channuoivietnam.com/portal-news-detail/481b8c5e-ca2e-430b-8db3-b9a56f1c799b",
+   "date": "2026-12-18T00:00:00+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c412760ed-513d-455b-9bea-03b1616d7f54.png&v=2b825639-5a3f-4b73-8f33-57c8ab8868c2",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
+  {
+   "title": "Tác dụng của xung ánh sáng đến giá trị cảm quan và hạn sử dụng của thịt heo",
+   "link": "https://channuoivietnam.com/portal-news-detail/6b01f174-84c0-4c81-b1cf-d4c3a9b3a538",
+   "date": "2026-12-18T00:00:00+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c83a4f250-9586-4a83-8e35-ec07c447ab63.png&v=87b150dc-461f-4e4e-9de4-168355b6ed46",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
+  {
+   "title": "Nghiên cứu các yếu tố ảnh hưởng đến hiệu suất tạo đạm amin của quá trình tự phân giải trùn Quế (Perionyx Excavatus)",
+   "link": "https://channuoivietnam.com/portal-news-detail/bdbaad29-9c15-44f8-8fd2-52d7198dfbe8",
+   "date": "2026-12-18T00:00:00+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c1f971356-543f-4ac7-a082-daacf7b1a6a3.png&v=7e5eefcd-7d72-4dd3-ab2d-448fe91dc807",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
+  {
+   "title": "Kỹ thuật nuôi chim công: Sinh học, sinh sản và phòng bệnh hiệu quả",
+   "link": "https://channuoivietnam.com/portal-news-detail/ecd47130-23ab-48fa-8223-9bcf5c31b277",
+   "date": "2026-12-18T00:00:00+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5cecd47130-23ab-48fa-8223-9bcf5c31b277edit.png&v=f97cf4db-451e-407f-a320-ff2c36ed79ab",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
+  {
+   "title": "Chiến lược dinh dưỡng cho giai đoạn vàng nhằm tăng hiệu quả kinh tế của chăn nuôi gia cầm",
+   "link": "https://channuoivietnam.com/portal-news-detail/fc2b020f-a5b4-40a0-bd03-19773465df60",
+   "date": "2026-12-18T00:00:00+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c7b7c1565-2a44-4fc5-ab4c-707664260551.png&v=76295eb8-85f9-44ec-9c76-be5ba3f2a99b",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
   {
    "title": "Hiệu lực một số loại vacxin cúm gia cầm sử dụng trên gà chống lại virus cúm A/H5N6 clade 2.3.4.4B",
    "link": "https://channuoivietnam.com/portal-news-detail/60766",
@@ -81,60 +135,6 @@
    "link": "https://channuoivietnam.com/portal-news-detail/43577ecd-4060-4960-a736-98ea905aeb4c",
    "date": "2026-12-17T00:00:00+07:00",
    "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c43577ecd-4060-4960-a736-98ea905aeb4cedit.png&v=a58b642f-39a7-4a2e-884d-d9c2bdd15dfb",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Nghiên cứu tác dụng diệt khuẩn invitro của dịch chiết cây mò hoa trắng trên vi khuẩn E.coli, Salmonella phân lập từ phân lợn con theo mẹ mắc bệnh viêm ruột tiêu chảy",
-   "link": "https://channuoivietnam.com/portal-news-detail/b52fac45-4204-475a-a580-5ac11b6d7f9f",
-   "date": "2026-12-17T00:00:00+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5ce827c24f-d68d-43d4-8ea4-d258fa13fc69.png&v=963b6a31-1e9c-41ff-a259-9cbae1dd989e",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Khám phá cơ chế thực vật sử dụng để thay đổi các thành phần dầu hạt",
-   "link": "https://channuoivietnam.com/portal-news-detail/d9b7235d-04ce-4098-9e69-62b9016425d3",
-   "date": "2026-12-17T00:00:00+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c045bd7a2-a9db-4925-a7e4-c5340f51a302.png&v=99ce2bc3-2a84-41e8-8d04-d763ffc19f64",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Khủng hoảng tiêu chảy sau cai sữa: Nhận diện và loại bỏ các yếu tố nguy hại trong thức ăn lợn con",
-   "link": "https://channuoivietnam.com/portal-news-detail/dbc41c3a-c73d-4705-8334-bcf6382e206c",
-   "date": "2026-12-17T00:00:00+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c31e3689d-1058-45cf-b116-9ab31d7be6a0.png&v=50b8105e-9d3a-4c68-882e-c469ae6805fb",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Nghiên cứu xây dựng phương pháp phát hiện nhanh vi khuẩn Salmonella spp. trên nền mẫu thịt bằng phương pháp Loop mediated isothermal amplification (Lamp)",
-   "link": "https://channuoivietnam.com/portal-news-detail/eb8455f7-aed1-4312-8006-8d10632908cd",
-   "date": "2026-12-17T00:00:00+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c79daf817-dca2-4721-8c17-6d6dca128828.png&v=60cb0fe5-e3c3-4a38-85ea-281af7f27c56",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Tìm hiểu sâu hơn về sức mạnh của axit hữu cơ trong thức ăn cho lợn",
-   "link": "https://channuoivietnam.com/portal-news-detail/60761",
-   "date": "2026-12-16T17:30:33+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c60761edit.png&v=289b628a-b12a-4d92-9f01-6791bb7210c0",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Sử dụng axit béo chuỗi trung bình (MCFA) trong khẩu phần ăn cho heo",
-   "link": "https://channuoivietnam.com/portal-news-detail/33508",
-   "date": "2026-12-16T16:00:53+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=data_old%2f2018%2f01%2fKH.-Acid-beo.png",
    "source": "khcn",
    "label": "KH–CN · Chăn nuôi VN",
    "icon": "🔬"
