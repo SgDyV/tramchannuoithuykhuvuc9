@@ -1,9 +1,63 @@
 {
- "updated": "2026-12-18T14:10:43.704Z",
+ "updated": "2026-12-18T19:06:06.514Z",
  "category": "Khoa học công nghệ",
  "source": "https://channuoivietnam.com/portal-type-news/fca53d3b-2302-4166-abfb-c50364a14fa6",
  "count": 15,
  "items": [
+  {
+   "title": "Ảnh hưởng của dung môi và thời gian kết tủa đến hiệu quả tinh sạch sơ bộ enzyme protease trích ly từ thịt đầu tôm",
+   "link": "https://channuoivietnam.com/portal-news-detail/5aca7ef2-5437-4e3a-8ba3-b5940897e53d",
+   "date": "2026-12-19T00:00:00+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5ccff5327d-4315-4d4d-a0ff-1b5050860f21.png&v=176e100b-c9ae-42cc-8c33-3b13b354d5fc",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
+  {
+   "title": "Hướng dẫn lấy mẫu Swab bề mặt trong chăn nuôi gia cầm",
+   "link": "https://channuoivietnam.com/portal-news-detail/7ad2693e-7646-4c95-ba57-88e4f8729969",
+   "date": "2026-12-19T00:00:00+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c7ad2693e-7646-4c95-ba57-88e4f8729969edit.png&v=a0fb08e7-ccf5-48d3-a3a2-11672707d27f",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
+  {
+   "title": "Quy trình sản xuất dịch thủy phân trùn Quế và hiệu quả của dịch thủy phân trùn Quế đến tốc độ tăng khối lượng gà Ác nuôi thương phẩm",
+   "link": "https://channuoivietnam.com/portal-news-detail/823b9194-7c6c-4c87-bfd0-2da363cfee7a",
+   "date": "2026-12-19T00:00:00+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5ce8249a0b-e87b-4cd0-af9f-2a0d7ab4fbcf.png&v=fe1232ae-c5a9-4e2c-b89d-4e8c0d8d630d",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
+  {
+   "title": "Bệnh Marek trên gà: Thách thức lớn trong chăn nuôi gia cầm",
+   "link": "https://channuoivietnam.com/portal-news-detail/dfced694-43e9-484d-a987-35f85c84ecbe",
+   "date": "2026-12-19T00:00:00+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5cdfced694-43e9-484d-a987-35f85c84ecbeedit.png&v=b3bac581-f420-4e38-8195-8616aaffab5a",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
+  {
+   "title": "Nghiên cứu xác định kiểu hình và kiểu gen kháng kháng sinh của vi khuẩn Escherichia coli và Klebsiella pneumoniae kháng carbapenem phân lập từ chất thải vật nuôi",
+   "link": "https://channuoivietnam.com/portal-news-detail/f9866a2a-b703-4b08-abb4-1a44e48ebe4b",
+   "date": "2026-12-19T00:00:00+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c25629332-d99b-491f-8a06-6dba97798b80.png&v=333f4ab5-eb77-4139-9af2-1839d6aa7ee1",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
+  {
+   "title": "Bệnh xuất huyết thỏ (Rabbit haemorrhagic disease – RHD)",
+   "link": "https://channuoivietnam.com/portal-news-detail/fa65664b-e8e9-4141-98b9-ab3bbeb9ba0c",
+   "date": "2026-12-19T00:00:00+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c6fa0949b-18f6-4edf-8dfa-55587a090ace.png&v=f1334452-fa90-4be3-bf2d-6e12721a1d1b",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
   {
    "title": "Khả năng tiêu hoá tinh bột ở động vật và lợi ích của amylase",
    "link": "https://channuoivietnam.com/portal-news-detail/60769",
@@ -81,60 +135,6 @@
    "link": "https://channuoivietnam.com/portal-news-detail/481b8c5e-ca2e-430b-8db3-b9a56f1c799b",
    "date": "2026-12-18T00:00:00+07:00",
    "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c412760ed-513d-455b-9bea-03b1616d7f54.png&v=2b825639-5a3f-4b73-8f33-57c8ab8868c2",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Tác dụng của xung ánh sáng đến giá trị cảm quan và hạn sử dụng của thịt heo",
-   "link": "https://channuoivietnam.com/portal-news-detail/6b01f174-84c0-4c81-b1cf-d4c3a9b3a538",
-   "date": "2026-12-18T00:00:00+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c83a4f250-9586-4a83-8e35-ec07c447ab63.png&v=87b150dc-461f-4e4e-9de4-168355b6ed46",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Nghiên cứu các yếu tố ảnh hưởng đến hiệu suất tạo đạm amin của quá trình tự phân giải trùn Quế (Perionyx Excavatus)",
-   "link": "https://channuoivietnam.com/portal-news-detail/bdbaad29-9c15-44f8-8fd2-52d7198dfbe8",
-   "date": "2026-12-18T00:00:00+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c1f971356-543f-4ac7-a082-daacf7b1a6a3.png&v=7e5eefcd-7d72-4dd3-ab2d-448fe91dc807",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Kỹ thuật nuôi chim công: Sinh học, sinh sản và phòng bệnh hiệu quả",
-   "link": "https://channuoivietnam.com/portal-news-detail/ecd47130-23ab-48fa-8223-9bcf5c31b277",
-   "date": "2026-12-18T00:00:00+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5cecd47130-23ab-48fa-8223-9bcf5c31b277edit.png&v=f97cf4db-451e-407f-a320-ff2c36ed79ab",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Chiến lược dinh dưỡng cho giai đoạn vàng nhằm tăng hiệu quả kinh tế của chăn nuôi gia cầm",
-   "link": "https://channuoivietnam.com/portal-news-detail/fc2b020f-a5b4-40a0-bd03-19773465df60",
-   "date": "2026-12-18T00:00:00+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c7b7c1565-2a44-4fc5-ab4c-707664260551.png&v=76295eb8-85f9-44ec-9c76-be5ba3f2a99b",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Hiệu lực một số loại vacxin cúm gia cầm sử dụng trên gà chống lại virus cúm A/H5N6 clade 2.3.4.4B",
-   "link": "https://channuoivietnam.com/portal-news-detail/60766",
-   "date": "2026-12-17T17:30:24+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c60766edit.png&v=df5f3ad7-ee9e-472f-82a6-f256d559589b",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Chất lượng tinh dịch và các yếu tố ảnh hưởng đến chất lượng tinh dịch gà Đông Tảo",
-   "link": "https://channuoivietnam.com/portal-news-detail/55180",
-   "date": "2026-12-17T16:05:38+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=data_old%2f2022%2f07%2fUnknown-11.jpeg",
    "source": "khcn",
    "label": "KH–CN · Chăn nuôi VN",
    "icon": "🔬"
