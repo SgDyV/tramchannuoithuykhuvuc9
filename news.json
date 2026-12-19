@@ -1,7 +1,25 @@
 {
- "updated": "2026-12-19T07:08:35.964Z",
- "count": 29,
+ "updated": "2026-12-19T13:25:41.680Z",
+ "count": 31,
  "items": [
+  {
+   "title": "Suy đa tạng sau bữa tất niên với lẩu lòng lợn",
+   "link": "https://vnexpress.net/suy-da-tang-sau-bua-tat-nien-voi-lau-long-lon-5157592.html",
+   "date": "Sat, 19 Dec 2026 18:00:00 +0700",
+   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/18/buoc-1797571411-8691-1797571437.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=iVG-mmMIYxFTEX2-mAgUSw",
+   "source": "vnexpress",
+   "label": "VnExpress",
+   "icon": "📰"
+  },
+  {
+   "title": "Mặt trái của thực phẩm có nguồn gốc thực vật",
+   "link": "https://znews.vn/mat-trai-cua-thuc-pham-co-nguon-goc-thuc-vat-post1703782.html",
+   "date": "Sat, 19 Dec 2026 15:02:52 +0700",
+   "image": "https://photo.znews.vn/w660/Uploaded/sgorvz/2026_12_16/San_pham_co_nguon_goc_thuc_vat.jpg",
+   "source": "znews",
+   "label": "ZNews",
+   "icon": "📰"
+  },
   {
    "title": "Nuôi biển công nghiệp mở rộng dư địa tăng trưởng cho ngành thủy sản Việt Nam",
    "link": "https://www.vietnamplus.vn/nuoi-bien-cong-nghiep-mo-rong-du-dia-tang-truong-cho-nganh-thuy-san-viet-nam-post1155582.vnp",
@@ -57,6 +75,15 @@
    "icon": "📰"
   },
   {
+   "title": "Xe chở heo dính chất cấm đổi giờ di chuyển, thay địa điểm để né kiểm tra",
+   "link": "https://vnexpress.net/xe-cho-heo-dinh-chat-cam-doi-gio-di-chuyen-thay-dia-diem-de-ne-kiem-tra-5157641.html",
+   "date": "Fri, 18 Dec 2026 15:52:18 +0700",
+   "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/18/xe-tai-cho-heo-jpeg-1797579154-3068-1797579181.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=pB28BobEWHzLiHzCzT2PtA",
+   "source": "vnexpress",
+   "label": "VnExpress",
+   "icon": "📰"
+  },
+  {
    "title": "Ăn lẩu lòng lợn, người đàn ông Bắc Ninh nguy kịch, da chi chít vân tím",
    "link": "https://dantri.com.vn/suc-khoe/an-lau-long-lon-nguoi-dan-ong-bac-ninh-nguy-kich-da-chi-chit-van-tim-20261218143604770.htm",
    "date": "Fri, 18 Dec 2026 14:40:08 +0700",
@@ -99,15 +126,6 @@
    "image": "https://cdnphoto.dantri.com.vn/HTx_PbhEeUdxHYzcgVqN32QCmjQ=/2026/12/17/nao-mo-cau-1-edited-1792477118854-1797518146775.jpg",
    "source": "dantri",
    "label": "Báo Dân Trí",
-   "icon": "📰"
-  },
-  {
-   "title": "Gần Tết, bác sĩ khuyên bổ sung những thực phẩm quen thuộc này",
-   "link": "https://znews.vn/gan-tet-bac-si-khuyen-bo-sung-nhung-thuc-pham-quen-thuoc-nay-post1703405.html",
-   "date": "Thu, 17 Dec 2026 15:01:55 +0700",
-   "image": "https://photo.znews.vn/w660/Uploaded/gtnvzv/2026_12_14/mon_an.jpg",
-   "source": "znews",
-   "label": "ZNews",
    "icon": "📰"
   },
   {
