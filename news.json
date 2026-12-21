@@ -1,7 +1,70 @@
 {
- "updated": "2026-12-21T07:27:43.883Z",
- "count": 32,
+ "updated": "2026-12-21T17:01:07.862Z",
+ "count": 35,
  "items": [
+  {
+   "title": "Tuyên Quang báo cáo Bộ Nông nghiệp và Môi trường kết quả xác minh thông tin trên Báo Tiền Phong",
+   "link": "https://tienphong.vn/tuyen-quang-bao-cao-bo-nong-nghiep-va-moi-truong-ket-qua-xac-minh-thong-tin-tren-bao-tien-phong-post1904966.tpo",
+   "date": "Mon, 21 Dec 2026 19:44:32 +07:00",
+   "image": "https://cdn.tienphong.vn/images/nsgp9dvlAamgUjJTw8t8VZhTv1KO7uX0HTzc5VxhMFMNQqmfuqWlDoNqtJketlb-c_UjHqR5m135oRxUthF2Q0TIoGJU1J8BAeDTlNi7Ngq-HfjsrzwOud5mFota5RRkcaIeWCjmu26VohdkL2nK3GaB1eqFMcbJt2MiFw26Bko/1797838141712-7119902220198826151-7119902220198826151-6e9b22986b402c12e7e24dbfb3e6b39b.jpg.avif",
+   "source": "tienphong",
+   "label": "Báo Tiền Phong",
+   "icon": "📰"
+  },
+  {
+   "title": "Người dân vùng cao Thái Nguyên chống rét cho cây trồng, vật nuôi",
+   "link": "https://tienphong.vn/nguoi-dan-vung-cao-thai-nguyen-chong-ret-cho-cay-trong-vat-nuoi-post1905018.tpo",
+   "date": "Mon, 21 Dec 2026 17:39:36 +07:00",
+   "image": "https://cdn.tienphong.vn/images/ySIuv1LhLO65mPrbXhOpriL84Z5s_13Y9wAY4qcrJn4FUp__uqHY-DODIIz40jJI/tp-file.jpg.avif",
+   "source": "tienphong",
+   "label": "Báo Tiền Phong",
+   "icon": "📰"
+  },
+  {
+   "title": "Ăn trứng thời điểm nào tốt cho sức khỏe?",
+   "link": "https://vnexpress.net/an-trung-thoi-diem-nao-tot-cho-suc-khoe-5158256.html",
+   "date": "Mon, 21 Dec 2026 17:00:00 +0700",
+   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/21/tru-ng-1797814709-5358-1797815351.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=TWToBDyYq4Aol6ERQ6KpxQ",
+   "source": "vnexpress",
+   "label": "VnExpress",
+   "icon": "📰"
+  },
+  {
+   "title": "Cách chọn thực phẩm an toàn, lành mạnh cho cuối năm và cận Tết",
+   "link": "https://znews.vn/cach-chon-thuc-pham-an-toan-lanh-manh-cho-cuoi-nam-va-can-tet-post1704535.html",
+   "date": "Mon, 21 Dec 2026 16:30:50 +0700",
+   "image": "https://photo.znews.vn/w660/Uploaded/uqvpkpic/2026_12_19/cho_tet.jpg",
+   "source": "znews",
+   "label": "ZNews",
+   "icon": "📰"
+  },
+  {
+   "title": "Thịt gà có chứa Omega-3: Thêm lựa chọn cho bữa ăn hằng ngày",
+   "link": "https://dantri.com.vn/kinh-doanh/thit-ga-co-chua-omega-3-them-lua-chon-cho-bua-an-hang-ngay-20261221154539750.htm",
+   "date": "Mon, 21 Dec 2026 15:51:52 +0700",
+   "image": "https://cdnphoto.dantri.com.vn/HZRkLWJ6wnl1GcJzo6dfInCGs7Y=/2026/12/21/img0694-1797842122428.jpeg",
+   "source": "dantri",
+   "label": "Báo Dân Trí",
+   "icon": "📰"
+  },
+  {
+   "title": "Người cao tuổi 'nâng cấp' vaccine cúm dịp cuối năm",
+   "link": "https://vnexpress.net/nguoi-cao-tuoi-nang-cap-vaccine-cum-dip-cuoi-nam-5158474.html",
+   "date": "Mon, 21 Dec 2026 14:15:00 +0700",
+   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/21/ba-n-sao-cu-a-dscf91430ok-1797-4977-3837-1797836706.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=P76raQnsIpbYepb_IkWyig",
+   "source": "vnexpress",
+   "label": "VnExpress",
+   "icon": "📰"
+  },
+  {
+   "title": "Thịt, trứng chiên lá lốt - món ăn dân dã bổ dưỡng",
+   "link": "https://vnexpress.net/thit-trung-chien-la-lot-mon-an-dan-da-bo-duong-5158303.html",
+   "date": "Mon, 21 Dec 2026 14:12:40 +0700",
+   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/21/buoc-1797820179-2284-1797823032.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=-4T2SEoAC7KfEErgfzOzNw",
+   "source": "vnexpress",
+   "label": "VnExpress",
+   "icon": "📰"
+  },
   {
    "title": "Hạch xuất hiện ở nách bé gái sau tiêm vaccine lao",
    "link": "https://vnexpress.net/hach-xuat-hien-o-nach-be-gai-sau-tiem-vaccine-lao-5158327.html",
@@ -66,15 +129,6 @@
    "icon": "📰"
   },
   {
-   "title": "Độc lạ Gia Lai: Cây thông Giáng sinh cao 6m làm từ hơn 3.600 vỏ mì tôm",
-   "link": "https://tienphong.vn/doc-la-gia-lai-cay-thong-giang-sinh-cao-6m-lam-tu-hon-3600-vo-mi-tom-post1904637.tpo",
-   "date": "Sun, 20 Dec 2026 11:38:06 +07:00",
-   "image": "https://cdn.tienphong.vn/images/dofthXGlPjhdA5PzBM7-4quMzYlGLeEh7f9p9Jdy3PgwyybnbwhrITF1F1FDU58X/t1.jpg.avif",
-   "source": "tienphong",
-   "label": "Báo Tiền Phong",
-   "icon": "📰"
-  },
-  {
    "title": "Thực phẩm có khả năng nhận diện tế bào ung thư",
    "link": "https://znews.vn/thuc-pham-co-kha-nang-nhan-dien-te-bao-ung-thu-post1703517.html",
    "date": "Sun, 20 Dec 2026 10:00:33 +0700",
@@ -84,39 +138,12 @@
    "icon": "📰"
   },
   {
-   "title": "Bác sĩ chỉ ra lý do khiến người cao tuổi dễ mắc cúm nặng",
-   "link": "https://vnexpress.net/bac-si-chi-ra-ly-do-khien-nguoi-cao-tuoi-de-mac-cum-nang-5157955.html",
-   "date": "Sun, 20 Dec 2026 08:00:00 +0700",
-   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/19/image001-1797664895-3214-1797665064.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=fmZ3G904-wJZKTnxWcYoOg",
-   "source": "vnexpress",
-   "label": "VnExpress",
-   "icon": "📰"
-  },
-  {
    "title": "5 thực phẩm nên ăn khi acid uric tăng",
    "link": "https://vnexpress.net/5-thuc-pham-nen-an-khi-acid-uric-tang-5157632.html",
    "date": "Sun, 20 Dec 2026 02:00:00 +0700",
    "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/18/sua-chua2-1797577840.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=z_8MgPArfBYWhBlkCYqe8w",
    "source": "vnexpress",
    "label": "VnExpress",
-   "icon": "📰"
-  },
-  {
-   "title": "Suy đa tạng sau bữa tất niên với lẩu lòng lợn",
-   "link": "https://vnexpress.net/suy-da-tang-sau-bua-tat-nien-voi-lau-long-lon-5157592.html",
-   "date": "Sat, 19 Dec 2026 18:00:00 +0700",
-   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/18/buoc-1797571411-8691-1797571437.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=iVG-mmMIYxFTEX2-mAgUSw",
-   "source": "vnexpress",
-   "label": "VnExpress",
-   "icon": "📰"
-  },
-  {
-   "title": "Mặt trái của thực phẩm có nguồn gốc thực vật",
-   "link": "https://znews.vn/mat-trai-cua-thuc-pham-co-nguon-goc-thuc-vat-post1703782.html",
-   "date": "Sat, 19 Dec 2026 15:02:52 +0700",
-   "image": "https://photo.znews.vn/w660/Uploaded/sgorvz/2026_12_16/San_pham_co_nguon_goc_thuc_vat.jpg",
-   "source": "znews",
-   "label": "ZNews",
    "icon": "📰"
   },
   {
