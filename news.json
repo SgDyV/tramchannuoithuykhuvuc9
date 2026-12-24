@@ -1,7 +1,70 @@
 {
- "updated": "2026-12-24T02:57:31.819Z",
+ "updated": "2026-12-24T09:44:06.379Z",
  "count": 40,
  "items": [
+  {
+   "title": "Sàn giao dịch thịt lợn Thành phố Hồ Chí Minh đạt gần 32.000 đơn vị sản phẩm",
+   "link": "https://www.vietnamplus.vn/san-giao-dich-thit-lon-thanh-pho-ho-chi-minh-dat-gan-32000-don-vi-san-pham-post1156535.vnp",
+   "date": "Thu, 24 Dec 2026 13:27:03 +07:00",
+   "image": "https://media.vietnamplus.vn/images/b95yHB_NxrPTOEbQKu5OFZka32ArHcNIqA13_QIOJ2eCzh8JfO8lVMD98JHz4Dhq/ttxvn_thit-lon.jpg.avif",
+   "source": "vietnamplus",
+   "label": "VietnamPlus (TTXVN)",
+   "icon": "📰"
+  },
+  {
+   "title": "Phát hiện 6 tấn heo trong cơ sở giết mổ trái phép lúc rạng sáng ở TP. Hồ Chí Minh",
+   "link": "https://chicuccntyhcm.gov.vn/new/2026/12/24/Phat-hien-6-tan-heo-trong-co-so-giet-mo-trai-phep-luc-rang-sang-o-TP-Ho-Chi-Minh.aspx",
+   "date": "Thu, 24 Dec 2026 13:08:00 +0700",
+   "image": "https://chicuccntyhcm.gov.vn/image.axd?picture=2026%2f12%2fPhatHien6TanHeo1.jpg",
+   "source": "chicuccntyhcm",
+   "label": "Chi cục CNTY HCM",
+   "icon": "🏥"
+  },
+  {
+   "title": "WHO thông báo tin tốt cho người đã tiêm vaccine Covid-19",
+   "link": "https://znews.vn/who-thong-bao-tin-tot-cho-nguoi-da-tiem-vaccine-covid-19-post1705576.html",
+   "date": "Thu, 24 Dec 2026 11:21:24 +0700",
+   "image": "https://photo.znews.vn/w660/Uploaded/sgorvz/2026_12_24/Tiem_vaccine_Covid_19.jpg",
+   "source": "znews",
+   "label": "ZNews",
+   "icon": "📰"
+  },
+  {
+   "title": "Hai người phát bệnh dại tử vong sau hai tháng bị chó cắn",
+   "link": "https://vnexpress.net/nguoi-dan-ong-o-tp-hcm-tu-vong-sau-hai-thang-bi-cho-nha-can-5159596.html",
+   "date": "Thu, 24 Dec 2026 10:50:16 +0700",
+   "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/24/cho-tha-rong-gay-benh-dai-tp-h-1930-3815-1798080245.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=l-p77CMbTqQPDU_Nkg-J8Q",
+   "source": "vnexpress",
+   "label": "VnExpress",
+   "icon": "📰"
+  },
+  {
+   "title": "Bé trai 9 tuổi tử vong do bệnh dại",
+   "link": "https://dantri.com.vn/suc-khoe/be-trai-9-tuoi-tu-vong-do-benh-dai-20261224093348412.htm",
+   "date": "Thu, 24 Dec 2026 10:46:12 +0700",
+   "image": "https://cdnphoto.dantri.com.vn/W4GKx-IoHamTjYo5ztEojwTClH0=/2026/04/09/tiemctv-cropped-1775715771834.jpg",
+   "source": "dantri",
+   "label": "Báo Dân Trí",
+   "icon": "📰"
+  },
+  {
+   "title": "Cúm mùa gia tăng, dấu hiệu nào cần đến viện?",
+   "link": "https://dantri.com.vn/suc-khoe/cum-mua-gia-tang-dau-hieu-nao-can-den-vien-20261223145111461.htm",
+   "date": "Thu, 24 Dec 2026 10:44:53 +0700",
+   "image": "https://cdnphoto.dantri.com.vn/4LOMV60hriVGqOwa91_0geERpWs=/2026/10/20/benhcum-edited-1792503139116.jpg",
+   "source": "dantri",
+   "label": "Báo Dân Trí",
+   "icon": "📰"
+  },
+  {
+   "title": "Phẫu thuật khối u buồng trứng khổng lồ, h&uacute;t hơn 10 l&iacute;t dịch",
+   "link": "https://thanhnien.vn/phau-thuat-khoi-u-buong-trung-khong-lo-hut-hon-10-lit-dich-185261224101205714.htm",
+   "date": "Thu, 24 Dec 26 10:30:00 +0700",
+   "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/24/179807978030746934465029827876524693446502982787652cec81c860ecc6398be1fe9c4bb41c9de-1798081681425853971687-0-0-1519-2430-crop-17980817878061995905782.jpg",
+   "source": "thanhnien",
+   "label": "Báo Thanh Niên",
+   "icon": "📰"
+  },
   {
    "title": "Vaccine phối hợp, lá chắn bảo vệ giai đoạn đầu đời của trẻ",
    "link": "https://dantri.com.vn/suc-khoe/vaccine-phoi-hop-la-chan-bao-ve-giai-doan-dau-doi-cua-tre-20261223095959356.htm",
@@ -66,15 +129,6 @@
    "icon": "📰"
   },
   {
-   "title": "An Giang xây dựng thương hiệu tôm sạch, tôm xanh phục vụ xuất khẩu",
-   "link": "https://www.vietnamplus.vn/an-giang-xay-dung-thuong-hieu-tom-sach-tom-xanh-phuc-vu-xuat-khau-post1156381.vnp",
-   "date": "Wed, 23 Dec 2026 16:25:31 +07:00",
-   "image": "https://media.vietnamplus.vn/images/vxiYmHJFY17ceGXBkpz0XzawAungvGqr4RQpXcxHddD8_2h7qxyBGq1Va-2qCemskOx6e9N7pZHsoRlwH8Y0N1EyY73_ohZfN2Mqn-JoxOWo41q8h2J2xw5is1QSv5-mZvRezqpnOuHt0qZi8SFGGg/vna-potal-gia-ban-giam-nguoi-nuoi-tom-o-soc-trang-gap-kho-6815302-8593.jpg.avif",
-   "source": "vietnamplus",
-   "label": "VietnamPlus (TTXVN)",
-   "icon": "📰"
-  },
-  {
    "title": "Vô sinh do vợ buồng trứng đa nang, chồng tinh trùng yếu",
    "link": "https://vnexpress.net/vo-sinh-do-vo-buong-trung-da-nang-chong-tinh-trung-yeu-5159305.html",
    "date": "Wed, 23 Dec 2026 16:00:00 +0700",
@@ -99,33 +153,6 @@
    "image": "https://cdnphoto.dantri.com.vn/wUSSVFMZ-oKwWPn1dS3etaqUelU=/2026/12/23/so-nguoi-nghi-bi-ngo-doc-tang-len-gan-200-chu-tich-ha-tinh-chi-dao-khan-2-edited-1798003628166.jpg",
    "source": "dantri",
    "label": "Báo Dân Trí",
-   "icon": "📰"
-  },
-  {
-   "title": "Hai thiếu niên để lại thư xin lỗi sau khi vào quán cà phê trộm tiền, mì tôm",
-   "link": "https://tienphong.vn/hai-thieu-nien-de-lai-thu-xin-loi-sau-khi-vao-quan-ca-phe-trom-tien-mi-tom-post1905557.tpo",
-   "date": "Wed, 23 Dec 2026 14:15:58 +07:00",
-   "image": "https://cdn.tienphong.vn/images/7rigJUP8UzOm2Hj7Z3jG-1hkA37gQ9nc5qymSTO13ucIK2JtUujXtC1UmWKmODBLuW0fXlD6iAJ0mzWg0cF0UgTE6saxFGA0BiZZQt7dDsRmQRqOn-XpcFQKcVW_-BHr/933398543-2475147216356344-7497253750231121453-n-7662.jpg.avif",
-   "source": "tienphong",
-   "label": "Báo Tiền Phong",
-   "icon": "📰"
-  },
-  {
-   "title": "Sắp xếp bộ máy quản lý an toàn thực phẩm trên cả nước",
-   "link": "https://tienphong.vn/sap-xep-bo-may-quan-ly-an-toan-thuc-pham-tren-ca-nuoc-post1905593.tpo",
-   "date": "Wed, 23 Dec 2026 13:41:14 +07:00",
-   "image": "https://cdn.tienphong.vn/images/ZCwedOKZjWXJ6w_5XKrxSEIySwxHeqZGv1Rhv3mt0V31X01M8pHhDDgwPFyXO6Mr/attp.jpg.avif",
-   "source": "tienphong",
-   "label": "Báo Tiền Phong",
-   "icon": "📰"
-  },
-  {
-   "title": "Sau loạt bài trên Tiền Phong, UBND tỉnh Sơn La báo cáo gì với Bộ Nông nghiệp và Môi trường?",
-   "link": "https://tienphong.vn/sau-loat-bai-tren-tien-phong-ubnd-tinh-son-la-bao-cao-gi-voi-bo-nong-nghiep-va-moi-truong-post1905450.tpo",
-   "date": "Wed, 23 Dec 2026 11:11:21 +07:00",
-   "image": "https://cdn.tienphong.vn/images/nsgp9dvlAamgUjJTw8t8VR8hoUAbA_30OpHEbV_5vtikiS9izQCKbjG5nmIfckH_/img-6069.jpg.avif",
-   "source": "tienphong",
-   "label": "Báo Tiền Phong",
    "icon": "📰"
   },
   {
@@ -156,30 +183,12 @@
    "icon": "📰"
   },
   {
-   "title": "Cúm A khiến đường huyết bé gái tăng vọt",
-   "link": "https://vnexpress.net/cum-a-khien-duong-huyet-be-gai-tang-vot-5159098.html",
-   "date": "Wed, 23 Dec 2026 08:00:00 +0700",
-   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/23/image001-1797986917-1829-1797987249.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=tW6-_DAt5vNursQxvFL-9A",
-   "source": "vnexpress",
-   "label": "VnExpress",
-   "icon": "📰"
-  },
-  {
    "title": "Ăn thịt có làm tăng axit uric?",
    "link": "https://vnexpress.net/an-thit-co-lam-tang-axit-uric-5156142.html",
    "date": "Wed, 23 Dec 2026 00:04:00 +0700",
    "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/15/thi-t-bo-1797321341-5920-1797322891.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=qQaex5XT4o2AGG69gfo1aA",
    "source": "vnexpress",
    "label": "VnExpress",
-   "icon": "📰"
-  },
-  {
-   "title": "Độc lạ ở Lý Sơn: Nuôi tôm hùm, cá biển trên cạn để làm... cảnh",
-   "link": "https://tienphong.vn/doc-la-o-ly-son-nuoi-tom-hum-ca-bien-tren-can-de-lam-canh-post1905287.tpo",
-   "date": "Tue, 22 Dec 2026 15:26:59 +07:00",
-   "image": "https://cdn.tienphong.vn/images/rTfztJ2DNcpP8hPEVC5GQOrq9oLlhNaUi4mNDy_cc4ymRhQ2VvrxLbqBLa2sDkhnR05lG65IUkY75rEpG1M3UH3R13JZqPW8nfRLcGvj_YY/tp-c_2aoborky2vbgxgxkxwkxpcupwdw68cpotxwzh4iw.jpg.avif",
-   "source": "tienphong",
-   "label": "Báo Tiền Phong",
    "icon": "📰"
   },
   {
@@ -348,15 +357,6 @@
    "title": "Danh mục thủ tục hành chính thuộc thẩm quyền giải quyết của Chi cục Chăn nuôi và Thú y",
    "link": "https://chicuccntyhcm.gov.vn/new/2026/12/04/Danh-muc-thu-tuc-hanh-thuoc-tham-quyen-giai-quyet-cua-Chi-cuc-Chan-nuoi-va-Thu-y.aspx",
    "date": "Fri, 04 Dec 2026 08:40:00 +0700",
-   "image": "",
-   "source": "chicuccntyhcm",
-   "label": "Chi cục CNTY HCM",
-   "icon": "🏥"
-  },
-  {
-   "title": "Công chức, viên chức, người lao động Chi cục Chăn nuôi và Thú y Thành phố Hồ Chí Minh hưởng ứng ngày văn hóa Việt Nam",
-   "link": "https://chicuccntyhcm.gov.vn/new/2026/12/04/Cong-chuc-vien-chuc-nguoi-lao-dong-Chi-cuc-Chan-nuoi-va-Thu-y-Thanh-pho-Ho-Chi-Minh-huong-ung-ngay-van-hoa-Viet-Nam.aspx",
-   "date": "Fri, 04 Dec 2026 08:23:00 +0700",
    "image": "",
    "source": "chicuccntyhcm",
    "label": "Chi cục CNTY HCM",

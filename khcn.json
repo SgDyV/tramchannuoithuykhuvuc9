@@ -1,9 +1,54 @@
 {
- "updated": "2026-12-24T02:58:00.042Z",
+ "updated": "2026-12-24T09:44:34.912Z",
  "category": "Khoa học công nghệ",
  "source": "https://channuoivietnam.com/portal-type-news/fca53d3b-2302-4166-abfb-c50364a14fa6",
  "count": 15,
  "items": [
+  {
+   "title": "Axit tannic ngăn ngừa tiêu chảy sau cai sữa",
+   "link": "https://channuoivietnam.com/portal-news-detail/55136",
+   "date": "2026-12-24T16:05:18+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c55136edit.png&v=a044ff30-abb6-43af-bab5-6ec8304a4f17",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
+  {
+   "title": "Ảnh hưởng của đạm khẩu phần không được tiêu hóa đến sức khỏe của heo",
+   "link": "https://channuoivietnam.com/portal-news-detail/33609",
+   "date": "2026-12-24T16:00:45+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=data_old%2f2018%2f01%2fKH.-Thuc-an.jpg",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
+  {
+   "title": "Tăng thêm giá trị cho khẩu phần có lúa mạch",
+   "link": "https://channuoivietnam.com/portal-news-detail/35298",
+   "date": "2026-12-24T16:00:10+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=data_old%2f2018%2f07%2fKH.-Lua-mach.jpg",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
+  {
+   "title": "Tăng sức kháng bệnh cho vật nuôi với bio-glucan",
+   "link": "https://channuoivietnam.com/portal-news-detail/45210",
+   "date": "2026-12-24T15:59:27+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=data_old%2f2020%2f07%2fKH.-Beta-glucan.jpg",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
+  {
+   "title": "Đặc tính sinh miễn dịch của một số chủng Porcine Circovirus type 2 phân lập tại Việt Nam",
+   "link": "https://channuoivietnam.com/portal-news-detail/50233",
+   "date": "2026-12-24T15:59:05+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=data_old%2f2021%2f01%2fKH.-Lon-cs.jpg",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
   {
    "title": "Khảo sát khả năng sinh IAA của các chủng vi sinh vật phân hủy lông gà và ứng dụng dịch thủy phân lông gà làm chất kích thích sinh trưởng thực vật",
    "link": "https://channuoivietnam.com/portal-news-detail/11792947-554c-4841-9269-78eeaef75fc2",
@@ -90,51 +135,6 @@
    "link": "https://channuoivietnam.com/portal-news-detail/55131",
    "date": "2026-12-23T16:05:08+07:00",
    "image": "https://channuoivietnam.com/FileManager/Download/?filename=data_old%2f2022%2f07%2fUnknown-7.jpeg",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Công dụng chữa bệnh bất ngờ từ vỏ trứng gà",
-   "link": "https://channuoivietnam.com/portal-news-detail/33544",
-   "date": "2026-12-23T16:00:57+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=data_old%2f2018%2f01%2fKH.-vo-trung.jpg",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Sự khác biệt về khả năng tiêu hóa năng lượng giữa heo nái và heo nái tơ",
-   "link": "https://channuoivietnam.com/portal-news-detail/36172",
-   "date": "2026-12-23T16:00:48+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=data_old%2f2018%2f10%2fKH.-Heo-nai-to.jpg",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Đặc điểm ngoại hình và khả năng sinh trưởng của dê Cỏ, F1 (Bách Thảo x Cỏ) và con lai Boer x F1 (Bách Thảo x Cỏ)",
-   "link": "https://channuoivietnam.com/portal-news-detail/46976",
-   "date": "2026-12-23T15:59:09+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=data_old%2f2020%2f11%2fKH.-De-lai-Bach-Thao.jpg",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Tại sao gà đẻ nuôi nhốt trong lồng thường mệt mỏi, còi xương?",
-   "link": "https://channuoivietnam.com/portal-news-detail/45678",
-   "date": "2026-12-23T15:59:07+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=data_old%2f2020%2f07%2fKH.-coryza.jpg",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Tác động của khẩu phần ăn có bổ sung phụ gia đến hiệu suất, sức khỏe và lượng nước tiêu thụ trong điều kiện thời tiết nắng nóng",
-   "link": "https://channuoivietnam.com/portal-news-detail/1f202d60-d6eb-4c28-bdf9-967c7f613668",
-   "date": "2026-12-23T00:00:00+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c0bcfa165-8a17-41dc-bce4-b4859ad4c378.png&v=68f9c0c9-63e2-494d-9ea7-2f53bfe665ec",
    "source": "khcn",
    "label": "KH–CN · Chăn nuôi VN",
    "icon": "🔬"
