@@ -1,16 +1,24 @@
 {
- "updated": "2026-12-28T00:22:25.431Z",
+ "updated": "2026-12-28T07:04:18.095Z",
  "category": "Văn bản chung",
  "source": "https://channuoivietnam.com/portal-file/35a7576b-70e1-4fcd-844d-142049f7b9bc",
  "count": 12,
  "items": [
   {
-   "code": "88/2026/TT-BNNMT",
-   "title": "Quy định kỹ thuật, định mức kinh tế - kỹ thuật đo đạc, báo cáo giảm phát thải khí nhà kính và kiểm kê khí nhà kính lĩnh vực chăn nuôi.",
+   "code": "449/2026/NĐ-CP",
+   "title": "Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Quản lý ngoại thương về xuất xứ hàng hoá.",
+   "date": "2026-12-22T00:00:00+07:00",
+   "link": "https://channuoivietnam.com/portal-file/35a7576b-70e1-4fcd-844d-142049f7b9bc",
+   "pdf": "https://channuoivietnam.com/sys_file.ctr/downloadFile?id=b79c2eba-f132-4ae4-b8d7-7e627ff93a68&file_name=N%C4%90449.pdf",
+   "file": "NĐ449.pdf"
+  },
+  {
+   "code": "184/2026/VBHN-LQ-VPQH",
+   "title": "Luật Sở hữu trí tuệ.",
    "date": "2026-12-21T00:00:00+07:00",
    "link": "https://channuoivietnam.com/portal-file/35a7576b-70e1-4fcd-844d-142049f7b9bc",
-   "pdf": "https://channuoivietnam.com/sys_file.ctr/downloadFile?id=3ae71464-e1c0-4607-9012-31e708b8fda8&file_name=TT88.pdf",
-   "file": "TT88.pdf"
+   "pdf": "https://channuoivietnam.com/sys_file.ctr/downloadFile?id=dd1d9739-5390-4bfd-a338-97f055ebd632&file_name=VBHN184.%20Lu%E1%BA%ADt%20SHTT.pdf",
+   "file": "VBHN184. Luật SHTT.pdf"
   },
   {
    "code": "89/2026/TT-BNNMT",
@@ -29,20 +37,12 @@
    "file": "TT87.zip"
   },
   {
-   "code": "184/2026/VBHN-LQ-VPQH",
-   "title": "Luật Sở hữu trí tuệ.",
+   "code": "88/2026/TT-BNNMT",
+   "title": "Quy định kỹ thuật, định mức kinh tế - kỹ thuật đo đạc, báo cáo giảm phát thải khí nhà kính và kiểm kê khí nhà kính lĩnh vực chăn nuôi.",
    "date": "2026-12-21T00:00:00+07:00",
    "link": "https://channuoivietnam.com/portal-file/35a7576b-70e1-4fcd-844d-142049f7b9bc",
-   "pdf": "https://channuoivietnam.com/sys_file.ctr/downloadFile?id=dd1d9739-5390-4bfd-a338-97f055ebd632&file_name=VBHN184.%20Lu%E1%BA%ADt%20SHTT.pdf",
-   "file": "VBHN184. Luật SHTT.pdf"
-  },
-  {
-   "code": "83/2026/TT-BNNMT",
-   "title": "Quy định về hoạt động chăn nuôi và sản phẩm xử lý chất thải chăn nuôi.",
-   "date": "2026-12-18T00:00:00+07:00",
-   "link": "https://channuoivietnam.com/portal-file/35a7576b-70e1-4fcd-844d-142049f7b9bc",
-   "pdf": "https://channuoivietnam.com/sys_file.ctr/downloadFile?id=f04d8b08-1234-409b-89e1-89b0030edd68&file_name=TT83.pdf",
-   "file": "TT83.pdf"
+   "pdf": "https://channuoivietnam.com/sys_file.ctr/downloadFile?id=3ae71464-e1c0-4607-9012-31e708b8fda8&file_name=TT88.pdf",
+   "file": "TT88.pdf"
   },
   {
    "code": "86/2026/TT-BNNMT",
@@ -69,6 +69,14 @@
    "file": "TT84.pdf"
   },
   {
+   "code": "83/2026/TT-BNNMT",
+   "title": "Quy định về hoạt động chăn nuôi và sản phẩm xử lý chất thải chăn nuôi.",
+   "date": "2026-12-18T00:00:00+07:00",
+   "link": "https://channuoivietnam.com/portal-file/35a7576b-70e1-4fcd-844d-142049f7b9bc",
+   "pdf": "https://channuoivietnam.com/sys_file.ctr/downloadFile?id=f04d8b08-1234-409b-89e1-89b0030edd68&file_name=TT83.pdf",
+   "file": "TT83.pdf"
+  },
+  {
    "code": "181/2026/VBHN-LQ-VPQH",
    "title": "Luật Bảo vệ môi trường.",
    "date": "2026-12-17T00:00:00+07:00",
@@ -91,14 +99,6 @@
    "link": "https://channuoivietnam.com/portal-file/35a7576b-70e1-4fcd-844d-142049f7b9bc",
    "pdf": "https://channuoivietnam.com/sys_file.ctr/downloadFile?id=b8404373-73cc-4f5e-840c-5c581017dd34&file_name=N%C4%90439.pdf",
    "file": "NĐ439.pdf"
-  },
-  {
-   "code": "177/2026/TT-BTC",
-   "title": "Sửa đổi, bổ sung một số điều của một số Thông tư và bãi bỏ một số Thông tư của Bộ trưởng Bộ Tài chính quy định về phí, lệ phí.",
-   "date": "2026-12-10T00:00:00+07:00",
-   "link": "https://channuoivietnam.com/portal-file/35a7576b-70e1-4fcd-844d-142049f7b9bc",
-   "pdf": "https://channuoivietnam.com/sys_file.ctr/downloadFile?id=bbace542-11ef-435d-8d10-1e3517c220e8&file_name=TT177.pdf",
-   "file": "TT177.pdf"
   }
  ]
 }
