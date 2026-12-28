@@ -1,7 +1,34 @@
 {
- "updated": "2026-12-28T07:03:57.174Z",
- "count": 43,
+ "updated": "2026-12-28T17:58:26.186Z",
+ "count": 37,
  "items": [
+  {
+   "title": "Điều gì xảy ra với trái tim khi thường xuyên ăn yến mạch?",
+   "link": "https://vnexpress.net/dieu-gi-xay-ra-voi-trai-tim-khi-thuong-xuyen-an-yen-mach-5160840.html",
+   "date": "Mon, 28 Dec 2026 19:00:00 +0700",
+   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/28/ye-n-ma-ch-ly-nguye-n-17984201-7829-3238-1798420642.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=5HecsV4Ukr_Ocre-DXYYhA",
+   "source": "vnexpress",
+   "label": "VnExpress",
+   "icon": "📰"
+  },
+  {
+   "title": "Các ngân hàng tìm cách thu hồi khoản nợ 1.000 tỷ của trứng gà Ba Huân",
+   "link": "https://vnexpress.net/cac-ngan-hang-tim-cach-thu-hoi-khoan-no-1-000-ty-cua-trung-ga-ba-huan-5160949.html",
+   "date": "Mon, 28 Dec 2026 14:43:21 +0700",
+   "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/28/bahuan1-1798432902-3759-1798433228.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=oPXazRfv1AU776ThLQvbvQ",
+   "source": "vnexpress",
+   "label": "VnExpress",
+   "icon": "📰"
+  },
+  {
+   "title": "Thai phụ mang khối u buồng trứng nặng 4 kg",
+   "link": "https://vnexpress.net/thai-phu-mang-khoi-u-buong-trung-nang-4-kg-5160848.html",
+   "date": "Mon, 28 Dec 2026 14:00:00 +0700",
+   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/28/image001-1798421430-3975-1798421444.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=_IxSdt7h9yuFN-j9bYDACA",
+   "source": "vnexpress",
+   "label": "VnExpress",
+   "icon": "📰"
+  },
   {
    "title": "Thanh tra Chính phủ phát hiện nhiều hạn chế trong quản lý vắc xin, tài chính và phòng bệnh tại 3 viện",
    "link": "https://tienphong.vn/thanh-tra-chinh-phu-phat-hien-nhieu-han-che-trong-quan-ly-vac-xin-tai-chinh-va-phong-benh-tai-3-vien-post1906988.tpo",
@@ -66,24 +93,6 @@
    "icon": "📰"
   },
   {
-   "title": "Hai thập kỷ tìm cách giúp vaccine phát huy hiệu quả ở trẻ nhỏ",
-   "link": "https://vnexpress.net/hai-thap-ky-tim-cach-giup-vaccine-phat-huy-hieu-qua-o-tre-nho-5159182.html",
-   "date": "Sun, 27 Dec 2026 09:00:00 +0700",
-   "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/23/vaccine1-1797996132-9548-1797996414.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=HhDaLAa2Lx0u7riQKEGQIw",
-   "source": "vnexpress",
-   "label": "VnExpress",
-   "icon": "📰"
-  },
-  {
-   "title": "Hợp tác Mekong-Lan Thương: Mở dư địa phát triển nông nghiệp bền vững",
-   "link": "https://www.vietnamplus.vn/hop-tac-mekong-lan-thuong-mo-du-dia-phat-trien-nong-nghiep-ben-vung-post1156702.vnp",
-   "date": "Sun, 27 Dec 2026 08:14:03 +07:00",
-   "image": "https://media.vietnamplus.vn/images/1KaLW9rkiYGdYmyjSsWzWzMEi-oneM8me65j7LqFNV42qVrb4vXGheQf-VoxlzXB1LE9o_NzcsgaygPSm2OBtoJxg-nfu5qJ_jXAmEgyqncuoWHxiFxfvCt2xmcrcReS/ttxvn_potal-vong-doi-hat-lua-dong-bang-song-cuu-long-8790199.jpg.avif",
-   "source": "vietnamplus",
-   "label": "VietnamPlus (TTXVN)",
-   "icon": "📰"
-  },
-  {
    "title": "Không ai đăng ký mua lô cổ phần của Tổng Công ty Thủy sản Việt Nam",
    "link": "https://tienphong.vn/khong-ai-dang-ky-mua-lo-co-phan-cua-tong-cong-ty-thuy-san-viet-nam-post1902194.tpo",
    "date": "Sun, 27 Dec 2026 05:30:00 +07:00",
@@ -93,57 +102,12 @@
    "icon": "📰"
   },
   {
-   "title": "Trẻ nhỏ có nên uống sữa hạt thay sữa bò?",
-   "link": "https://znews.vn/tre-nho-co-nen-uong-sua-hat-thay-sua-bo-post1705912.html",
-   "date": "Sat, 26 Dec 2026 19:48:30 +0700",
-   "image": "https://photo.znews.vn/w660/Uploaded/gtnvzv/2026_12_25/sua_hat.jpg",
-   "source": "znews",
-   "label": "ZNews",
-   "icon": "📰"
-  },
-  {
-   "title": "Doanh nghiệp Israel đồng hành cùng Việt Nam phát triển nông nghiệp thông minh",
-   "link": "https://www.vietnamplus.vn/doanh-nghiep-israel-dong-hanh-cung-viet-nam-phat-trien-nong-nghiep-thong-minh-post1156907.vnp",
-   "date": "Sat, 26 Dec 2026 19:24:28 +07:00",
-   "image": "https://media.vietnamplus.vn/images/lFuaSJ54A9Yx0v5wBTS36Qf5-npaseytPrrQghq8dh1Q_oBrYW4Y0Y2keXbcZrQKHz7nvaUA9Y97921OD-lbOooqIuESYn06esl6ULre3FnmG1lj2JpBT6_lPDSEut7TE0ShHdYl57aMSAIuRJyBgd1Rt_7pK6XKA9j2mA-zFZywtzhKyxaUA9QJgZfESnM2/ttxvn_lam-dong-huong-toi-muc-tieu-chien-luoc-tro-thanh-trung-tam-san-xuat-hoa-hang-dau-khu-vuc-dong-nam-a-7286951.jpg.avif",
-   "source": "vietnamplus",
-   "label": "VietnamPlus (TTXVN)",
-   "icon": "📰"
-  },
-  {
    "title": "Trẻ nổi mề đay sau ăn tôm, chưa chắc đã bị dị ứng",
    "link": "https://dantri.com.vn/suc-khoe/tre-noi-me-day-sau-an-tom-chua-chac-da-bi-di-ung-20261225135651221.htm",
    "date": "Sat, 26 Dec 2026 17:25:42 +0700",
    "image": "https://cdnphoto.dantri.com.vn/fiyhMjM27mbXSwR1j8Xc-3qJgzE=/2026/12/25/tom-cropped-1798207491474.jpg",
    "source": "dantri",
    "label": "Báo Dân Trí",
-   "icon": "📰"
-  },
-  {
-   "title": "Xuất khẩu thủy sản Cần Thơ tăng mạnh, đóng góp hơn 2,4 tỷ USD",
-   "link": "https://www.vietnamplus.vn/xuat-khau-thuy-san-can-tho-tang-manh-dong-gop-hon-24-ty-usd-post1156896.vnp",
-   "date": "Sat, 26 Dec 2026 16:57:22 +07:00",
-   "image": "https://media.vietnamplus.vn/images/QcJaCVoYMCKXsPQ_Rprjc5btmmfrA3B6duHyz7dMOX9vaPT1E2BlhljcqqCcjLBn93Qj-3Dj8nJxSNfBic1tUF7UvpI3nvQhVS9_P_TR3vzSOB394S7W9WDq4RyTBOre8NNsrQSjGk15zOl9_Obehc21f-uQGuqGjlbopAI1anM/ttxvn_nganh-nuoi-trong-thuy-san-can-tho-tim-giai-phap-tang-truong-trong-nam-2027-2612.jpg.avif",
-   "source": "vietnamplus",
-   "label": "VietnamPlus (TTXVN)",
-   "icon": "📰"
-  },
-  {
-   "title": "Từ những đàn vịt giống đến niềm tin về cuộc sống tốt đẹp hơn của người dân nghèo",
-   "link": "https://tienphong.vn/tu-nhung-dan-vit-giong-den-niem-tin-ve-cuoc-song-tot-dep-hon-cua-nguoi-dan-ngheo-post1906361.tpo",
-   "date": "Sat, 26 Dec 2026 08:00:00 +07:00",
-   "image": "https://cdn.tienphong.vn/images/RNp65zNs098qZKWyBaZ90nodhNFtCoyu40JHroOfcVkDn6NMLzSIEF4xwhuDY3sj/word-htoro5-5570.jpg.avif",
-   "source": "tienphong",
-   "label": "Báo Tiền Phong",
-   "icon": "📰"
-  },
-  {
-   "title": "Việt Nam xếp thứ 3 thế giới về xuất khẩu thủy sản",
-   "link": "https://tienphong.vn/viet-nam-xep-thu-3-the-gioi-ve-xuat-khau-thuy-san-post1906232.tpo",
-   "date": "Sat, 26 Dec 2026 07:07:35 +07:00",
-   "image": "https://cdn.tienphong.vn/images/zpSLZBAVuID-6PZjWY2f6wkThC3eypOnwWCJ_hNLegbDDlyy4yZYNEP06LF9d6c9/tp_catra-2.jpg.avif",
-   "source": "tienphong",
-   "label": "Báo Tiền Phong",
    "icon": "📰"
   },
   {
@@ -237,15 +201,6 @@
    "icon": "📰"
   },
   {
-   "title": "Sống thọ hơn: 5 thực phẩm nam giới n&ecirc;n ăn mỗi tuần",
-   "link": "https://thanhnien.vn/song-tho-hon-5-thuc-pham-nam-gioi-nen-an-moi-tuan-185261224163833178.htm",
-   "date": "Thu, 24 Dec 26 16:48:00 +0700",
-   "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/24/bua-an-lanh-manh-ben-ban-an-am-cung-17981044100962099054898-0-57-941-1563-crop-17981048950821130573700.png",
-   "source": "thanhnien",
-   "label": "Báo Thanh Niên",
-   "icon": "📰"
-  },
-  {
    "title": "Phát hiện 6 tấn heo trong cơ sở giết mổ trái phép lúc rạng sáng ở TP. Hồ Chí Minh",
    "link": "https://chicuccntyhcm.gov.vn/new/2026/12/24/Phat-hien-6-tan-heo-trong-co-so-giet-mo-trai-phep-luc-rang-sang-o-TP-Ho-Chi-Minh.aspx",
    "date": "Thu, 24 Dec 2026 13:08:00 +0700",
@@ -270,15 +225,6 @@
    "image": "https://cdnphoto.dantri.com.vn/4LOMV60hriVGqOwa91_0geERpWs=/2026/10/20/benhcum-edited-1792503139116.jpg",
    "source": "dantri",
    "label": "Báo Dân Trí",
-   "icon": "📰"
-  },
-  {
-   "title": "Phẫu thuật khối u buồng trứng khổng lồ, h&uacute;t hơn 10 l&iacute;t dịch",
-   "link": "https://thanhnien.vn/phau-thuat-khoi-u-buong-trung-khong-lo-hut-hon-10-lit-dich-185261224101205714.htm",
-   "date": "Thu, 24 Dec 26 10:30:00 +0700",
-   "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/24/179807978030746934465029827876524693446502982787652cec81c860ecc6398be1fe9c4bb41c9de-1798081681425853971687-0-0-1519-2430-crop-17980817878061995905782.jpg",
-   "source": "thanhnien",
-   "label": "Báo Thanh Niên",
    "icon": "📰"
   },
   {
