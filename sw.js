@@ -1,24 +1,18 @@
 /* Service worker — Trạm KV9 PWA
    Chiến lược: network-first cho điều hướng/tài nguyên (luôn lấy bản mới khi có mạng),
    tự động lưu cache để xem được khi offline. */
-const CACHE = 'kv9-cache-v34';
+const CACHE = 'kv9-cache-v35';
 const CORE = [
   './',
   './index.html',
   './manifest.webmanifest',
   './icon.svg',
   './icon-maskable.svg',
-  './img/hero.jpg',
   './img/art1.jpg',
-  './img/art2.jpg',
-  './img/art3.jpg',
-  './img/hoinghi1.jpg',
-  './img/hoinghi2.jpg',
-  './img/hoinghi3.jpg',
-  './img/bantin.jpg',
-  './img/botruong.jpg',
-  './img/dai.png',
-  './img/vit.png'
+  './news.json',
+  './prices.json',
+  './khcn.json',
+  './vanban.json'
 ];
 
 self.addEventListener('install', (e) => {
@@ -38,18 +32,23 @@ self.addEventListener('activate', (e) => {
 self.addEventListener('fetch', (e) => {
   const req = e.request;
   if (req.method !== 'GET') return;
+  const url = new URL(req.url);
+  // Ảnh, trang của báo bên ngoài: để trình duyệt tự xử lý, không đưa vào bộ nhớ đệm (tránh phình dung lượng)
+  if (url.origin !== self.location.origin) return;
+  // Dữ liệu JSON được gọi kèm ?t=… — lưu theo đường dẫn gốc để dùng lại khi mất mạng
+  const key = url.pathname.endsWith('.json') ? new Request(url.origin + url.pathname) : req;
   e.respondWith(
     fetch(req)
       .then((res) => {
-        // Lưu lại bản mới nhất (chỉ với phản hồi hợp lệ cùng nguồn hoặc CORS ok)
         if (res && res.status === 200) {
           const copy = res.clone();
-          caches.open(CACHE).then((c) => c.put(req, copy)).catch(() => {});
+          caches.open(CACHE).then((c) => c.put(key, copy)).catch(() => {});
         }
         return res;
       })
       .catch(() =>
-        caches.match(req).then((r) => r || caches.match('./index.html'))
+        caches.match(key, { ignoreSearch: true })
+          .then((r) => r || (req.mode === 'navigate' ? caches.match('./index.html') : Response.error()))
       )
   );
 });

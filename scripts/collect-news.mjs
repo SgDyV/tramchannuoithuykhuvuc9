@@ -71,6 +71,25 @@ function decode(s){
     .replace(/\s+/g,' ').trim();
 }
 
+// Làm sạch tóm tắt: giải mã HTML nhiều lớp (Chi cục mã hóa 2 lần), bỏ thẻ, bỏ "Trích nguồn"/đường link, bỏ tiền tố "(Dân trí) -"
+const NAMED = { amp:'&',lt:'<',gt:'>',quot:'"',apos:"'",nbsp:' ',agrave:'à',aacute:'á',acirc:'â',atilde:'ã',egrave:'è',eacute:'é',ecirc:'ê',
+  igrave:'ì',iacute:'í',ograve:'ò',oacute:'ó',ocirc:'ô',otilde:'õ',ugrave:'ù',uacute:'ú',yacute:'ý',Agrave:'À',Aacute:'Á',Acirc:'Â',Atilde:'Ã',
+  Egrave:'È',Eacute:'É',Ecirc:'Ê',Igrave:'Ì',Iacute:'Í',Ograve:'Ò',Oacute:'Ó',Ocirc:'Ô',Otilde:'Õ',Ugrave:'Ù',Uacute:'Ú',Yacute:'Ý',
+  ndash:'–',mdash:'—',hellip:'…',ldquo:'“',rdquo:'”',lsquo:'‘',rsquo:'’' };
+function cleanText(s){
+  let t = String(s || '').replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1');
+  for (let i = 0; i < 3; i++) {
+    t = t.replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
+         .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n))
+         .replace(/&([a-z]+);/gi, (m, n) => (NAMED[n] != null ? NAMED[n] : m));
+  }
+  return t.replace(/<[^>]*>/g, ' ')
+    .replace(/Trích nguồn\s*:?\s*\S*/gi, ' ')
+    .replace(/https?:\/\/\S+/g, ' ')
+    .replace(/^\s*\((?:Dân trí|Dân Trí|NLĐO|VTC News)\)\s*[-–—:]\s*/i, '')
+    .replace(/\s+/g, ' ').trim();
+}
+
 // Lấy ẢNH BÀI: image.axd (Chi cục) -> og:image -> media/enclosure/<img> (bỏ ảnh quảng cáo/giao diện).
 function firstImg(html, base){
   if (!html) return '';
@@ -135,7 +154,10 @@ function parseRss(xml, src){
       it.label = name || paper || dom || src.label;
       out.push(it);
     } else {
-      out.push(item(src, title, link, date, image));
+      const it = item(src, title, link, date, image);
+      const sapo = cleanText(desc);
+      if (sapo && sapo.length > 30) it.desc = sapo.length > 240 ? sapo.slice(0, 240).replace(/\s+\S*$/, '') + '…' : sapo;
+      out.push(it);
     }
   }
   return out;
@@ -172,23 +194,51 @@ await Promise.all(all.map(async (it) => {
   try { it.image = firstImg(await get(it.link), 'https://chicuccntyhcm.gov.vn'); } catch {}
 }));
 
-// Lọc CHỦ ĐỀ (chăn nuôi–thú y–ATTP–nông nghiệp) — giữ toàn bộ tin Chi cục (nguồn của Trạm)
-const MULTI = ['chăn nuôi','thú y','gia súc','gia cầm','vật nuôi','động vật','an toàn thực phẩm','thực phẩm','dịch bệnh','dịch tả','lở mồm','bệnh dại','tiêm phòng','giết mổ','kiểm dịch','thức ăn chăn nuôi','nông nghiệp','thủy sản','nông lâm','bò sữa','vệ sinh thú y','vắc xin','vaccine'];
-const SINGLE = new Set(['heo','lợn','bò','gà','vịt','ngan','dê','trâu','yến','thịt','trứng','cúm','asf','lmlm','tôm']);
+// ═══ LỌC CHUYÊN NGÀNH (chăn nuôi – thú y – ATTP nguồn gốc động vật) ═══
+// Thuật ngữ chuyên ngành: có là đạt
+const STRONG = ['chăn nuôi','thú y','gia súc','gia cầm','vật nuôi','dịch tả heo','tả lợn','lở mồm','long móng','cúm gia cầm','h5n1','h5n6','h5n8',
+  'bệnh dại','chó dại','viêm da nổi cục','tai xanh','heo hơi','lợn hơi','giết mổ','kiểm dịch','thức ăn chăn nuôi','thuốc thú y','con giống',
+  'an toàn thực phẩm','bò sữa','an toàn sinh học','bệnh động vật'];
+// Tên vật nuôi: chỉ đạt khi đi kèm ngữ cảnh chăn nuôi/thị trường/dịch bệnh
+const ANIMAL = new Set(['heo','lợn','bò','gà','vịt','ngan','dê','trâu','yến','tôm','trứng','thịt','chó','mèo','cừu','ngựa']);
+const CONTEXT = ['nuôi','đàn','trại','giá','dịch','bệnh','tiêm','vắc','vaccine','xuất khẩu','nhập khẩu','thị trường','chuồng','giống','buôn',
+  'vận chuyển','lậu','chất cấm','kiểm tra','cắn','tiêu thụ','sản lượng','chế biến','nông nghiệp','nông sản','trang trại','thủy sản'];
+// Chủ đề y tế người / tài chính: loại nếu không có thuật ngữ chuyên ngành
+const EXCLUDE = ['thụ tinh','ống nghiệm','sinh con','bệnh nhân','bác sĩ','ung thư','phẫu thuật','nội soi','mang thai','sản phụ','sơ sinh',
+  'tim mạch','đột quỵ','chứng khoán','cổ phiếu','bất động sản','ngân hàng','bệnh viện','robot','vòi trứng','cổ đại','khảo cổ','vật liệu'];
+const words = t => t.replace(/[^0-9a-zà-ỹđ]+/g, ' ').split(' ');
 const isTopical = t => {
   t = (t || '').toLowerCase();
-  if (MULTI.some(k => t.includes(k))) return true;
-  return t.replace(/[^0-9a-zà-ỹđ]+/g, ' ').split(' ').some(w => SINGLE.has(w));
+  if (STRONG.some(k => t.includes(k))) return true;
+  if (EXCLUDE.some(k => t.includes(k))) return false;
+  return words(t).some(w => ANIMAL.has(w)) && CONTEXT.some(k => t.includes(k));
 };
+// ═══ PHÂN LOẠI CHUYÊN MỤC ═══
+const CATS = [
+  ['dichbenh', ['dịch','bệnh dại','tả heo','tả lợn','lở mồm','cúm','h5n','viêm da','tai xanh','tiêm phòng','vắc','vaccine','ổ dịch','kiểm dịch','cắn','an toàn sinh học']],
+  ['attp', ['an toàn thực phẩm','attp','chất cấm','giết mổ','ngộ độc','thực phẩm bẩn','truy xuất','lậu','không rõ nguồn gốc','tồn dư','salbutamol']],
+  ['thitruong', ['giá heo','giá lợn','giá gà','giá thịt','giá trứng','giá cả','giá bán','giá rẻ','giá thức ăn','tăng giá','giảm giá','thị trường','xuất khẩu','nhập khẩu','tiêu thụ','xuất siêu','kim ngạch','nguồn cung','sản lượng']],
+  ['chinhsach', ['nghị định','thông tư','quyết định','luật','chính sách','quy định','chỉ thị','công văn','đề án','kế hoạch','ubnd','bộ trưởng','thủ tướng']],
+  ['kythuat', ['kỹ thuật','nghiên cứu','công nghệ','mô hình','ứng dụng','khoa học','thức ăn chăn nuôi','quy trình','chuyển đổi số']],
+];
+const classify = t => { t = (t || '').toLowerCase(); for (const [k, kws] of CATS) if (kws.some(w => t.includes(w))) return k; return 'channuoi'; };
 
 // Bỏ trùng theo LINK và theo TIÊU ĐỀ chuẩn hoá (bắt bài trùng giữa các chuyên mục)
 const norm = s => (s || '').toLowerCase().replace(/[^0-9a-zà-ỹđ]+/g, ' ').replace(/\s+/g, ' ').trim();
+// KHO TIN CUỐN CHIẾU: gộp tin cũ còn trong hạn 21 ngày → nguồn lỗi/bị chặn tạm thời không làm teo feed
+let prev = [];
+try {
+  const cutoff = Date.now() - 21 * 864e5;
+  prev = (JSON.parse(readFileSync('news.json', 'utf8')).items || []).filter(x => (Date.parse(x.date) || 0) >= cutoff);
+} catch {}
 const seenLink = new Set(), seenTitle = new Set(), uniq = [];
-for (const it of all) {
+for (const it of all.concat(prev)) {
   if (it.source !== 'chicuccntyhcm' && !isTopical(it.title)) continue;
   const lk = (it.link || '').toLowerCase(), tk = norm(it.title);
   if ((lk && seenLink.has(lk)) || (tk && seenTitle.has(tk))) continue;
   if (lk) seenLink.add(lk); if (tk) seenTitle.add(tk);
+  if (it.desc) { it.desc = cleanText(it.desc); if (it.desc.length < 30) delete it.desc; }
+  it.cat = classify(it.title); if (it.cat === 'channuoi' && it.desc) it.cat = classify(it.desc);
   uniq.push(it);
 }
 // Sắp sẵn: ưu tiên bài CÓ ẢNH GỐC, rồi theo NGÀY mới nhất
