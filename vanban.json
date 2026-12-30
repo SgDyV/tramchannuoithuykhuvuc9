@@ -1,9 +1,25 @@
 {
- "updated": "2026-12-30T10:02:32.394Z",
+ "updated": "2026-12-30T17:50:54.102Z",
  "category": "Văn bản chung",
  "source": "https://channuoivietnam.com/portal-file/35a7576b-70e1-4fcd-844d-142049f7b9bc",
  "count": 12,
  "items": [
+  {
+   "code": "194/2026/TT-BTC",
+   "title": "Hướng dẫn đánh giá hiệu quả hoạt động của hợp tác xã, liên hiệp hợp tác xã.",
+   "date": "2026-12-29T00:00:00+07:00",
+   "link": "https://channuoivietnam.com/portal-file/35a7576b-70e1-4fcd-844d-142049f7b9bc",
+   "pdf": "https://channuoivietnam.com/sys_file.ctr/downloadFile?id=0426e1de-4b4a-4c5c-a266-46059b7f2fb8&file_name=TT194.pdf",
+   "file": "TT194.pdf"
+  },
+  {
+   "code": "2632/QĐ-TTg",
+   "title": "Phê duyệt Đề án &ldquo;Ứng dụng Internet vạn vật (IoT) ngành nông nghiệp và môi trường\".",
+   "date": "2026-12-29T00:00:00+07:00",
+   "link": "https://channuoivietnam.com/portal-file/35a7576b-70e1-4fcd-844d-142049f7b9bc",
+   "pdf": "https://channuoivietnam.com/sys_file.ctr/downloadFile?id=a7a9267f-98d5-4bb3-bb3f-fc330d77dd95&file_name=Q%C4%902632.pdf",
+   "file": "QĐ2632.pdf"
+  },
   {
    "code": "449/2026/NĐ-CP",
    "title": "Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Quản lý ngoại thương về xuất xứ hàng hoá.",
@@ -83,22 +99,6 @@
    "link": "https://channuoivietnam.com/portal-file/35a7576b-70e1-4fcd-844d-142049f7b9bc",
    "pdf": "https://channuoivietnam.com/sys_file.ctr/downloadFile?id=1c67ae54-7f0a-4969-82f8-ad15603bb1de&file_name=181-vbhn-vpqh.signed.pdf",
    "file": "181-vbhn-vpqh.signed.pdf"
-  },
-  {
-   "code": "440/2026/NĐ-CP",
-   "title": "Quy định chi tiết một số điều của Luật Hợp tác xã.",
-   "date": "2026-12-13T00:00:00+07:00",
-   "link": "https://channuoivietnam.com/portal-file/35a7576b-70e1-4fcd-844d-142049f7b9bc",
-   "pdf": "https://channuoivietnam.com/sys_file.ctr/downloadFile?id=65813124-accf-4e63-ab87-f95bb6a3c25c&file_name=ND440.pdf",
-   "file": "ND440.pdf"
-  },
-  {
-   "code": "439/2026/NĐ-CP",
-   "title": "Quy định việc thành lập và hoạt động kho, bãi, địa điểm tập kết, kiểm tra, giám sát hàng hóa xuất khẩu, nhập khẩu.",
-   "date": "2026-12-11T00:00:00+07:00",
-   "link": "https://channuoivietnam.com/portal-file/35a7576b-70e1-4fcd-844d-142049f7b9bc",
-   "pdf": "https://channuoivietnam.com/sys_file.ctr/downloadFile?id=b8404373-73cc-4f5e-840c-5c581017dd34&file_name=N%C4%90439.pdf",
-   "file": "NĐ439.pdf"
   }
  ]
 }
