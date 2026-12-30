@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-30T02:54:39.002Z",
- "count": 34,
+ "updated": "2026-12-30T10:01:57.784Z",
+ "count": 35,
  "items": [
+  {
+   "title": "Vụ phát hiện 2 hộ dân nuôi hổ: Cận cảnh khu vực nuôi hổ như chuồng lợn",
+   "link": "https://tienphong.vn/vu-phat-hien-2-ho-dan-nuoi-ho-can-canh-khu-vuc-nuoi-ho-nhu-chuong-lon-post1907687.tpo",
+   "date": "Wed, 30 Dec 2026 15:56:14 +07:00",
+   "image": "https://cdn.tienphong.vn/images/vASDcJhdrAnvZ2jeneTj6WVf9DdeN3A61jI5HAhRbu6WojcCtEZ-BxxUy9iWr5KQ/tp_img-9625.jpg.avif",
+   "source": "tienphong",
+   "label": "Báo Tiền Phong",
+   "icon": "📰",
+   "desc": "Sau nhiều giờ làm thủ tục, cơ quan công an đã đưa toàn bộ cá thể hổ được nuôi trái phép trong 2 nhà dân ở xóm Đông Sơn (xã Đông Thành, Nghệ An) khỏi hiện trường để tiếp tục điều tra làm rõ. Hổ 140 kg chết ở Thanh Hóa được xử lý ra sao? Cá…",
+   "cat": "channuoi"
+  },
+  {
+   "title": "Phó Thủ tướng: Rà soát chính sách ưu đãi đầu tư trong lĩnh vực chăn nuôi",
+   "link": "https://www.vietnamplus.vn/pho-thu-tuong-ra-soat-chinh-sach-uu-dai-dau-tu-trong-linh-vuc-chan-nuoi-post1157470.vnp",
+   "date": "Wed, 30 Dec 2026 12:15:04 +07:00",
+   "image": "https://media.vietnamplus.vn/images/b95yHB_NxrPTOEbQKu5OFX31hlp9RepXxW_jv4IRirem8GP9a1vQSQ8WE5sG2LuiXZydmccfrRnpgrCuxePj4OsiJnj7Twr6vljqW6_bY6HbcitD8TA0hYnOw1Logb6oJebb_YRmuu2Kc4Lh1lNN1Xr4fVcgNiQPYdB2QWaoOtDog49boJLl5Q2EMU7ndmny/ttxvn_pho-thu-tuong-ho-quoc-dung-hop-ve-sua-doi-bo-sung-ve-nghi-dinh-trong-linh-vuc-nong-nghiep-moi-truong-1.jpg.avif",
+   "source": "vietnamplus",
+   "label": "VietnamPlus (TTXVN)",
+   "icon": "📰",
+   "desc": "Phó Thủ tướng đề nghị Bộ Nông nghiệp và Môi trường phối hợp với Bộ Công an rà soát các chính sách ưu đãi đầu tư trong lĩnh vực chăn nuôi, báo cáo, tham mưu Chính phủ điều chỉnh nếu cần thiết. Quản lý chất thải chăn nuôi: Kiểm soát từ…",
+   "cat": "chinhsach"
+  },
   {
    "title": "Thịt ngoại giá rẻ cạnh tranh, thịt nội thêm sức ép?",
    "link": "https://tienphong.vn/thit-ngoai-gia-re-canh-tranh-thit-noi-them-suc-ep-post1907386.tpo",
@@ -331,17 +353,6 @@
    "icon": "🏥",
    "desc": "Ngày 31 tháng 10 năm 2026, Bộ trưởng Bộ Nông nghiệp và Môi trường ban hành Thông tư số 49/2026/TT-BNNMT quy định về kiểm soát giết mổ và kiểm tra vệ sinh thú y. Thông tư được ban hành nhằm hoàn thiện cơ sở pháp lý cho hoạt động kiểm soát…",
    "cat": "attp"
-  },
-  {
-   "title": "TP.HCM đẩy mạnh hướng dẫn xử lý chất thải trong chăn nuôi",
-   "link": "https://nongnghiepmoitruong.vn/tphcm-day-manh-huong-dan-xu-ly-chat-thai-trong-chan-nuoi-d844658.html",
-   "date": "Wed, 09 Dec 2026 10:04:46 +0700",
-   "image": "https://t.ex-cdn.com/nongnghiepmoitruong.vn/480w/files/xuanld84/2026/12/09/2048-2036-4547-1-084459_602.jpg",
-   "source": "nnmt",
-   "label": "Báo Nông nghiệp & Môi trường",
-   "icon": "🌾",
-   "desc": "TP.HCM chú trọng hướng dẫn cơ sở chăn nuôi xử lý chất thải phù hợp, giảm ô nhiễm môi trường, thúc đẩy sản xuất tuần hoàn, an toàn, bền vững.",
-   "cat": "channuoi"
   },
   {
    "title": "TP.HCM sơ kết công tác liên ngành phòng, chống dịch bệnh động vật và kiểm soát giết mổ năm 2026",
