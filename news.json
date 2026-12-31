@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-31T03:45:41.307Z",
- "count": 34,
+ "updated": "2026-12-31T11:42:25.298Z",
+ "count": 33,
  "items": [
+  {
+   "title": "Xả thải vượt quy chuẩn hơn 13 lần, hai hộ chăn nuôi ở Phú Thọ bị phạt 131 triệu đồng",
+   "link": "https://tienphong.vn/xa-thai-vuot-quy-chuan-hon-13-lan-hai-ho-chan-nuoi-o-phu-tho-bi-phat-131-trieu-dong-post1907888.tpo",
+   "date": "Thu, 31 Dec 2026 11:47:48 +07:00",
+   "image": "https://cdn.tienphong.vn/images/axonZkkqyesbiAaPpj0es00J80qEfly6nZDhyRMrNSlXfGg0bPwITPxr9VaJoOcJ/anh-111.jpg.avif",
+   "source": "tienphong",
+   "label": "Báo Tiền Phong",
+   "icon": "📰",
+   "desc": "Không đăng ký môi trường theo quy định, lại xả nước thải chăn nuôi lợn có thông số vượt quy chuẩn tới 13,4 lần, hai hộ dân tại xã Chí Đám (tỉnh Phú Thọ) bị xử phạt hành chính với tổng số tiền 131 triệu đồng. Xử phạt loạt trang trại nuôi…",
+   "cat": "chinhsach"
+  },
   {
    "title": "Vụ phát hiện 2 hộ dân nuôi hổ: Cận cảnh khu vực nuôi hổ như chuồng lợn",
    "link": "https://tienphong.vn/vu-phat-hien-2-ho-dan-nuoi-ho-can-canh-khu-vuc-nuoi-ho-nhu-chuong-lon-post1907687.tpo",
@@ -309,28 +320,6 @@
    "icon": "🌾",
    "desc": "Hội thảo Khoa học Thú y 2026 kết nối chuyên gia quốc tế, cập nhật tiến bộ chẩn đoán, điều trị, kiểm soát stress, góp phần nâng cao chất lượng chăm sóc thú cưng.",
    "cat": "kythuat"
-  },
-  {
-   "title": "Đầu năm đến nay, Tuyên Quang có 3 trường hợp tử vong do chó dại cắn",
-   "link": "https://nongnghiepmoitruong.vn/dau-nam-den-nay-tuyen-quang-co-3-truong-hop-tu-vong-do-cho-dai-can-d844937.html",
-   "date": "Thu, 10 Dec 2026 18:21:22 +0700",
-   "image": "https://t.ex-cdn.com/nongnghiepmoitruong.vn/480w/files/thanhdv/2026/12/10/2853-1796891173160_2010974245097254076_2671285628698912838_95453063c3ba748f3bb406c5767f2d91-152742_18.jpg",
-   "source": "nnmt",
-   "label": "Báo Nông nghiệp & Môi trường",
-   "icon": "🌾",
-   "desc": "Theo Chi cục Chăn nuôi Thú y và Thủy sản Tuyên Quang, từ đầu năm đến nay, trên địa bàn tỉnh có 3 trường hợp tử vong do chó dại cắn.",
-   "cat": "dichbenh"
-  },
-  {
-   "title": "Boehringer Ingelheim kết nối cộng đồng chăn nuôi, thúc đẩy quản lý sức khỏe toàn đàn",
-   "link": "https://nongnghiepmoitruong.vn/boehringer-ingelheim-ket-noi-cong-dong-chan-nuoi-thuc-day-quan-ly-suc-khoe-toan-dan-d844915.html",
-   "date": "Thu, 10 Dec 2026 15:51:58 +0700",
-   "image": "https://t.ex-cdn.com/nongnghiepmoitruong.vn/480w/files/hieupt/2026/12/10/2652-quay-freshmix-tao-diem-nhan-doc-dao-cho-khach-tham-du-2048x1365-142446_953.jpg",
-   "source": "nnmt",
-   "label": "Báo Nông nghiệp & Môi trường",
-   "icon": "🌾",
-   "desc": "Gần 400 khách hàng, chuyên gia và đối tác tham dự chuỗi sự kiện tại ba thành phố, cùng trao đổi giải pháp kiểm soát dịch bệnh và nâng cao hiệu quả chăn nuôi.",
-   "cat": "dichbenh"
   },
   {
    "title": "Thông tư số 49/2026/TT-BNNMT: những điểm mới trong kiểm soát giết mổ và kiểm tra vệ sinh thú y",
