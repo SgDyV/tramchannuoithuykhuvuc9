@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:42:27.192Z",
+ "updated": "2026-12-31T19:10:18.463Z",
  "date": "28/12/2026",
  "source": "chicuccntyhcm.gov.vn",
  "count": 16,
@@ -9,49 +9,49 @@
    "name": "Heo hơi",
    "value": "56.000 đ/kg",
    "num": 56000,
-   "trend": "down"
+   "trend": "same"
   },
   {
    "group": "company",
    "name": "Heo mảnh",
    "value": "68.000 đ/kg",
    "num": 68000,
-   "trend": "down"
+   "trend": "same"
   },
   {
    "group": "company",
    "name": "Gà lông màu",
    "value": "47.000 đ/kg",
    "num": 47000,
-   "trend": "up"
+   "trend": "same"
   },
   {
    "group": "company",
    "name": "Gà lông trắng",
    "value": "33.000 đ/kg",
    "num": 33000,
-   "trend": "down"
+   "trend": "same"
   },
   {
    "group": "company",
    "name": "Gà đẻ",
    "value": "35.000 đ/kg",
    "num": 35000,
-   "trend": "down"
+   "trend": "same"
   },
   {
    "group": "company",
    "name": "Vịt thịt",
    "value": "41.000 đ/kg",
    "num": 41000,
-   "trend": "up"
+   "trend": "same"
   },
   {
    "group": "farm",
    "name": "Gà lông màu",
    "value": "43.000 đ/kg",
    "num": 43000,
-   "trend": "up"
+   "trend": "same"
   },
   {
    "group": "farm",
@@ -65,28 +65,28 @@
    "name": "Vịt thịt",
    "value": "41.000 đ/kg",
    "num": 41000,
-   "trend": "up"
+   "trend": "same"
   },
   {
    "group": "farm",
    "name": "Vịt giống",
    "value": "18.000-20.000 đ/kg",
    "num": 18000,
-   "trend": "up"
+   "trend": "same"
   },
   {
    "group": "egg",
    "name": "Trứng gà",
    "value": "2.050 đ/quả",
    "num": 2050,
-   "trend": "up"
+   "trend": "same"
   },
   {
    "group": "egg",
    "name": "Trứng vịt",
    "value": "2.550 đ/quả",
    "num": 2550,
-   "trend": "up"
+   "trend": "same"
   },
   {
    "group": "egg",
@@ -107,14 +107,14 @@
    "name": "Gà lông trắng",
    "value": "47.000 đ/kg",
    "num": 47000,
-   "trend": "up"
+   "trend": "same"
   },
   {
    "group": "slaughter",
    "name": "Gà đẻ",
    "value": "68.000 đ/kg",
    "num": 68000,
-   "trend": "down"
+   "trend": "same"
   }
  ]
 }
