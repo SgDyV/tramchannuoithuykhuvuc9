@@ -1,9 +1,72 @@
 {
- "updated": "2027-01-01T16:11:23.297Z",
+ "updated": "2027-01-01T22:22:14.350Z",
  "category": "Khoa học công nghệ",
  "source": "https://channuoivietnam.com/portal-type-news/fca53d3b-2302-4166-abfb-c50364a14fa6",
  "count": 15,
  "items": [
+  {
+   "title": "Một số đặc điểm dịch tễ của Feline Calicivirus trên mèo và đánh giá hiệu quả điều trị ở phòng thí nghiệm",
+   "link": "https://channuoivietnam.com/portal-news-detail/1dc3c292-592a-41d1-8cdd-c6b308aed9ef",
+   "date": "2027-01-02T00:00:00+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c3111a782-515f-485d-b1ff-c0adb8f41b11.png&v=aba5965f-00c2-4ee5-96cf-bc33c390bc03",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
+  {
+   "title": "Nghiên cứu kiểm soát bệnh E.coli sưng phù trên heo",
+   "link": "https://channuoivietnam.com/portal-news-detail/46857",
+   "date": "2027-01-02T00:00:00+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=data_old%2f2020%2f11%2fKH.-Benh-Ecoli-sung-phu.jpg",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
+  {
+   "title": "Phân lập và tuyển chọn vi khuẩn chịu nhiệt có khả năng phân giải keratin từ chất thải chăn nuôi",
+   "link": "https://channuoivietnam.com/portal-news-detail/504e5775-efeb-40f3-8292-e95f9f562804",
+   "date": "2027-01-02T00:00:00+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c0c6105d8-846c-40dd-bb9d-50d5053bdf81.png&v=1b9eb697-f353-4550-a6c6-933c7ab6a25a",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
+  {
+   "title": "Tối ưu hóa hiệu suất sản xuất và chất lượng thịt - Vai trò của selenium trong khẩu phần",
+   "link": "https://channuoivietnam.com/portal-news-detail/e760ee0e-5191-47a0-92ba-5a25387f7546",
+   "date": "2027-01-02T00:00:00+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5cb80470a9-dc3e-42f4-9c70-17b198cbeb5f.png&v=2c02e18a-71eb-446a-b9bb-e7c0d19980f5",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
+  {
+   "title": "Ảnh hưởng của nhiệt độ và ẩm độ chuồng nuôi giai đoạn 1-4 tuần tuổi đến lượng ăn vào, tốc độ sinh trưởng và tỷ lệ nuôi sống của gà",
+   "link": "https://channuoivietnam.com/portal-news-detail/ecee4bcd-d256-454b-89cc-701eeb7e5ab0",
+   "date": "2027-01-02T00:00:00+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c8071faa7-6ab9-4cfe-a187-95fa1ed39b53.png&v=c23f23e3-b4c4-42e5-8db6-25e70a18abd7",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
+  {
+   "title": "Tiêu chảy trước khi cai sữa ở lợn con",
+   "link": "https://channuoivietnam.com/portal-news-detail/f0196ac9-4bd0-48c4-b77d-20c9d1e14a5f",
+   "date": "2027-01-02T00:00:00+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c1ce52a74-9b97-4685-b928-a41d602a7c56.png&v=3e565784-5ef4-4890-8bd1-65a94eee1dec",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
+  {
+   "title": "Nghiên cứu ảnh hưởng của việc bổ sung hỗn hợp muối cation - anion và hỗn hợp chất đệm dạ cỏ đến các chỉ tiêu về năng suất và sức khỏe của bò sữa",
+   "link": "https://channuoivietnam.com/portal-news-detail/f5a5e4b5-f5cd-446a-85e1-eff7572f3728",
+   "date": "2027-01-02T00:00:00+07:00",
+   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5cdc42104f-8c61-4cb5-b58a-ecda05daec12.png&v=a39d71c4-5778-4014-a58d-5e640bbe9fd9",
+   "source": "khcn",
+   "label": "KH–CN · Chăn nuôi VN",
+   "icon": "🔬"
+  },
   {
    "title": "Tốc độ tăng trưởng trước cai sữa: Chìa khóa nâng cao hiệu suất chăn nuôi",
    "link": "https://channuoivietnam.com/portal-news-detail/1150af17-4111-4a9e-a20a-876f230c786f",
@@ -72,69 +135,6 @@
    "link": "https://channuoivietnam.com/portal-news-detail/6ab1016e-d07e-4060-b41d-aeb8f0aee1a3",
    "date": "2027-01-01T00:00:00+07:00",
    "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5ce61ba188-13db-4a56-a1b6-f863ec8ba6c5.png&v=8483dee8-b968-469a-9e48-13d3107b79b3",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Nghiên cứu về khai thác và phát triển nguồn gen chim yến đảo của Việt Nam",
-   "link": "https://channuoivietnam.com/portal-news-detail/6da3d961-5948-4d00-b042-6565ec8fbbbf",
-   "date": "2027-01-01T00:00:00+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c890258bb-6c83-49e0-ade2-ea6ebe2c0f00.png&v=70d07f1f-3d79-4c34-9afe-8c429fd521ba",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Nghiên cứu tác dụng diệt khuẩn in vitro của dịch chiết tỏi đối với E.coli gây bệnh và E.coli kháng ampicillin, kanamycin",
-   "link": "https://channuoivietnam.com/portal-news-detail/910bf765-93d6-46d3-a8fb-0898202604fe",
-   "date": "2027-01-01T00:00:00+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5cceb74b1d-0f43-43c0-8fcb-98ac904914d9.png&v=3eea457f-a8fd-48b9-bd77-5958f87d1629",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Xử lý khi vịt bị tiêu chảy, co giật, đầu nghẹo sang bên sườn, chết rất nhanh",
-   "link": "https://channuoivietnam.com/portal-news-detail/b6cc25e6-62eb-4925-9fca-77c390fb4f6a",
-   "date": "2027-01-01T00:00:00+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5cf0ffcfee-06a0-4cf3-b8b3-549d4cfb89e3.png&v=84b6e7b5-c016-45f7-a716-7c2f6a3e5a60",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Phân lập và tuyển chọn các dòng vi khuẩn có khả năng sinh tổng hợp carotenoid",
-   "link": "https://channuoivietnam.com/portal-news-detail/de922e42-e6db-4c66-adb0-d5eab0bb6021",
-   "date": "2027-01-01T00:00:00+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c480ddb25-3461-4187-ae6e-0d29100135e8.png&v=087c0da6-a62a-4838-93b6-afcc488634b7",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Nghiên cứu bổ sung bột sữa gầy và vitamin C trong môi trường bảo quản dạng lỏng tinh dịch chó Phú Quốc",
-   "link": "https://channuoivietnam.com/portal-news-detail/fd7f1c06-4333-4700-b288-ac28a64e81a6",
-   "date": "2027-01-01T00:00:00+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c11817eb7-b803-4c16-843a-b2cb22057888.png&v=609fbdd3-e392-4e45-a5a8-b77b73c29284",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Phân tích hệ vi sinh vật đường ruột giúp tăng năng suất gia cầm",
-   "link": "https://channuoivietnam.com/portal-news-detail/54749",
-   "date": "2026-12-31T16:05:11+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=data_old%2f2022%2f07%2fchicken-gut-microbiome.png.jpeg",
-   "source": "khcn",
-   "label": "KH–CN · Chăn nuôi VN",
-   "icon": "🔬"
-  },
-  {
-   "title": "Đông Nam Á là cái nôi của loài gà toàn thế giới",
-   "link": "https://channuoivietnam.com/portal-news-detail/44463",
-   "date": "2026-12-31T16:00:16+07:00",
-   "image": "https://channuoivietnam.com/FileManager/Download/?filename=%5cimage_upload%5csys_news%5c20eb356f-29b2-425e-aa92-09ddd7932a99%5cweb%5c44463edit.png&v=d137ab19-2f08-4038-a7fd-aa3fe45082c6",
    "source": "khcn",
    "label": "KH–CN · Chăn nuôi VN",
    "icon": "🔬"
