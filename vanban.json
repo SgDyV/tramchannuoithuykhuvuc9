@@ -1,17 +1,9 @@
 {
- "updated": "2026-12-31T19:10:32.776Z",
+ "updated": "2027-01-01T00:50:13.143Z",
  "category": "Văn bản chung",
  "source": "https://channuoivietnam.com/portal-file/35a7576b-70e1-4fcd-844d-142049f7b9bc",
  "count": 12,
  "items": [
-  {
-   "code": "194/2026/TT-BTC",
-   "title": "Hướng dẫn đánh giá hiệu quả hoạt động của hợp tác xã, liên hiệp hợp tác xã.",
-   "date": "2026-12-29T00:00:00+07:00",
-   "link": "https://channuoivietnam.com/portal-file/35a7576b-70e1-4fcd-844d-142049f7b9bc",
-   "pdf": "https://channuoivietnam.com/sys_file.ctr/downloadFile?id=0426e1de-4b4a-4c5c-a266-46059b7f2fb8&file_name=TT194.pdf",
-   "file": "TT194.pdf"
-  },
   {
    "code": "2632/QĐ-TTg",
    "title": "Phê duyệt Đề án &ldquo;Ứng dụng Internet vạn vật (IoT) ngành nông nghiệp và môi trường\".",
@@ -21,12 +13,28 @@
    "file": "QĐ2632.pdf"
   },
   {
+   "code": "194/2026/TT-BTC",
+   "title": "Hướng dẫn đánh giá hiệu quả hoạt động của hợp tác xã, liên hiệp hợp tác xã.",
+   "date": "2026-12-29T00:00:00+07:00",
+   "link": "https://channuoivietnam.com/portal-file/35a7576b-70e1-4fcd-844d-142049f7b9bc",
+   "pdf": "https://channuoivietnam.com/sys_file.ctr/downloadFile?id=0426e1de-4b4a-4c5c-a266-46059b7f2fb8&file_name=TT194.pdf",
+   "file": "TT194.pdf"
+  },
+  {
    "code": "449/2026/NĐ-CP",
    "title": "Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Quản lý ngoại thương về xuất xứ hàng hoá.",
    "date": "2026-12-22T00:00:00+07:00",
    "link": "https://channuoivietnam.com/portal-file/35a7576b-70e1-4fcd-844d-142049f7b9bc",
    "pdf": "https://channuoivietnam.com/sys_file.ctr/downloadFile?id=b79c2eba-f132-4ae4-b8d7-7e627ff93a68&file_name=N%C4%90449.pdf",
    "file": "NĐ449.pdf"
+  },
+  {
+   "code": "184/2026/VBHN-LQ-VPQH",
+   "title": "Luật Sở hữu trí tuệ.",
+   "date": "2026-12-21T00:00:00+07:00",
+   "link": "https://channuoivietnam.com/portal-file/35a7576b-70e1-4fcd-844d-142049f7b9bc",
+   "pdf": "https://channuoivietnam.com/sys_file.ctr/downloadFile?id=dd1d9739-5390-4bfd-a338-97f055ebd632&file_name=VBHN184.%20Lu%E1%BA%ADt%20SHTT.pdf",
+   "file": "VBHN184. Luật SHTT.pdf"
   },
   {
    "code": "88/2026/TT-BNNMT",
@@ -53,12 +61,12 @@
    "file": "TT87.zip"
   },
   {
-   "code": "184/2026/VBHN-LQ-VPQH",
-   "title": "Luật Sở hữu trí tuệ.",
-   "date": "2026-12-21T00:00:00+07:00",
+   "code": "83/2026/TT-BNNMT",
+   "title": "Quy định về hoạt động chăn nuôi và sản phẩm xử lý chất thải chăn nuôi.",
+   "date": "2026-12-18T00:00:00+07:00",
    "link": "https://channuoivietnam.com/portal-file/35a7576b-70e1-4fcd-844d-142049f7b9bc",
-   "pdf": "https://channuoivietnam.com/sys_file.ctr/downloadFile?id=dd1d9739-5390-4bfd-a338-97f055ebd632&file_name=VBHN184.%20Lu%E1%BA%ADt%20SHTT.pdf",
-   "file": "VBHN184. Luật SHTT.pdf"
+   "pdf": "https://channuoivietnam.com/sys_file.ctr/downloadFile?id=f04d8b08-1234-409b-89e1-89b0030edd68&file_name=TT83.pdf",
+   "file": "TT83.pdf"
   },
   {
    "code": "86/2026/TT-BNNMT",
@@ -83,14 +91,6 @@
    "link": "https://channuoivietnam.com/portal-file/35a7576b-70e1-4fcd-844d-142049f7b9bc",
    "pdf": "https://channuoivietnam.com/sys_file.ctr/downloadFile?id=12b154f6-8207-46b9-8ab0-35ea0ae166b6&file_name=TT84.pdf",
    "file": "TT84.pdf"
-  },
-  {
-   "code": "83/2026/TT-BNNMT",
-   "title": "Quy định về hoạt động chăn nuôi và sản phẩm xử lý chất thải chăn nuôi.",
-   "date": "2026-12-18T00:00:00+07:00",
-   "link": "https://channuoivietnam.com/portal-file/35a7576b-70e1-4fcd-844d-142049f7b9bc",
-   "pdf": "https://channuoivietnam.com/sys_file.ctr/downloadFile?id=f04d8b08-1234-409b-89e1-89b0030edd68&file_name=TT83.pdf",
-   "file": "TT83.pdf"
   },
   {
    "code": "181/2026/VBHN-LQ-VPQH",
